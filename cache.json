@@ -578,6 +578,56 @@
           "imageUrl": null
         },
         {
+          "id": "https://365community.online/agentic-disruption-recovery-for-airlines-on-azure",
+          "author": "Microsoft Tech Community",
+          "description": "The business problem Disruption is a network problem: 44% of Europe's average departure delay in 2025 was knock-on delay from earlier flights [1]. Lisbon, on one runway near capacity, was the least punctual of Europe's 30 busiest airports [2]. A…",
+          "link": "https://365community.online/agentic-disruption-recovery-for-airlines-on-azure",
+          "publishedOn": "2026-11-27T14:44:17.000Z",
+          "wordCount": 2745,
+          "title": "Agentic disruption recovery for airlines on Azure",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/why-does-my-azure-sql-database-free-tier-pause-after-15-minutes",
+          "author": "Microsoft Tech Community",
+          "description": "The Scenario A developer builds an application on a free tier database. Everything works well: the app runs queries, the database responds, and life is good. 😊 Then the app goes quiet for a while. About 15 minutes later,…",
+          "link": "https://365community.online/why-does-my-azure-sql-database-free-tier-pause-after-15-minutes",
+          "publishedOn": "2026-11-27T13:34:10.000Z",
+          "wordCount": 2016,
+          "title": "Why Does My Azure SQL Database Free Tier Pause After 15 Minutes?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/run-slurm-on-kubernetes-with-slinky",
+          "author": "Microsoft Tech Community",
+          "description": "Run Slurm on Kubernetes with Slinky What Slinky does Slurm is a workload manager for jobs with explicit resource requirements: a simulation needs a number of nodes, a training run needs GPUs, and a parameter sweep needs hundreds of independent…",
+          "link": "https://365community.online/run-slurm-on-kubernetes-with-slinky",
+          "publishedOn": "2026-11-27T08:08:25.000Z",
+          "wordCount": 6872,
+          "title": "Run Slurm on Kubernetes with Slinky",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/maps-visualization",
+          "author": "Microsoft Tech Community",
+          "description": "Azure Maps offers an integrated suite of geospatial map visualization tools to simplify data interpretation and empower decision-making. Businesses can leverage these tools, including the location API for real-time geocoding and spatial data enrichment, to transform static datasets into actionable…",
+          "link": "https://365community.online/maps-visualization",
+          "publishedOn": "2026-11-27T00:30:00.000Z",
+          "wordCount": 2544,
+          "title": "Maps Visualization",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/azure-local-10-anti-patterns-that-quietly-break-a-running-cluster",
+          "author": "Microsoft Tech Community",
+          "description": "Part 2: Design and operations anti-patterns for Azure Local An anti-pattern is a recurring design or operating choice that looks like a good solution to an immediate problem but creates a bigger problem elsewhere. A storage optimization can look good…",
+          "link": "https://365community.online/azure-local-10-anti-patterns-that-quietly-break-a-running-cluster",
+          "publishedOn": "2026-11-26T18:00:52.000Z",
+          "wordCount": 7284,
+          "title": "Azure Local: 10 anti-patterns that quietly break a running cluster",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/unlocking-data-value-with-fabric-and-microsoft-ai-agents-choose-deploy-optimise",
           "author": "Microsoft Tech Community",
           "description": "Over the past few years, most organisations I work with have invested heavily in their data platforms: landing data, modelling it and publishing reports. Yet when a business leader has a new question, the answer is often still a request…",
@@ -39046,116 +39096,6 @@
           "wordCount": 1106,
           "title": "How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/using-power-pages-web-application-firewall-to-rate-limit-web-api-calls",
-          "author": "michelcarlo",
-          "description": "In some scenarios where you have a custom Power Pages website that leverages the web API for specific pieces of functionality, you might want to add some rate limiting to it so users cannot overuse the API (for example by creating a script to abuse it and running it using chrome developer tools). Enable Web […]",
-          "link": "https://365community.online/using-power-pages-web-application-firewall-to-rate-limit-web-api-calls",
-          "publishedOn": "2024-11-29T17:46:11.000Z",
-          "wordCount": 1237,
-          "title": "Using Power Pages Web Application firewall to Rate limit Web API calls",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/mastering-cloud-security-azure-security-center-overview-azbytes-youtube",
-          "author": "John Lunn",
-          "description": "Mastering Cloud Security: Azure Security Center Overview | AzBytes Welcome to AzBytes! In this episode, John and Ty dive into the powerful features of Azure Security Center and how it can help you secure your cloud and on-premises environments. Key Highlights: Unified Security Management: Learn how Azure Security Center provides a comprehensive view of your […]",
-          "link": "https://365community.online/mastering-cloud-security-azure-security-center-overview-azbytes-youtube",
-          "publishedOn": "2024-11-29T15:17:59.000Z",
-          "wordCount": 1417,
-          "title": "Mastering Cloud Security: Azure Security Center Overview | AzBytes – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/%f0%9f%98%82-when-the-manager-says-just-a-small-change-%f0%9f%98%a9-developerlife-funnymemes2024-trendingshorts-youtube",
-          "author": null,
-          "description": "We’ve all been there—just when you think the project is done, the manager swoops in with “a few more changes.” This hilarious meme perfectly captures the chaos and frustration every developer, designer, and team member can relate to. If you’ve ever had to deal with endless requirement changes, this one’s for you. ✅ Who is […]",
-          "link": "https://365community.online/%f0%9f%98%82-when-the-manager-says-just-a-small-change-%f0%9f%98%a9-developerlife-funnymemes2024-trendingshorts-youtube",
-          "publishedOn": "2024-11-29T13:36:37.000Z",
-          "wordCount": 1154,
-          "title": "😂 When the Manager Says ‘Just a Small Change’ 😩 #developerlife #funnymemes2024 #trendingshorts – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-add-rich-text-control-to-a-field-in-dynamics-365-ce-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, you’ll learn how to add a Rich Text control to a field in Dynamics 365 CE using Power Apps. The Rich Text control allows you to format text with features like bold, italics, bullet points, and more, making it easier to capture and display detailed information in your forms. We’ll walk you through the simple […]",
-          "link": "https://365community.online/how-to-add-rich-text-control-to-a-field-in-dynamics-365-ce-youtube",
-          "publishedOn": "2024-11-29T13:15:00.000Z",
-          "wordCount": 1072,
-          "title": "How to add Rich Text Control to a field in Dynamics 365 CE – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/explore-copilot-email-assistance-for-effortless-personalized-and-impactful-email-creation",
-          "author": "Inogic",
-          "description": "Introduction As a seller, you often face challenges when trying to write effective emails that resonate with your customers. Crafting the perfect message can be time-consuming and difficult, especially when it comes to deciding on the right structure, tone, or content. These struggles can lead to less engaging customer interactions, missed sales opportunities, and, in […]",
-          "link": "https://365community.online/explore-copilot-email-assistance-for-effortless-personalized-and-impactful-email-creation",
-          "publishedOn": "2024-11-29T11:25:54.000Z",
-          "wordCount": 1345,
-          "title": "Explore Copilot Email Assistance for Effortless, Personalized, and Impactful Email Creation",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-dynamics-365-business-central-handles-incoming-web-service-calls-for-dummies",
-          "author": "Stefano Demiliani",
-          "description": "In the last two days I was in Assago (Milano) at the WPC Conference, probably the most important IT conference in Italy, where I presented two sessions related to Azure and AI. The conference is absolutely not a Business Central-related conference, but some of the attendees of my Semantic Kernel session were companies and partners […]",
-          "link": "https://365community.online/how-dynamics-365-business-central-handles-incoming-web-service-calls-for-dummies",
-          "publishedOn": "2024-11-29T11:22:29.000Z",
-          "wordCount": 1104,
-          "title": "How Dynamics 365 Business Central handles incoming web service calls (for dummies).",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/word-template-mail-merge-in-business-central-send-email-using-a-word-template-as-an-attachment-2",
-          "author": "Ian Grieve",
-          "description": "This article is part of the In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics 365 Business Central. Another feature of the Word Template functionality in Business Central […]",
-          "link": "https://365community.online/word-template-mail-merge-in-business-central-send-email-using-a-word-template-as-an-attachment-2",
-          "publishedOn": "2024-11-29T11:00:27.000Z",
-          "wordCount": 1124,
-          "title": "Word Template Mail Merge in Business Central: Send Email Using a Word Template as an Attachment",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/word-template-mail-merge-in-business-central-send-email-using-a-word-template-as-an-attachment",
-          "author": "Ian Grieve",
-          "description": "This article is part of the In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics 365 Business Central. Another feature of the Word Template functionality in Business Central […]",
-          "link": "https://365community.online/word-template-mail-merge-in-business-central-send-email-using-a-word-template-as-an-attachment",
-          "publishedOn": "2024-11-29T11:00:27.000Z",
-          "wordCount": 1124,
-          "title": "Word Template Mail Merge in Business Central: Send Email Using a Word Template as an Attachment",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/business-central-fall-cleanup",
-          "author": "Waldo",
-          "description": "Lots of customers are in the process to move to that latest and greatest.  Me personally, I’m looking forward to have all our customers on v25, not in the least for the new “Modern Search” ;-). Though – there have been some caveats you have to be aware of.  Things Microsoft is aware of, and […]",
-          "link": "https://365community.online/business-central-fall-cleanup",
-          "publishedOn": "2024-11-29T07:00:00.000Z",
-          "wordCount": 1046,
-          "title": "Business Central Fall Cleanup",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-auto-create-records-in-d365-crm-using-plugin-youtube-2",
-          "author": "Manish chauhan",
-          "description": "Learn how to use a pre-operation plugin in Dynamics 365 to automate the creation of participant records whenever a trial is created. In this step-by-step tutorial, I demonstrate the complete process, including plugin registration and coding tips for seamless integration. This video is perfect for developers and CRM consultants looking to streamline data entry and […]",
-          "link": "https://365community.online/how-to-auto-create-records-in-d365-crm-using-plugin-youtube-2",
-          "publishedOn": "2024-11-29T05:15:04.000Z",
-          "wordCount": 1046,
-          "title": "How to Auto Create Records in D365 CRM using Plugin – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/become-a-propilot-lesson-05-youtube",
-          "author": "Victor Dantas",
-          "description": "Leverage Copilots in Dataverse, Power Automate, Canvas Apps, and more. source",
-          "link": "https://365community.online/become-a-propilot-lesson-05-youtube",
-          "publishedOn": "2024-11-29T04:00:06.000Z",
-          "wordCount": 953,
-          "title": "Become a ProPilot: Lesson 05 – YouTube",
-          "imageUrl": null
         }
       ]
     },
@@ -45990,26 +45930,6 @@
           "wordCount": 12706,
           "title": "Copy Text to Clipboard in D365FO",
           "imageUrl": "https://ax.docentric.com/wp-content/uploads/2024/12/D365Blog_CopyToClipboard_TitleImage.png"
-        },
-        {
-          "id": "https://ax.docentric.com/?p=29950",
-          "author": "Ana Gligorijevic",
-          "description": "Great news! 📢 Docentric version 3.4.9 is here 🚀. This version is packed with Free Edition features, and some of them are just fabulous 🤩 We’ve recently put together the Docentric Free Edition Manifesto to give you a clear overview of what this free toolkit […]\nThe post Docentric AX 3.4.9 Released appeared first on Docentric AX.",
-          "link": "https://ax.docentric.com/docentric-ax-3-4-9-released/",
-          "publishedOn": "2024-11-29T17:39:02.000Z",
-          "wordCount": 11927,
-          "title": "Docentric AX 3.4.9 Released",
-          "imageUrl": null
-        },
-        {
-          "id": "https://ax.docentric.com/?p=29561",
-          "author": "Jovica Zivkovic",
-          "description": "SSRS framework improved by Docentric offers powerful emailing capabilities, integrated in the process of report posting and printing, supporting execution in batch. There are scenarios such as emailing collection letters or return acknowledgments when you don't need to send an email to the customer with […]\nThe post Email Collection Letters without Attached Report in D365FO appeared first on Docentric AX.",
-          "link": "https://ax.docentric.com/email-collection-letters-without-attached-report-in-d365fo/",
-          "publishedOn": "2024-11-29T16:58:43.000Z",
-          "wordCount": 11659,
-          "title": "Email Collection Letters without Attached Report in D365FO",
-          "imageUrl": "https://ax.docentric.com/wp-content/uploads/2024/11/D365Blog_EmailCollectionLettersWithoutAttachedReport_Topic.png"
         }
       ]
     },
@@ -46407,16 +46327,6 @@
           "wordCount": 3857,
           "title": "Integrate Business Central with Microsoft Power Platform",
           "imageUrl": "https://paragchapre.com/wp-content/uploads/2024/12/Integrate-Business-Central-with-Microsoft-Power-Platform.png"
-        },
-        {
-          "id": "https://paragchapre.com/?p=16105",
-          "author": "Parag Chapre",
-          "description": "Managing employee absence effectively is a crucial aspect of human resources (HR) and payroll management. In Microsoft Dynamics 365 Business Central, tracking and managing employee absences is made efficient through the use of the Absence Registration and Employee Absences pages. These features allow organizations to record, view, and analyze employee absence data, ensuring accurate reporting…",
-          "link": "https://paragchapre.com/managing-employee-absence-in-dynamics-365-business-central/",
-          "publishedOn": "2024-11-29T05:55:53.000Z",
-          "wordCount": 3949,
-          "title": "Managing Employee Absence in Dynamics 365 Business Central",
-          "imageUrl": "https://paragchapre.com/wp-content/uploads/2024/11/Managing-Employee-Absence-in-Dynamics-365-Business-Central.png"
         }
       ]
     },
