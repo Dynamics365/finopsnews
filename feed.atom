@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-11-29T06:21:15.936Z</updated>
+    <updated>2026-11-30T07:00:57.879Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 2]]></title>
+        <id>https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2</id>
+        <link href="https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2"/>
+        <updated>2026-11-30T01:05:13.000Z</updated>
+        <summary type="html"><![CDATA[Tblisi, Georgia | August, 2024In Part 1, we saw how Microsoft Entra can be leveraged to control which agent identities can reach resources. Custom security attributes describe an agent’s approval status, and a Conditional Access policy blocks every agent that isn’t…]]></summary>
+        <author>
+            <name>Richa Pandit</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 1]]></title>
+        <id>https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-1</id>
+        <link href="https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-1"/>
+        <updated>2026-11-29T23:31:01.000Z</updated>
+        <summary type="html"><![CDATA[Mumbai, India | January, 2018This is Part 1 of 2 in the third post of my Agent 365 governance series. Earlier posts covered agent identity (Blog 1) and access governance, lifecycle controls and information protection (Blog 2, Parts 1 and 2).…]]></summary>
+        <author>
+            <name>Richa Pandit</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Ignite 2026: The Evolution of Cloud Databases and AI-Ready Data Architecture]]></title>
+        <id>https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture</id>
+        <link href="https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture"/>
+        <updated>2026-11-27T20:05:45.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft Ignite 2026 — Database Perspective From a database and data-platform perspective, Microsoft Ignite is important because Microsoft’s strategy is evolving beyond traditional relational databases toward AI-powered data platforms, cloud-native databases, real-time analytics, and agentic AI applications. For database architects, data engineers,…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Microsoft Agent 365: The Controls That Come After the Identity, Part 2]]></title>
         <id>https://365community.online/microsoft-agent-365-the-controls-that-come-after-the-identity-part-2</id>
@@ -51232,46 +51262,6 @@ The post Microsoft is recognized as a Leader in the 2024 Gartner® Magic Quadran
         <summary type="html"><![CDATA[AI Strategy: Partnering for Faster Success in Your Business Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. source]]></summary>
         <author>
             <name>NZ365Guy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChatGPT Search reviews Inogic’s App Suite for Microsoft Dynamics 365 CRM!]]></title>
-        <id>https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm</id>
-        <link href="https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm"/>
-        <updated>2024-11-30T09:54:20.000Z</updated>
-        <summary type="html"><![CDATA[With the tsunami of AI Development, we are witnessing something new every day. ChatGPT Search plugin is one of the newest plugins that the world is raving about. It is a buzz that the results are friendlier, updated, sourced, and well-presented. Let us get an introduction from the horse’s mouth! Sounds intelligent, eh? Let me […]]]></summary>
-        <author>
-            <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Endpoint Configuration Manager (MECM) | What is SCCM in Telugu | MindMajix – YouTube]]></title>
-        <id>https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube</id>
-        <link href="https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube"/>
-        <updated>2024-11-30T07:30:04.000Z</updated>
-        <summary type="html"><![CDATA[In this detailed video, we dive into everything you need to know about Microsoft SCCM (System Center Configuration Manager), now known as Microsoft Endpoint Configuration Manager (MECM). We cover what SCCM is, its different versions and evolution, and the key features that make it indispensable for IT teams. You’ll learn about its major benefits in […]]]></summary>
-        <author>
-            <name>365 Community Online</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver]]></title>
-        <id>https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver</id>
-        <link href="https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver"/>
-        <updated>2024-11-29T19:33:03.000Z</updated>
-        <summary type="html"><![CDATA[Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This filter focusses on message`s user and system properties. For instance, in the below screenshot , […]]]></summary>
-        <author>
-            <name>Anitha Santosh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver]]></title>
-        <id>http://anithasantosh.wordpress.com/?p=3659</id>
-        <link href="https://anithasantosh.wordpress.com/2024/11/29/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver/"/>
-        <updated>2024-11-29T19:33:03.000Z</updated>
-        <summary type="html"><![CDATA[Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This … Continue reading →]]></summary>
-        <author>
-            <name>AnithaEswaran</name>
         </author>
     </entry>
     <entry>

@@ -568,6 +568,36 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2",
+          "author": "Richa Pandit",
+          "description": "Tblisi, Georgia | August, 2024In Part 1, we saw how Microsoft Entra can be leveraged to control which agent identities can reach resources. Custom security attributes describe an agent’s approval status, and a Conditional Access policy blocks every agent that isn’t…",
+          "link": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2",
+          "publishedOn": "2026-11-30T01:05:13.000Z",
+          "wordCount": 4010,
+          "title": "Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 2",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-1",
+          "author": "Richa Pandit",
+          "description": "Mumbai, India | January, 2018This is Part 1 of 2 in the third post of my Agent 365 governance series. Earlier posts covered agent identity (Blog 1) and access governance, lifecycle controls and information protection (Blog 2, Parts 1 and 2).…",
+          "link": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-1",
+          "publishedOn": "2026-11-29T23:31:01.000Z",
+          "wordCount": 3326,
+          "title": "Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 1",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture",
+          "author": "Microsoft Tech Community",
+          "description": "Microsoft Ignite 2026 — Database Perspective From a database and data-platform perspective, Microsoft Ignite is important because Microsoft’s strategy is evolving beyond traditional relational databases toward AI-powered data platforms, cloud-native databases, real-time analytics, and agentic AI applications. For database architects, data engineers,…",
+          "link": "https://365community.online/microsoft-ignite-2026-the-evolution-of-cloud-databases-and-ai-ready-data-architecture",
+          "publishedOn": "2026-11-27T20:05:45.000Z",
+          "wordCount": 2532,
+          "title": "Microsoft Ignite 2026: The Evolution of Cloud Databases and AI-Ready Data Architecture",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/microsoft-agent-365-the-controls-that-come-after-the-identity-part-2",
           "author": "Richa Pandit",
           "description": "London, United Kingdom | October 2025In Part 1, we gave our agents something concrete to govern. We built Wealth Advisor Copilot in Copilot Studio and gave the code-based Portfolio Risk Monitor its own Microsoft Entra Agent ID. We then put preventive…",
@@ -39066,36 +39096,6 @@
           "wordCount": 1012,
           "title": "AI Strategy: Partnering for Faster Success in Your Business – YouTube",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm",
-          "author": "Inogic",
-          "description": "With the tsunami of AI Development, we are witnessing something new every day. ChatGPT Search plugin is one of the newest plugins that the world is raving about. It is a buzz that the results are friendlier, updated, sourced, and well-presented. Let us get an introduction from the horse’s mouth! Sounds intelligent, eh? Let me […]",
-          "link": "https://365community.online/chatgpt-search-reviews-inogics-app-suite-for-microsoft-dynamics-365-crm",
-          "publishedOn": "2024-11-30T09:54:20.000Z",
-          "wordCount": 1367,
-          "title": "ChatGPT Search reviews Inogic’s App Suite for Microsoft Dynamics 365 CRM!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube",
-          "author": null,
-          "description": "In this detailed video, we dive into everything you need to know about Microsoft SCCM (System Center Configuration Manager), now known as Microsoft Endpoint Configuration Manager (MECM). We cover what SCCM is, its different versions and evolution, and the key features that make it indispensable for IT teams. You’ll learn about its major benefits in […]",
-          "link": "https://365community.online/microsoft-endpoint-configuration-manager-mecm-what-is-sccm-in-telugu-mindmajix-youtube",
-          "publishedOn": "2024-11-30T07:30:04.000Z",
-          "wordCount": 1451,
-          "title": "Microsoft Endpoint Configuration Manager (MECM) | What is SCCM in Telugu | MindMajix – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver",
-          "author": "Anitha Santosh",
-          "description": "Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This filter focusses on message`s user and system properties. For instance, in the below screenshot , […]",
-          "link": "https://365community.online/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver",
-          "publishedOn": "2024-11-29T19:33:03.000Z",
-          "wordCount": 1106,
-          "title": "How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver",
-          "imageUrl": null
         }
       ]
     },
@@ -40636,16 +40636,6 @@
           "wordCount": 3704,
           "title": "Debugging Test/UAT Data from Development VM in D365FO: Configuration and Best Practice",
           "imageUrl": "https://anithasantosh.wordpress.com/wp-content/uploads/2025/01/image-11.png"
-        },
-        {
-          "id": "http://anithasantosh.wordpress.com/?p=3659",
-          "author": "AnithaEswaran",
-          "description": "Service bus Subscribers can define which messages they want to receive from a topic. These messages are specified in the form of one or more named subscription rules. Each rule consists of a filter condition that selects particular message Correlation Filter: This … Continue reading →",
-          "link": "https://anithasantosh.wordpress.com/2024/11/29/how-to-filter-messages-in-azure-service-bus-using-logic-apps-as-sender-and-receiver/",
-          "publishedOn": "2024-11-29T19:33:03.000Z",
-          "wordCount": 3342,
-          "title": "How to filter messages in Azure Service Bus using Logic apps as Sender and Receiver",
-          "imageUrl": "https://anithasantosh.wordpress.com/wp-content/uploads/2024/11/image-26.png"
         }
       ]
     },
