@@ -2,10 +2,91 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-11-30T07:00:57.879Z</updated>
+    <updated>2026-12-01T14:59:51.685Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How I Put a Copilot Studio Agent on SharePoint Pages with SPFx (Open Source)]]></title>
+        <id>https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source</id>
+        <link href="https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source"/>
+        <updated>2026-12-01T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Build a permission-aware Copilot Studio chat in SharePoint with SPFx, Azure Functions and delegated authentication. Open-source code, setup and demo.]]></summary>
+        <author>
+            <name>Billy Peralta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Copilot Studio Governance: Governing Agent Accounts, the Risks Your Controls Miss]]></title>
+        <id>https://365community.online/copilot-studio-governance-governing-agent-accounts-the-risks-your-controls-miss</id>
+        <link href="https://365community.online/copilot-studio-governance-governing-agent-accounts-the-risks-your-controls-miss"/>
+        <updated>2026-11-30T21:19:07.000Z</updated>
+        <summary type="html"><![CDATA[Your All users Conditional Access policy skips Copilot Studio agent accounts. Fix Conditional Access, policy templates, Agent Map and shared memory.]]></summary>
+        <author>
+            <name>Valantis Avramopoulos</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Custom Preference Centre Using Marketing Forms in Dynamics 365 Customer Insights – Journeys]]></title>
+        <id>https://365community.online/building-a-custom-preference-centre-using-marketing-forms-in-dynamics-365-customer-insights-journeys</id>
+        <link href="https://365community.online/building-a-custom-preference-centre-using-marketing-forms-in-dynamics-365-customer-insights-journeys"/>
+        <updated>2026-11-30T18:35:00.000Z</updated>
+        <summary type="html"><![CDATA[Introduction Dynamics 365 Customer Insights – Journeys provides a built-in Preference Centre that allows customers to manage their marketing communication preferences. However, business requirements sometimes call for a more customised experience, such as capturing unsubscribe reasons, additional comments, or providing…]]></summary>
+        <author>
+            <name>Nishant Rana</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Call SQL in X++]]></title>
+        <id>https://365community.online/call-sql-in-x</id>
+        <link href="https://365community.online/call-sql-in-x"/>
+        <updated>2026-11-30T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The X++ language used in Microsoft Dynamics 365 for Finance and Supply Chain has support for working with data. While it should almost never be done, there is a way to call SQL in X++ code. Using X++ queries is…]]></summary>
+        <author>
+            <name>Peter Ramer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Call SQL in X++]]></title>
+        <id>https://dynamics365musings.com/?p=4949</id>
+        <link href="https://dynamics365musings.com/call-sql-in-xpp/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=call-sql-in-xpp"/>
+        <updated>2026-11-30T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The X++ language used in Microsoft Dynamics 365 for Finance and Supply Chain has support for working with data. While it should almost never be done, there is a way to call SQL in X++ code. Using X++ queries is the preferred method for security reasons. That said, there may be a few special cases... Continue Reading →
+The post Call SQL in X++ appeared first on Dynamics 365 Musings.]]></summary>
+        <author>
+            <name>Peter Ramer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Test Drive First, Then Check the Fuel Bill]]></title>
+        <id>https://365community.online/test-drive-first-then-check-the-fuel-bill</id>
+        <link href="https://365community.online/test-drive-first-then-check-the-fuel-bill"/>
+        <updated>2026-11-30T08:00:11.000Z</updated>
+        <summary type="html"><![CDATA[Change Radar’s docs said 0.46 Copilot Credits a call, but nobody had been billed that. We tested three models on quality first, then read the actual bill. Two answers surprised me.]]></summary>
+        <author>
+            <name>Simon Owen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Get the data order right and your first work order just works]]></title>
+        <id>https://365community.online/get-the-data-order-right-and-your-first-work-order-just-works</id>
+        <link href="https://365community.online/get-the-data-order-right-and-your-first-work-order-just-works"/>
+        <updated>2026-11-30T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Field Service depends on data loaded in sequence, from currency and units through to bookings. The dependency chain, with an ice hockey worked example.]]></summary>
+        <author>
+            <name>Proximo 3</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Has AI Broken RSA-2048? What Microsoft 365 Admins Should Actually Do]]></title>
+        <id>https://365community.online/has-ai-broken-rsa-2048-what-microsoft-365-admins-should-actually-do</id>
+        <link href="https://365community.online/has-ai-broken-rsa-2048-what-microsoft-365-admins-should-actually-do"/>
+        <updated>2026-11-30T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[No confirmed RSA-2048 break has been demonstrated. What it could mean for Microsoft 365, SharePoint and Entra ID, plus seven practical security checks.]]></summary>
+        <author>
+            <name>Billy Peralta</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 2]]></title>
         <id>https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2</id>
@@ -51222,46 +51303,6 @@ The post Microsoft is recognized as a Leader in the 2024 Gartner® Magic Quadran
         <summary type="html"><![CDATA[Dynamics 365 Business Central version 25 introduces a new feature in the environment’s Admin Center panel: Partner Access. By default, all Dynamics 365 Business Central environments are set up to allow all partner access (very partner with a delegated admin relationship with the customer can access every environment in the tenant). With this new feature, […]]]></summary>
         <author>
             <name>Stefano Demiliani</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Are Scrum Masters Overrated?]]></title>
-        <id>https://365community.online/are-scrum-masters-overrated</id>
-        <link href="https://365community.online/are-scrum-masters-overrated"/>
-        <updated>2024-12-02T00:42:00.000Z</updated>
-        <summary type="html"><![CDATA[#157. Rethink the role of the scrum master. Two recent events—a thought-provoking article by agile coach Maarten Dalmijn and a leave of absence by Matthew, a beloved scrum master in my team—prompted me to question if scrum masters might be overrated. Comparing scrum teams to sports teams like Ultimate Frisbee, where players self-regulate without referees. […]]]></summary>
-        <author>
-            <name>Neil Benson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hide Resources from Schedule Board in Project Operations [Quick Tip]]]></title>
-        <id>https://365community.online/hide-resources-from-schedule-board-in-project-operations-quick-tip</id>
-        <link href="https://365community.online/hide-resources-from-schedule-board-in-project-operations-quick-tip"/>
-        <updated>2024-12-01T15:17:14.000Z</updated>
-        <summary type="html"><![CDATA[Here’s how you can quickly hide a Bookable Resource from the Schedule Board in Project Operations The post Hide Resources from Schedule Board in Project Operations [Quick Tip] appeared first on D365 Demystified. Continue Reading priyeshwagh777’s Article on their blog Hide Resources from Schedule Board in Project Operations [Quick Tip] – D365 Demystified Here’s how […]]]></summary>
-        <author>
-            <name>Priyesh Wagh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Get a Power Pages site URL dynamically per environment to send emails via Power Automate]]></title>
-        <id>https://365community.online/get-a-power-pages-site-url-dynamically-per-environment-to-send-emails-via-power-automate</id>
-        <link href="https://365community.online/get-a-power-pages-site-url-dynamically-per-environment-to-send-emails-via-power-automate"/>
-        <updated>2024-12-01T10:19:00.000Z</updated>
-        <summary type="html"><![CDATA[When we deploy Power Automate flows that send emails with URLs in the body across environments, it’s never a good practice to have those URLs hardcoded in the body. For the cases where those URLs target a Power Pages site, there are some ways we can make them dynamic per environment, you can think of […]]]></summary>
-        <author>
-            <name>michelcarlo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Strategy: Partnering for Faster Success in Your Business – YouTube]]></title>
-        <id>https://365community.online/ai-strategy-partnering-for-faster-success-in-your-business-youtube</id>
-        <link href="https://365community.online/ai-strategy-partnering-for-faster-success-in-your-business-youtube"/>
-        <updated>2024-12-01T07:00:25.000Z</updated>
-        <summary type="html"><![CDATA[AI Strategy: Partnering for Faster Success in Your Business Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. source]]></summary>
-        <author>
-            <name>NZ365Guy</name>
         </author>
     </entry>
     <entry>

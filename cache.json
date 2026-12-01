@@ -568,12 +568,82 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source",
+          "author": "Billy Peralta",
+          "description": "Build a permission-aware Copilot Studio chat in SharePoint with SPFx, Azure Functions and delegated authentication. Open-source code, setup and demo.",
+          "link": "https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source",
+          "publishedOn": "2026-12-01T05:00:00.000Z",
+          "wordCount": 3266,
+          "title": "How I Put a Copilot Studio Agent on SharePoint Pages with SPFx (Open Source)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/copilot-studio-governance-governing-agent-accounts-the-risks-your-controls-miss",
+          "author": "Valantis Avramopoulos",
+          "description": "Your All users Conditional Access policy skips Copilot Studio agent accounts. Fix Conditional Access, policy templates, Agent Map and shared memory.",
+          "link": "https://365community.online/copilot-studio-governance-governing-agent-accounts-the-risks-your-controls-miss",
+          "publishedOn": "2026-11-30T21:19:07.000Z",
+          "wordCount": 4083,
+          "title": "Copilot Studio Governance: Governing Agent Accounts, the Risks Your Controls Miss",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/building-a-custom-preference-centre-using-marketing-forms-in-dynamics-365-customer-insights-journeys",
+          "author": "Nishant Rana",
+          "description": "Introduction Dynamics 365 Customer Insights – Journeys provides a built-in Preference Centre that allows customers to manage their marketing communication preferences. However, business requirements sometimes call for a more customised experience, such as capturing unsubscribe reasons, additional comments, or providing…",
+          "link": "https://365community.online/building-a-custom-preference-centre-using-marketing-forms-in-dynamics-365-customer-insights-journeys",
+          "publishedOn": "2026-11-30T18:35:00.000Z",
+          "wordCount": 3203,
+          "title": "Building a Custom Preference Centre Using Marketing Forms in Dynamics 365 Customer Insights – Journeys",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/call-sql-in-x",
+          "author": "Peter Ramer",
+          "description": "The X++ language used in Microsoft Dynamics 365 for Finance and Supply Chain has support for working with data. While it should almost never be done, there is a way to call SQL in X++ code. Using X++ queries is…",
+          "link": "https://365community.online/call-sql-in-x",
+          "publishedOn": "2026-11-30T14:00:00.000Z",
+          "wordCount": 3567,
+          "title": "Call SQL in X++",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/test-drive-first-then-check-the-fuel-bill",
+          "author": "Simon Owen",
+          "description": "Change Radar’s docs said 0.46 Copilot Credits a call, but nobody had been billed that. We tested three models on quality first, then read the actual bill. Two answers surprised me.",
+          "link": "https://365community.online/test-drive-first-then-check-the-fuel-bill",
+          "publishedOn": "2026-11-30T08:00:11.000Z",
+          "wordCount": 3573,
+          "title": "Test Drive First, Then Check the Fuel Bill",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/get-the-data-order-right-and-your-first-work-order-just-works",
+          "author": "Proximo 3",
+          "description": "Field Service depends on data loaded in sequence, from currency and units through to bookings. The dependency chain, with an ice hockey worked example.",
+          "link": "https://365community.online/get-the-data-order-right-and-your-first-work-order-just-works",
+          "publishedOn": "2026-11-30T07:30:00.000Z",
+          "wordCount": 2146,
+          "title": "Get the data order right and your first work order just works",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/has-ai-broken-rsa-2048-what-microsoft-365-admins-should-actually-do",
+          "author": "Billy Peralta",
+          "description": "No confirmed RSA-2048 break has been demonstrated. What it could mean for Microsoft 365, SharePoint and Entra ID, plus seven practical security checks.",
+          "link": "https://365community.online/has-ai-broken-rsa-2048-what-microsoft-365-admins-should-actually-do",
+          "publishedOn": "2026-11-30T05:30:00.000Z",
+          "wordCount": 4384,
+          "title": "Has AI Broken RSA-2048? What Microsoft 365 Admins Should Actually Do",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2",
           "author": "Richa Pandit",
           "description": "Tblisi, Georgia | August, 2024In Part 1, we saw how Microsoft Entra can be leveraged to control which agent identities can reach resources. Custom security attributes describe an agent’s approval status, and a Conditional Access policy blocks every agent that isn’t…",
           "link": "https://365community.online/microsoft-agent-365-keeping-your-ai-agents-in-check-at-runtime-part-2",
           "publishedOn": "2026-11-30T01:05:13.000Z",
-          "wordCount": 4010,
+          "wordCount": 4022,
           "title": "Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 2",
           "imageUrl": null
         },
@@ -39056,46 +39126,6 @@
           "wordCount": 1085,
           "title": "Dynamics 365 Business Central: Partner access control to SaaS tenants.",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/are-scrum-masters-overrated",
-          "author": "Neil Benson",
-          "description": "#157. Rethink the role of the scrum master. Two recent events—a thought-provoking article by agile coach Maarten Dalmijn and a leave of absence by Matthew, a beloved scrum master in my team—prompted me to question if scrum masters might be overrated. Comparing scrum teams to sports teams like Ultimate Frisbee, where players self-regulate without referees. […]",
-          "link": "https://365community.online/are-scrum-masters-overrated",
-          "publishedOn": "2024-12-02T00:42:00.000Z",
-          "wordCount": 1006,
-          "title": "Are Scrum Masters Overrated?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/hide-resources-from-schedule-board-in-project-operations-quick-tip",
-          "author": "Priyesh Wagh",
-          "description": "Here’s how you can quickly hide a Bookable Resource from the Schedule Board in Project Operations The post Hide Resources from Schedule Board in Project Operations [Quick Tip] appeared first on D365 Demystified. Continue Reading priyeshwagh777’s Article on their blog Hide Resources from Schedule Board in Project Operations [Quick Tip] – D365 Demystified Here’s how […]",
-          "link": "https://365community.online/hide-resources-from-schedule-board-in-project-operations-quick-tip",
-          "publishedOn": "2024-12-01T15:17:14.000Z",
-          "wordCount": 1013,
-          "title": "Hide Resources from Schedule Board in Project Operations [Quick Tip]",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/get-a-power-pages-site-url-dynamically-per-environment-to-send-emails-via-power-automate",
-          "author": "michelcarlo",
-          "description": "When we deploy Power Automate flows that send emails with URLs in the body across environments, it’s never a good practice to have those URLs hardcoded in the body. For the cases where those URLs target a Power Pages site, there are some ways we can make them dynamic per environment, you can think of […]",
-          "link": "https://365community.online/get-a-power-pages-site-url-dynamically-per-environment-to-send-emails-via-power-automate",
-          "publishedOn": "2024-12-01T10:19:00.000Z",
-          "wordCount": 1246,
-          "title": "Get a Power Pages site URL dynamically per environment to send emails via Power Automate",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/ai-strategy-partnering-for-faster-success-in-your-business-youtube",
-          "author": "NZ365Guy",
-          "description": "AI Strategy: Partnering for Faster Success in Your Business Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. Building AI from scratch? Avoid costly mistakes. Discover how partnering with AI strategy experts accelerates your success and delivers early wins. source",
-          "link": "https://365community.online/ai-strategy-partnering-for-faster-success-in-your-business-youtube",
-          "publishedOn": "2024-12-01T07:00:25.000Z",
-          "wordCount": 1012,
-          "title": "AI Strategy: Partnering for Faster Success in Your Business – YouTube",
-          "imageUrl": null
         }
       ]
     },
@@ -40644,6 +40674,16 @@
       "feedUrl": "https://dynamics365musings.com/feed/",
       "siteUrl": "https://dynamics365musings.com/",
       "articles": [
+        {
+          "id": "https://dynamics365musings.com/?p=4949",
+          "author": "Peter Ramer",
+          "description": "The X++ language used in Microsoft Dynamics 365 for Finance and Supply Chain has support for working with data. While it should almost never be done, there is a way to call SQL in X++ code. Using X++ queries is the preferred method for security reasons. That said, there may be a few special cases... Continue Reading →\nThe post Call SQL in X++ appeared first on Dynamics 365 Musings.",
+          "link": "https://dynamics365musings.com/call-sql-in-xpp/?utm_source=rss&utm_medium=rss&utm_campaign=call-sql-in-xpp",
+          "publishedOn": "2026-11-30T14:00:00.000Z",
+          "wordCount": 5421,
+          "title": "Call SQL in X++",
+          "imageUrl": "https://dynamics365musings.com/wp-content/uploads/2026/11/Call-SQL-in-X.png"
+        },
         {
           "id": "https://dynamics365musings.com/?p=4936",
           "author": "Peter Ramer",
