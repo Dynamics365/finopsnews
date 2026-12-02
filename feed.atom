@@ -2,10 +2,81 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-01T14:59:51.685Z</updated>
+    <updated>2026-12-02T20:43:09.718Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Revisiting AI Data Analysis and MCP Agents for D365FSC]]></title>
+        <id>https://alexdmeyer.com/?p=4100</id>
+        <link href="https://alexdmeyer.com/2026/12/02/revisiting-ai-data-analysis-and-mcp-agents-for-d365fsc/"/>
+        <updated>2026-12-02T17:34:31.000Z</updated>
+        <summary type="html"><![CDATA[While getting ready to present my session on ‘Mining D365 F&SC Data with AI for Administration Wins’ at the upcoming Convergence conference, I had the opportunity to take a second look at two previous AI focused projects / blog posts I made earlier this year. As I started going through them both I quickly realized […]
+The post Revisiting AI Data Analysis and MCP Agents for D365FSC appeared first on Alex Meyer.]]></summary>
+        <author>
+            <name>Alex</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux]]></title>
+        <id>https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux</id>
+        <link href="https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux"/>
+        <updated>2026-12-02T11:28:22.000Z</updated>
+        <summary type="html"><![CDATA[Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Operationalizing Azure Infrastructure Resiliency Manager]]></title>
+        <id>https://365community.online/operationalizing-azure-infrastructure-resiliency-manager</id>
+        <link href="https://365community.online/operationalizing-azure-infrastructure-resiliency-manager"/>
+        <updated>2026-12-02T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Executive Summary The true measure of enterprise resilience is the ability to demonstrate that critical business applications can withstand disruption and recover within agreed business objectives. For technology leaders, the challenge is to translate architectural intent into operational assurance. Controlled…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I wanted GPT 6.1 Sol and GPT 6 Astra from Microsoft Foundry inside T3 Code. Here’s how it went.]]></title>
+        <id>https://365community.online/i-wanted-gpt-6-1-sol-and-gpt-6-astra-from-microsoft-foundry-inside-t3-code-heres-how-it-went</id>
+        <link href="https://365community.online/i-wanted-gpt-6-1-sol-and-gpt-6-astra-from-microsoft-foundry-inside-t3-code-heres-how-it-went"/>
+        <updated>2026-12-02T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[First attempt: wrong target My first pass tested the Foundry endpoint with curl and a small Python script. Both models answered fine. But none of that put them in T3 Code, which is what I actually wanted. Lesson learned: say…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Organize Minimal APIs for scale for large production Systems]]></title>
+        <id>https://365community.online/organize-minimal-apis-for-scale-for-large-production-systems</id>
+        <link href="https://365community.online/organize-minimal-apis-for-scale-for-large-production-systems"/>
+        <updated>2026-12-02T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering Audience: Solution Architects, Principal Engineers, Lead Developers, Platform Engineers, Cloud-Native Application Teams Technologies: ASP.NET…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard]]></title>
+        <id>https://365community.online/reuse-your-biztalk-host-integration-artifacts-in-logic-apps-standard</id>
+        <link href="https://365community.online/reuse-your-biztalk-host-integration-artifacts-in-logic-apps-standard"/>
+        <updated>2026-12-02T03:49:40.000Z</updated>
+        <summary type="html"><![CDATA[Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server (HIS) has connected those IBM systems to the Windows world, and many organizations reach them from…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sysprep under SYSTEM token is not supported]]></title>
+        <id>https://365community.online/sysprep-under-system-token-is-not-supported</id>
+        <link href="https://365community.online/sysprep-under-system-token-is-not-supported"/>
+        <updated>2026-12-01T07:11:58.000Z</updated>
+        <summary type="html"><![CDATA[Applies to: Configuration Manager 2509 update rollup (KB36949461) and later; Windows 11 24H2 and later (build 26100 and later); Windows Server 2025  If your Configuration Manager Build and Capture task sequence suddenly stops with the message below, you are in…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How I Put a Copilot Studio Agent on SharePoint Pages with SPFx (Open Source)]]></title>
         <id>https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source</id>
@@ -14,6 +85,26 @@
         <summary type="html"><![CDATA[Build a permission-aware Copilot Studio chat in SharePoint with SPFx, Azure Functions and delegated authentication. Open-source code, setup and demo.]]></summary>
         <author>
             <name>Billy Peralta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A basic overview of query planning and execution in PostgreSQL]]></title>
+        <id>https://365community.online/a-basic-overview-of-query-planning-and-execution-in-postgresql</id>
+        <link href="https://365community.online/a-basic-overview-of-query-planning-and-execution-in-postgresql"/>
+        <updated>2026-11-30T22:41:46.000Z</updated>
+        <summary type="html"><![CDATA[This article is part of Microsoft's Perspectives on PostgreSQL series, featuring insights from engineers, contributors, and builders working with PostgreSQL. The author this month is David Rowley, PostgreSQL Contributor and Committer, specializing in query planning and execution.  SQL is a…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Join us for the vector data support preview in Microsoft Planetary Computer Pro]]></title>
+        <id>https://365community.online/join-us-for-the-vector-data-support-preview-in-microsoft-planetary-computer-pro</id>
+        <link href="https://365community.online/join-us-for-the-vector-data-support-preview-in-microsoft-planetary-computer-pro"/>
+        <updated>2026-11-30T21:46:30.000Z</updated>
+        <summary type="html"><![CDATA[A telecommunications provider planning coverage for a remote region needs to identify mountains above 3,000 meters within its service area before evaluating candidate relay sites. Answering that question should not require the network planning team to download, prepare and filter an…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -51194,26 +51285,6 @@ Keep Daxing!!]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[PCF: Extended work with linking in Dataset PCF Components]]></title>
-        <id>https://365community.online/pcf-extended-work-with-linking-in-dataset-pcf-components</id>
-        <link href="https://365community.online/pcf-extended-work-with-linking-in-dataset-pcf-components"/>
-        <updated>2024-12-03T05:52:50.000Z</updated>
-        <summary type="html"><![CDATA[I have been building PCF control since the early days of this Power Platform Component. Even now, after 5 years of using it, I keep finding interesting challenges. In this case, it was linking and filtration of the data based on the further-then-1 hop way from the “main” dataset entity. Challenge Let’s consider the following […]]]></summary>
-        <author>
-            <name>Andrew Butenko</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to perform Bulk Updates in Dynamics 365 using Plugins and ExecuteMultiple – YouTube]]></title>
-        <id>https://365community.online/how-to-perform-bulk-updates-in-dynamics-365-using-plugins-and-executemultiple-youtube</id>
-        <link href="https://365community.online/how-to-perform-bulk-updates-in-dynamics-365-using-plugins-and-executemultiple-youtube"/>
-        <updated>2024-12-03T04:45:02.000Z</updated>
-        <summary type="html"><![CDATA[In this video, we explore how to use Plugins in Dynamics 365 to perform bulk updates effectively, leveraging the power of the Executing multiple request. Learn step-by-step how to: • Implement a plugin triggered by an update event. • Use paging and ExecuteMultiple for optimized performance. • Address common challenges like timeout errors. • Improve […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Optimize your email marketing campaigns with advanced analytics features]]></title>
         <id>https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2024/12/02/optimize-your-email-marketing-with-advanced-analytics-features/</id>
         <link href="https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2024/12/02/optimize-your-email-marketing-with-advanced-analytics-features/"/>
@@ -51225,26 +51296,6 @@ The post Optimize your email marketing campaigns with advanced analytics feature
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[HttpClient and certificate validation in Business Central v25]]></title>
-        <id>https://365community.online/httpclient-and-certificate-validation-in-business-central-v25</id>
-        <link href="https://365community.online/httpclient-and-certificate-validation-in-business-central-v25"/>
-        <updated>2024-12-02T22:33:15.000Z</updated>
-        <summary type="html"><![CDATA[You may have heard about a change in Business Central v25 regarding validating remote certificates when calling an external web service. If this is new to you, then please read this blog post from Stefano Demiliani: https://demiliani.com/2024/09/23/dynamics-365-business-central-httpclient-and-remote-certificate-validation-future-changes/ Great, now we are all on the same page: validation… Continue Reading ajk’s Article on their blog HttpClient […]]]></summary>
-        <author>
-            <name>ajkauffmann</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Display Countdown Timer Using Nifty Images In Customer Insights – Journeys]]></title>
-        <id>https://365community.online/display-countdown-timer-using-nifty-images-in-customer-insights-journeys</id>
-        <link href="https://365community.online/display-countdown-timer-using-nifty-images-in-customer-insights-journeys"/>
-        <updated>2024-12-02T17:01:20.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever wanted to add a Countdown Timer to your marketing emails? I WISH this feature existed in Customer Insights – Journeys, maybe one day we will get it. For now, you CAN still do this using a really cool 3rd party bit of functionality that I found thanks to a wonderful person I […]]]></summary>
-        <author>
-            <name>Megan V. Walker</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Microsoft is recognized as a Leader in the 2024 Gartner® Magic Quadrant™ for Cloud ERP for Service-Centric and Product-Centric Enterprises]]></title>
         <id>https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2024/12/02/microsoft-is-recognized-as-a-leader-in-the-2024-gartner-magic-quadrant-for-cloud-erp-for-service-centric-enterprises/</id>
         <link href="https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2024/12/02/microsoft-is-recognized-as-a-leader-in-the-2024-gartner-magic-quadrant-for-cloud-erp-for-service-centric-enterprises/"/>
@@ -51253,56 +51304,6 @@ The post Optimize your email marketing campaigns with advanced analytics feature
 The post Microsoft is recognized as a Leader in the 2024 Gartner® Magic Quadrant™ for Cloud ERP for Service-Centric and Product-Centric Enterprises appeared first on Microsoft Dynamics 365 Blog.]]></summary>
         <author>
             <name>Georg Glantschnig</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Analyze Fixed Asset And Subscription Billing In Power BI]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-analyze-fixed-asset-and-subscription-billing-in-power-bi</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-analyze-fixed-asset-and-subscription-billing-in-power-bi"/>
-        <updated>2024-12-02T15:00:14.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 24th of the new functionality in the section is analyze fixed asset and subscription billing […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Are Scrum Masters Overrated? – YouTube]]></title>
-        <id>https://365community.online/are-scrum-masters-overrated-youtube</id>
-        <link href="https://365community.online/are-scrum-masters-overrated-youtube"/>
-        <updated>2024-12-02T11:24:00.000Z</updated>
-        <summary type="html"><![CDATA[Rethink the role of the scrum master. Two recent events—a thought-provoking article by agile coach Maarten Dalmijn and a leave of absence by Matthew, a beloved scrum master in my team—prompted me to question if scrum masters might be overrated. Comparing scrum teams to sports teams like Ultimate Frisbee, where players self-regulate without referees. Imagine […]]]></summary>
-        <author>
-            <name>Neil Benson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Stay Current With Shopify Connector]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-stay-current-with-shopify-connector</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-stay-current-with-shopify-connector"/>
-        <updated>2024-12-02T11:00:39.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 23rd of the new functionality in the section is stay current with Shopify connector. The […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Escenarios Multiagente: Cómo Transformarán los Proyectos y las Empresas del Futuro]]></title>
-        <id>https://365community.online/escenarios-multiagente-como-transformaran-los-proyectos-y-las-empresas-del-futuro</id>
-        <link href="https://365community.online/escenarios-multiagente-como-transformaran-los-proyectos-y-las-empresas-del-futuro"/>
-        <updated>2024-12-02T10:26:00.000Z</updated>
-        <summary type="html"><![CDATA[Los sistemas multiagente están ganando protagonismo en el ámbito empresarial, ofreciendo una evolución significativa en la manera en que las organizaciones automatizan, escalan y optimizan sus operaciones. Pero, ¿qué significa realmente un escenario multiagente y cómo puede impactar en los proyectos y estrategias empresariales? Este artículo explora el concepto, sus oportunidades,… Continue Reading Javier.Armesto’s Article […]]]></summary>
-        <author>
-            <name>jarmesto</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dynamics 365 Business Central: Partner access control to SaaS tenants.]]></title>
-        <id>https://365community.online/dynamics-365-business-central-partner-access-control-to-saas-tenants</id>
-        <link href="https://365community.online/dynamics-365-business-central-partner-access-control-to-saas-tenants"/>
-        <updated>2024-12-02T08:56:01.000Z</updated>
-        <summary type="html"><![CDATA[Dynamics 365 Business Central version 25 introduces a new feature in the environment’s Admin Center panel: Partner Access. By default, all Dynamics 365 Business Central environments are set up to allow all partner access (very partner with a delegated admin relationship with the customer can access every environment in the tenant). With this new feature, […]]]></summary>
-        <author>
-            <name>Stefano Demiliani</name>
         </author>
     </entry>
     <entry>

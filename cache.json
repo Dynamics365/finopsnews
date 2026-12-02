@@ -568,6 +568,66 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux",
+          "author": "Microsoft Tech Community",
+          "description": "Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App…",
+          "link": "https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux",
+          "publishedOn": "2026-12-02T11:28:22.000Z",
+          "wordCount": 3522,
+          "title": "Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/operationalizing-azure-infrastructure-resiliency-manager",
+          "author": "Microsoft Tech Community",
+          "description": "Executive Summary The true measure of enterprise resilience is the ability to demonstrate that critical business applications can withstand disruption and recover within agreed business objectives. For technology leaders, the challenge is to translate architectural intent into operational assurance. Controlled…",
+          "link": "https://365community.online/operationalizing-azure-infrastructure-resiliency-manager",
+          "publishedOn": "2026-12-02T08:00:00.000Z",
+          "wordCount": 4607,
+          "title": "Operationalizing Azure Infrastructure Resiliency Manager",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/i-wanted-gpt-6-1-sol-and-gpt-6-astra-from-microsoft-foundry-inside-t3-code-heres-how-it-went",
+          "author": "Microsoft Tech Community",
+          "description": "First attempt: wrong target My first pass tested the Foundry endpoint with curl and a small Python script. Both models answered fine. But none of that put them in T3 Code, which is what I actually wanted. Lesson learned: say…",
+          "link": "https://365community.online/i-wanted-gpt-6-1-sol-and-gpt-6-astra-from-microsoft-foundry-inside-t3-code-heres-how-it-went",
+          "publishedOn": "2026-12-02T08:00:00.000Z",
+          "wordCount": 2939,
+          "title": "I wanted GPT 6.1 Sol and GPT 6 Astra from Microsoft Foundry inside T3 Code. Here’s how it went.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/organize-minimal-apis-for-scale-for-large-production-systems",
+          "author": "Microsoft Tech Community",
+          "description": "Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering Audience: Solution Architects, Principal Engineers, Lead Developers, Platform Engineers, Cloud-Native Application Teams Technologies: ASP.NET…",
+          "link": "https://365community.online/organize-minimal-apis-for-scale-for-large-production-systems",
+          "publishedOn": "2026-12-02T05:30:00.000Z",
+          "wordCount": 3301,
+          "title": "Organize Minimal APIs for scale for large production Systems",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/reuse-your-biztalk-host-integration-artifacts-in-logic-apps-standard",
+          "author": "Microsoft Tech Community",
+          "description": "Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server (HIS) has connected those IBM systems to the Windows world, and many organizations reach them from…",
+          "link": "https://365community.online/reuse-your-biztalk-host-integration-artifacts-in-logic-apps-standard",
+          "publishedOn": "2026-12-02T03:49:40.000Z",
+          "wordCount": 3651,
+          "title": "Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/sysprep-under-system-token-is-not-supported",
+          "author": "Microsoft Tech Community",
+          "description": "Applies to: Configuration Manager 2509 update rollup (KB36949461) and later; Windows 11 24H2 and later (build 26100 and later); Windows Server 2025  If your Configuration Manager Build and Capture task sequence suddenly stops with the message below, you are in…",
+          "link": "https://365community.online/sysprep-under-system-token-is-not-supported",
+          "publishedOn": "2026-12-01T07:11:58.000Z",
+          "wordCount": 4335,
+          "title": "Sysprep under SYSTEM token is not supported",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/how-i-put-a-copilot-studio-agent-on-sharepoint-pages-with-spfx-open-source",
           "author": "Billy Peralta",
           "description": "Build a permission-aware Copilot Studio chat in SharePoint with SPFx, Azure Functions and delegated authentication. Open-source code, setup and demo.",
@@ -575,6 +635,26 @@
           "publishedOn": "2026-12-01T05:00:00.000Z",
           "wordCount": 3266,
           "title": "How I Put a Copilot Studio Agent on SharePoint Pages with SPFx (Open Source)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/a-basic-overview-of-query-planning-and-execution-in-postgresql",
+          "author": "Microsoft Tech Community",
+          "description": "This article is part of Microsoft's Perspectives on PostgreSQL series, featuring insights from engineers, contributors, and builders working with PostgreSQL. The author this month is David Rowley, PostgreSQL Contributor and Committer, specializing in query planning and execution.  SQL is a…",
+          "link": "https://365community.online/a-basic-overview-of-query-planning-and-execution-in-postgresql",
+          "publishedOn": "2026-11-30T22:41:46.000Z",
+          "wordCount": 3684,
+          "title": "A basic overview of query planning and execution in PostgreSQL",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/join-us-for-the-vector-data-support-preview-in-microsoft-planetary-computer-pro",
+          "author": "Microsoft Tech Community",
+          "description": "A telecommunications provider planning coverage for a remote region needs to identify mountains above 3,000 meters within its service area before evaluating candidate relay sites. Answering that question should not require the network planning team to download, prepare and filter an…",
+          "link": "https://365community.online/join-us-for-the-vector-data-support-preview-in-microsoft-planetary-computer-pro",
+          "publishedOn": "2026-11-30T21:46:30.000Z",
+          "wordCount": 2461,
+          "title": "Join us for the vector data support preview in Microsoft Planetary Computer Pro",
           "imageUrl": null
         },
         {
@@ -39036,96 +39116,6 @@
           "wordCount": 1096,
           "title": "Microsoft 365 Copilot Pages – YouTube",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/pcf-extended-work-with-linking-in-dataset-pcf-components",
-          "author": "Andrew Butenko",
-          "description": "I have been building PCF control since the early days of this Power Platform Component. Even now, after 5 years of using it, I keep finding interesting challenges. In this case, it was linking and filtration of the data based on the further-then-1 hop way from the “main” dataset entity. Challenge Let’s consider the following […]",
-          "link": "https://365community.online/pcf-extended-work-with-linking-in-dataset-pcf-components",
-          "publishedOn": "2024-12-03T05:52:50.000Z",
-          "wordCount": 1084,
-          "title": "PCF: Extended work with linking in Dataset PCF Components",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-perform-bulk-updates-in-dynamics-365-using-plugins-and-executemultiple-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, we explore how to use Plugins in Dynamics 365 to perform bulk updates effectively, leveraging the power of the Executing multiple request. Learn step-by-step how to: • Implement a plugin triggered by an update event. • Use paging and ExecuteMultiple for optimized performance. • Address common challenges like timeout errors. • Improve […]",
-          "link": "https://365community.online/how-to-perform-bulk-updates-in-dynamics-365-using-plugins-and-executemultiple-youtube",
-          "publishedOn": "2024-12-03T04:45:02.000Z",
-          "wordCount": 1057,
-          "title": "How to perform Bulk Updates in Dynamics 365 using Plugins and ExecuteMultiple – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/httpclient-and-certificate-validation-in-business-central-v25",
-          "author": "ajkauffmann",
-          "description": "You may have heard about a change in Business Central v25 regarding validating remote certificates when calling an external web service. If this is new to you, then please read this blog post from Stefano Demiliani: https://demiliani.com/2024/09/23/dynamics-365-business-central-httpclient-and-remote-certificate-validation-future-changes/ Great, now we are all on the same page: validation… Continue Reading ajk’s Article on their blog HttpClient […]",
-          "link": "https://365community.online/httpclient-and-certificate-validation-in-business-central-v25",
-          "publishedOn": "2024-12-02T22:33:15.000Z",
-          "wordCount": 1038,
-          "title": "HttpClient and certificate validation in Business Central v25",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/display-countdown-timer-using-nifty-images-in-customer-insights-journeys",
-          "author": "Megan V. Walker",
-          "description": "Have you ever wanted to add a Countdown Timer to your marketing emails? I WISH this feature existed in Customer Insights – Journeys, maybe one day we will get it. For now, you CAN still do this using a really cool 3rd party bit of functionality that I found thanks to a wonderful person I […]",
-          "link": "https://365community.online/display-countdown-timer-using-nifty-images-in-customer-insights-journeys",
-          "publishedOn": "2024-12-02T17:01:20.000Z",
-          "wordCount": 1097,
-          "title": "Display Countdown Timer Using Nifty Images In Customer Insights – Journeys",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-analyze-fixed-asset-and-subscription-billing-in-power-bi",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 24th of the new functionality in the section is analyze fixed asset and subscription billing […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-analyze-fixed-asset-and-subscription-billing-in-power-bi",
-          "publishedOn": "2024-12-02T15:00:14.000Z",
-          "wordCount": 1146,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Analyze Fixed Asset And Subscription Billing In Power BI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/are-scrum-masters-overrated-youtube",
-          "author": "Neil Benson",
-          "description": "Rethink the role of the scrum master. Two recent events—a thought-provoking article by agile coach Maarten Dalmijn and a leave of absence by Matthew, a beloved scrum master in my team—prompted me to question if scrum masters might be overrated. Comparing scrum teams to sports teams like Ultimate Frisbee, where players self-regulate without referees. Imagine […]",
-          "link": "https://365community.online/are-scrum-masters-overrated-youtube",
-          "publishedOn": "2024-12-02T11:24:00.000Z",
-          "wordCount": 1265,
-          "title": "Are Scrum Masters Overrated? – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-stay-current-with-shopify-connector",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 23rd of the new functionality in the section is stay current with Shopify connector. The […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-stay-current-with-shopify-connector",
-          "publishedOn": "2024-12-02T11:00:39.000Z",
-          "wordCount": 1128,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Stay Current With Shopify Connector",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/escenarios-multiagente-como-transformaran-los-proyectos-y-las-empresas-del-futuro",
-          "author": "jarmesto",
-          "description": "Los sistemas multiagente están ganando protagonismo en el ámbito empresarial, ofreciendo una evolución significativa en la manera en que las organizaciones automatizan, escalan y optimizan sus operaciones. Pero, ¿qué significa realmente un escenario multiagente y cómo puede impactar en los proyectos y estrategias empresariales? Este artículo explora el concepto, sus oportunidades,… Continue Reading Javier.Armesto’s Article […]",
-          "link": "https://365community.online/escenarios-multiagente-como-transformaran-los-proyectos-y-las-empresas-del-futuro",
-          "publishedOn": "2024-12-02T10:26:00.000Z",
-          "wordCount": 1083,
-          "title": "Escenarios Multiagente: Cómo Transformarán los Proyectos y las Empresas del Futuro",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/dynamics-365-business-central-partner-access-control-to-saas-tenants",
-          "author": "Stefano Demiliani",
-          "description": "Dynamics 365 Business Central version 25 introduces a new feature in the environment’s Admin Center panel: Partner Access. By default, all Dynamics 365 Business Central environments are set up to allow all partner access (very partner with a delegated admin relationship with the customer can access every environment in the tenant). With this new feature, […]",
-          "link": "https://365community.online/dynamics-365-business-central-partner-access-control-to-saas-tenants",
-          "publishedOn": "2024-12-02T08:56:01.000Z",
-          "wordCount": 1085,
-          "title": "Dynamics 365 Business Central: Partner access control to SaaS tenants.",
-          "imageUrl": null
         }
       ]
     },
@@ -39796,6 +39786,16 @@
       "feedUrl": "https://alexdmeyer.com/feed/",
       "siteUrl": "https://alexdmeyer.com/",
       "articles": [
+        {
+          "id": "https://alexdmeyer.com/?p=4100",
+          "author": "Alex",
+          "description": "While getting ready to present my session on ‘Mining D365 F&SC Data with AI for Administration Wins’ at the upcoming Convergence conference, I had the opportunity to take a second look at two previous AI focused projects / blog posts I made earlier this year. As I started going through them both I quickly realized […]\nThe post Revisiting AI Data Analysis and MCP Agents for D365FSC appeared first on Alex Meyer.",
+          "link": "https://alexdmeyer.com/2026/12/02/revisiting-ai-data-analysis-and-mcp-agents-for-d365fsc/",
+          "publishedOn": "2026-12-02T17:34:31.000Z",
+          "wordCount": 7374,
+          "title": "Revisiting AI Data Analysis and MCP Agents for D365FSC",
+          "imageUrl": "https://alexdmeyer.com/wp-content/uploads/2026/12/Revisiting-AI-Data-Analysis-and-MCP-Agents-for-D365FSC.png"
+        },
         {
           "id": "https://alexdmeyer.com/?p=4074",
           "author": "Alex",
