@@ -281,16 +281,6 @@
           "wordCount": 2974,
           "title": "D365 FO Export package using Rest API",
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDcZbrlGLeElOywOhHYM8izdlLex09nlFrYiB2zzkapDTBQsBmdJ6Y1gLfENA3cLyRwY9O-EtpkRrHxDLwQg0JHvDBxSkdO8qjeOnVWqEwqC1xMlIcT9qQrU7A_LcJmshJ90dA-pqF3U5jzDYmIq8X8PkKaKmNKnW0bcObrdBB72A8y_7I_ZRbxDQqoqM/w1200-h630-p-k-no-nu/Screenshot_1.jpg"
-        },
-        {
-          "id": "https://kishoredynamics11.blogspot.com/2024/12/import-package-in-d365-using-rest-api.html",
-          "author": null,
-          "description": "Import package to D365 using Rest API.\n\n\n1. Before importing the package, we have to upload it into the blob. by triggering the below URL to get the Azure Write URL. You need to pass the UniqueFileName.\nURL : \nPOST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.GetAzureWriteUrl\nInput parameters : \n{\n    \"uniqueFileName\":\"<string>\"\n}\n\n2.It will return a 200 OK response with the AzureWriteURL.\n\n3.Copy the URL from the previous step's response and paste it into a new request. \n4.I have used Postman for this process. So In headers, add the required key and value; otherwise, it will throw an error.\nKey   : x-ms-blob-type\nValue : BlockBlob\n\n\n\n\n\n5.While triggering this, use the PUT method. Under binary, upload the file and click send.\n\n\n\n\n\n6.If the file is successfully added to the temporary blob URL, the system will return a 201 Created status.\n7.Create an import project and add the required data entities.\n\n\n\n\n\n8.After this, trigger the ImportFromPackage URL. The required parameters should be passed.\nURL : \nPOST: {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.ImportFromPackage\nInput parameters : \n{\n    \"packageUrl\":\"URL from 1st step\",\n    \"definitionGroupId\":\"Import Data project name\",\n    \"executionId\":\"<string>\",\n    \"execute\":<bool>,\n    \"overwrite\":<bool>,\n    \"legalEntityId\":\"<string>\"\n}\n\n\n\n\n\n9. The system will return a 200 OK response and an execution ID.\n10. Go to job history and you will find a new transaction.\n\n\n\n\n\n11. Once it is processed, you will find the data in the staging and main tables.\n\n\n\n\n\n\n\n\n\n\n\n\nKeep Daxing!!",
-          "link": "https://kishoredynamics11.blogspot.com/2024/12/import-package-in-d365-using-rest-api.html",
-          "publishedOn": "2024-12-03T10:23:00.000Z",
-          "wordCount": 2972,
-          "title": "Import package in D365 using Rest API.",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizuXYKlVSQkGQoc2L3A_5KrqRnLHf_KupHkFzShkw3XcsCKA8Z3WcGuUF8kKmBSbyZcp8dBJJ6Z_tkZHne8GpmNE40uFI9-b0nXB47Bf0V5UEs_0tSmoMnRBWqazDSrGzHp6cu0D2Cqli4RRZaZSfQaLvytwIZjKbGC0Fy4PIvbzjQrWIshPVxmoKgVDU/w1200-h630-p-k-no-nu/Screenshot_7.jpg"
         }
       ]
     },
@@ -567,6 +557,66 @@
       "feedUrl": "https://365community.online/feed",
       "siteUrl": "https://365community.online",
       "articles": [
+        {
+          "id": "https://365community.online/segmentation-update",
+          "author": "Malin Martnes",
+          "description": "A new feature in the November release makes building segments easier by allowing users to rename numbered blocks and optionally change their colours. This helps identify which query belongs to each block, reducing confusion when working with multiple segments. Though…",
+          "link": "https://365community.online/segmentation-update",
+          "publishedOn": "2026-12-03T15:59:06.000Z",
+          "wordCount": 1598,
+          "title": "Segmentation update!",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/agentic-erp-is-slashing-the-exception-queue",
+          "author": "Dag Calafell",
+          "description": "Order automation used to stop at the first transaction without a written rule. Agents in Dynamics 365 learn from each correction, and one manufacturer reached 50% touchless orders in year one.",
+          "link": "https://365community.online/agentic-erp-is-slashing-the-exception-queue",
+          "publishedOn": "2026-12-03T15:29:29.000Z",
+          "wordCount": 2872,
+          "title": "Agentic ERP Is Slashing the Exception Queue",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/rebuilding-infopath-list-forms-in-sharepoint-online-with-an-spfx-form-customizer-open-source",
+          "author": "Billy Peralta",
+          "description": "Rebuild legacy InfoPath list forms with an open-source SPFx Form Customizer for SharePoint Online, with rules, validation and cascading lookups.",
+          "link": "https://365community.online/rebuilding-infopath-list-forms-in-sharepoint-online-with-an-spfx-form-customizer-open-source",
+          "publishedOn": "2026-12-03T09:00:00.000Z",
+          "wordCount": 2832,
+          "title": "Rebuilding InfoPath List Forms in SharePoint Online with an SPFx Form Customizer (Open Source)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/copilot-quota-and-ai-consumption-in-business-central",
+          "author": "Stefano Demiliani",
+          "description": "Agents and a growing set of AI features in Business Central are no longer free to run without limits. They … More",
+          "link": "https://365community.online/copilot-quota-and-ai-consumption-in-business-central",
+          "publishedOn": "2026-12-03T08:19:27.000Z",
+          "wordCount": 2817,
+          "title": "Copilot Quota and AI consumption in Business Central.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/revisiting-ai-data-analysis-and-mcp-agents-for-d365fsc",
+          "author": "Alex Meyer",
+          "description": "While getting ready to present my session on ‘Mining D365 F&SC Data with AI for Administration Wins’ at the upcoming Convergence conference, I had the opportunity to take a second look at two previous AI focused projects / blog posts…",
+          "link": "https://365community.online/revisiting-ai-data-analysis-and-mcp-agents-for-d365fsc",
+          "publishedOn": "2026-12-02T17:34:31.000Z",
+          "wordCount": 4905,
+          "title": "Revisiting AI Data Analysis and MCP Agents for D365FSC",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/can-you-check-an-ai-answer-the-document-page-and-version-behind-a-sharepoint-citation",
+          "author": "Kaspars Jurjāns",
+          "description": "A citation under an AI answer only counts as proof if a person can follow it back to the right document, the right page and the version that was in force.",
+          "link": "https://365community.online/can-you-check-an-ai-answer-the-document-page-and-version-behind-a-sharepoint-citation",
+          "publishedOn": "2026-12-02T14:59:56.000Z",
+          "wordCount": 3092,
+          "title": "Can You Check an AI Answer? The Document, Page and Version Behind a SharePoint Citation",
+          "imageUrl": null
+        },
         {
           "id": "https://365community.online/deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-azure-app-service-for-linux",
           "author": "Microsoft Tech Community",
@@ -38996,126 +39046,6 @@
           "wordCount": 1134,
           "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Submit IRS 1099 Forms Electronically To IRIS",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-copilot-with-agent-capabilities-to-automate-sales-order-taking",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 15th of the new functionality in the section is use Copilot with agent capabilities to […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-copilot-with-agent-capabilities-to-automate-sales-order-taking",
-          "publishedOn": "2024-12-04T11:00:18.000Z",
-          "wordCount": 1143,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Use Copilot With Agent Capabilities To Automate Sales Order-Taking",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-master-bulk-deletion-in-dynamics-365-step-by-step-solution-guide-youtube",
-          "author": "Manish chauhan",
-          "description": "Learn how to efficiently manage and remove records in Dynamics 365 with the built-in Bulk Deletion feature. In this video, we explore the step-by-step process to configure bulk deletion jobs, automate cleanup tasks, and ensure your data stays organized. #dynamics365 #BulkDeletion #datamanagement #crm #microsoftdynamics #datacleanup #automation #crmmanagement #efficientworkflows #DynamicsTips #tutorial #techtutorial #microsoftsoftware source",
-          "link": "https://365community.online/how-to-master-bulk-deletion-in-dynamics-365-step-by-step-solution-guide-youtube",
-          "publishedOn": "2024-12-04T11:00:04.000Z",
-          "wordCount": 1036,
-          "title": "How to master Bulk Deletion in Dynamics 365 | Step-by-Step Solution Guide – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/business-central-codeunit-afs-file-client-usable-with-saas-token-and-shared-key",
-          "author": "Roberto Stefanetti",
-          "description": "I have already talked about it in a previous post, I return to the topic because I find it interesting. In this post I show a scenario in which I use some methods that I consider extremely useful (and all with authorization access via token) to perform some operations on files and directories. Test scenario […]",
-          "link": "https://365community.online/business-central-codeunit-afs-file-client-usable-with-saas-token-and-shared-key",
-          "publishedOn": "2024-12-04T10:27:31.000Z",
-          "wordCount": 1122,
-          "title": "Business Central Codeunit “AFS File Client” – usable with SaaS Token and Shared Key",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/las-novedades-de-business-central-para-diciembre-nuestro-erp-se-viste-de-navidad-%e2%9c%a8%f0%9f%98%85",
-          "author": "jarmesto",
-          "description": "Diciembre llega con su habitual espíritu festivo, y Business Central no es la excepción. Microsoft ha preparado un regalo adelantado para todos sus usuarios con un conjunto de nuevas funcionalidades que prometen mejorar la productividad, optimizar procesos y simplificar la vida de las empresas. Estas novedades, que forman parte de la Wave 2 de 2024, […]",
-          "link": "https://365community.online/las-novedades-de-business-central-para-diciembre-nuestro-erp-se-viste-de-navidad-%e2%9c%a8%f0%9f%98%85",
-          "publishedOn": "2024-12-04T08:00:00.000Z",
-          "wordCount": 1113,
-          "title": "Las novedades de Business Central para diciembre: ¡Nuestro ERP se viste de Navidad ! ✨😅",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/2024-october-and-november-dc-chapter-meetings",
-          "author": "Kylie Kiser",
-          "description": "Engaged crowd for the November DC Chapter meeting! Let’s quickly recap the 2024 October and November DC Chapter Meetings! These meetings featured great networking and educational presentations. Extending Copilot with Pro-Code Learn about code first copilot actions from Michael Ochs and Aiden Kaskela. Power Automate Performance Sean Astrakhan engaged our audience… Continue Reading Kylie Kiser’s […]",
-          "link": "https://365community.online/2024-october-and-november-dc-chapter-meetings",
-          "publishedOn": "2024-12-03T16:14:00.000Z",
-          "wordCount": 1021,
-          "title": "2024 October and November DC Chapter Meetings",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-refreshed-demo-data-for-sustainability",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 25th of the new functionality in the section is use refreshed demo data for Sustainability. […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-refreshed-demo-data-for-sustainability",
-          "publishedOn": "2024-12-03T15:00:34.000Z",
-          "wordCount": 1129,
-          "title": "New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Use Refreshed Demo Data For Sustainability",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-enter-data-into-data-verse-without-using-forms-in-dynamics-365-ce-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, we will show you how to enter data into Data Verse in Microsoft Dynamics 365 Customer Engagement (CE) without using traditional forms. This approach can save time and help automate data entry, providing you with more control and flexibility over your Dynamics 365 environment. Make relatable hastags #microsoftdynamics #DataVerse #customerengagement #dataautomation #NoCodeSolutions […]",
-          "link": "https://365community.online/how-to-enter-data-into-data-verse-without-using-forms-in-dynamics-365-ce-youtube",
-          "publishedOn": "2024-12-03T11:42:21.000Z",
-          "wordCount": 1054,
-          "title": "How to enter Data into Data Verse without using Forms in Dynamics 365 CE – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/prevent-duplicate-icons-in-the-focused-view-of-the-side-pane-in-dynamics-365-crm",
-          "author": "Inogic",
-          "description": "Recently while working on adding a sidepane dynamically using code on my custom model-driven app, I encountered an issue that led to a double icon display when I clicked on the “Focussed View” button, which caused the UI to become cluttered and messy. In this blog, I’ll walk you through the issue I faced, the […]",
-          "link": "https://365community.online/prevent-duplicate-icons-in-the-focused-view-of-the-side-pane-in-dynamics-365-crm",
-          "publishedOn": "2024-12-03T11:07:09.000Z",
-          "wordCount": 1386,
-          "title": "Prevent Duplicate Icons in the Focused View of the Side Pane in Dynamics 365 CRM",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-series-index",
-          "author": "Ian Grieve",
-          "description": "This article is part of the Word Template Mail Merge in Business Central series, but articles within it will also be part of the larger ongoing In Microsoft Dynamics 365 Business Central, how do I… and In Microsoft Dynamics 365 Business Central (Administration), how do I… series which I am posting as I familiarise myself […]",
-          "link": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-series-index",
-          "publishedOn": "2024-12-03T11:00:33.000Z",
-          "wordCount": 1102,
-          "title": "Source Codes in Microsoft Dynamics 365 Business Central: Series Index",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/sustainable-christmas-2024-lets-celebrate-mindfully",
-          "author": "Inogic",
-          "description": "Dear Team, With the approaching holiday season, we’re all set to celebrate Christmas with joy and togetherness!As responsible global citizens, how about starting a new tradition this time? How about embracing sustainability—giving back to the planet as much as we give to each other? Together, we can create memories while being mindful of our environment. […]",
-          "link": "https://365community.online/sustainable-christmas-2024-lets-celebrate-mindfully",
-          "publishedOn": "2024-12-03T10:27:42.000Z",
-          "wordCount": 1279,
-          "title": "Sustainable Christmas 2024: Let’s Celebrate Mindfully!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/microsoft-365-copilot-pages",
-          "author": "Dian Taylor",
-          "description": "It rained (or should I say poured?) new features last September, during the Power Platform Community Conference and the Microsoft Copilot Wave 2 event. I even wrote an article and recorded a video about the top announcements at the Power Platform Community Conference to make sure you wouldn’t miss out! If you haven’t read the […]",
-          "link": "https://365community.online/microsoft-365-copilot-pages",
-          "publishedOn": "2024-12-03T09:08:00.000Z",
-          "wordCount": 1055,
-          "title": "Microsoft 365 Copilot Pages",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/microsoft-365-copilot-pages-youtube",
-          "author": "Dian Taylor",
-          "description": "Microsoft 365 Copilot Pages One of the features that was announced back in September is Microsoft 365 Copilot Pages. This feature is part of Microsoft 365 Copilot, but Microsoft announced that this feature will also become available for the free Microsoft Copilot (for users signed in with a Microsoft Entra account) at a later date. […]",
-          "link": "https://365community.online/microsoft-365-copilot-pages-youtube",
-          "publishedOn": "2024-12-03T09:06:00.000Z",
-          "wordCount": 1096,
-          "title": "Microsoft 365 Copilot Pages – YouTube",
-          "imageUrl": null
         }
       ]
     },
@@ -45141,6 +45071,16 @@
       "feedUrl": "https://ax.docentric.com/blog/feed/",
       "siteUrl": "https://ax.docentric.com/blog/",
       "articles": [
+        {
+          "id": "https://ax.docentric.com/?p=35923",
+          "author": "Miha Vuk",
+          "description": "In mid-November 2026, Microsoft released a public preview of business skills in D365FO. That is a big game changer allowing you to include your custom knowledge and business processes in your agentic work on a completely new level. Skills can be defined by a developer […]\nThe post D365FO Business Skills in AOT appeared first on Docentric AX.",
+          "link": "https://ax.docentric.com/d365fo-business-skills-in-aot/",
+          "publishedOn": "2026-12-03T10:54:24.000Z",
+          "wordCount": 12563,
+          "title": "D365FO Business Skills in AOT",
+          "imageUrl": "https://ax.docentric.com/wp-content/uploads/2026/12/D365Blog_BusinessSkillsInAOT_Title.png"
+        },
         {
           "id": "https://ax.docentric.com/?p=35770",
           "author": "Marko Panjan",
