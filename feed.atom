@@ -2,10 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-04T00:19:46.339Z</updated>
+    <updated>2026-12-05T06:44:02.199Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[What’s New in Microsoft Teams | October – December 2026]]></title>
+        <id>https://365community.online/whats-new-in-microsoft-teams-october-december-2026</id>
+        <link href="https://365community.online/whats-new-in-microsoft-teams-october-december-2026"/>
+        <updated>2026-12-04T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Teams is evolving from a place where people and agents talk about work to one where they get work done together. AI shows up across the whole experience. You can turn any search into a conversation with Copilot on mobile,…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide]]></title>
+        <id>https://365community.online/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only-vnet-peering-a-step-by-step-guide</id>
+        <link href="https://365community.online/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only-vnet-peering-a-step-by-step-guide"/>
+        <updated>2026-12-04T10:16:01.000Z</updated>
+        <summary type="html"><![CDATA[By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Land Your Offer – Anatomy of Revenue Generating Partner Offer – Part 5 – Agents]]></title>
+        <id>https://365community.online/land-your-offer-anatomy-of-revenue-generating-partner-offer-part-5-agents</id>
+        <link href="https://365community.online/land-your-offer-anatomy-of-revenue-generating-partner-offer-part-5-agents"/>
+        <updated>2026-12-04T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Every business runs on work no ready-made tool was designed for. This post turns building agents for that work into an engagement you plan once and deliver again and again: prioritise, build, adopt, run, then start on the next agent.…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing an Agent Skill for Exam Grading: Architecture, Preflight, and Computer Vision Pipeline]]></title>
+        <id>https://365community.online/designing-an-agent-skill-for-exam-grading-architecture-preflight-and-computer-vision-pipeline</id>
+        <link href="https://365community.online/designing-an-agent-skill-for-exam-grading-architecture-preflight-and-computer-vision-pipeline"/>
+        <updated>2026-12-04T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In this 5-part Microsoft MVP technical series, we dissect the architecture of Azure Handwriting Grader Skills—an open-source, enterprise-grade system designed to grade handwritten exams with human-in-the-loop oversight on Azure OpenAI. The hardest engineering problem in real-world AI is rarely the…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hiring a SharePoint Migration Consultant: What to Ask Before You Sign]]></title>
+        <id>https://365community.online/hiring-a-sharepoint-migration-consultant-what-to-ask-before-you-sign</id>
+        <link href="https://365community.online/hiring-a-sharepoint-migration-consultant-what-to-ask-before-you-sign"/>
+        <updated>2026-12-04T04:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Hiring a SharePoint migration consultant? The questions to ask, what a good answer sounds like, red flags in a proposal, and a checklist to use before you sign.]]></summary>
+        <author>
+            <name>Billy Peralta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Congrats to the Winners of the 2026 MECC & MEWC!]]></title>
+        <id>https://365community.online/congrats-to-the-winners-of-the-2026-mecc-mewc</id>
+        <link href="https://365community.online/congrats-to-the-winners-of-the-2026-mecc-mewc"/>
+        <updated>2026-12-03T21:39:21.000Z</updated>
+        <summary type="html"><![CDATA[The 2026 Microsoft Excel World Championship and Microsoft Excel Collegiate Challenge brought another thrilling season of Excel esports to a close at the HyperX Esports Arena in Las Vegas. Competitors from around the world came together to showcase their extraordinary…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Segmentation update!]]></title>
         <id>https://365community.online/segmentation-update</id>
@@ -50984,67 +51044,6 @@ In a previous article, I wrote about the fastest ways in insert data but only lo
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Use The E-Documents Framework In The Spanish Version]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-the-e-documents-framework-in-the-spanish-version</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-use-the-e-documents-framework-in-the-spanish-version"/>
-        <updated>2024-12-05T15:00:22.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 15th of the new functionality in the section is use the e-documents framework in the […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Setting Autonumber Seed in a Managed Solution in Power Platform]]></title>
-        <id>https://365community.online/setting-autonumber-seed-in-a-managed-solution-in-power-platform</id>
-        <link href="https://365community.online/setting-autonumber-seed-in-a-managed-solution-in-power-platform"/>
-        <updated>2024-12-05T13:33:40.000Z</updated>
-        <summary type="html"><![CDATA[Some details in the Power Platform are intentionally excluded from the solutions. Still, most of us developers think they are part of them—unless we read enough about the docs (which is boooring).One example is Seed for columns that have the type Autonumber. As far as I know, the seed is not stored in our tables or columns; it […]]]></summary>
-        <author>
-            <name>Jonas Rapp ᴹᴠᴾ ??</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Hide Command Bar Ribbon Buttons in Model-Driven Power Apps & Dynamics 365 CE MSCRM – YouTube]]></title>
-        <id>https://365community.online/how-to-hide-command-bar-ribbon-buttons-in-model-driven-power-apps-dynamics-365-ce-mscrm-youtube</id>
-        <link href="https://365community.online/how-to-hide-command-bar-ribbon-buttons-in-model-driven-power-apps-dynamics-365-ce-mscrm-youtube"/>
-        <updated>2024-12-05T13:30:23.000Z</updated>
-        <summary type="html"><![CDATA[In this video, I’ll show you how to hide command bar buttons easily in Model-driven Power Apps and Dynamics 365 Customer Engagement (CE). This tutorial will guide you step-by-step through the process. Learn how to manage and control the visibility of buttons on the command bar and optimize your app’s user experience. #powerapps #dynamics365 #ModelDrivenApps […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Source Codes in Microsoft Dynamics 365 Business Central: Understand Source Codes]]></title>
-        <id>https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-understand-source-codes</id>
-        <link href="https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-understand-source-codes"/>
-        <updated>2024-12-05T11:00:50.000Z</updated>
-        <summary type="html"><![CDATA[This article is part of the Source Codes in Microsoft Dynamics 365 Business Central and of the larger ongoing In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Explorando los sistemas multiagente de Microsoft: hacia una IA colaborativa y transformadora]]></title>
-        <id>https://365community.online/explorando-los-sistemas-multiagente-de-microsoft-hacia-una-ia-colaborativa-y-transformadora</id>
-        <link href="https://365community.online/explorando-los-sistemas-multiagente-de-microsoft-hacia-una-ia-colaborativa-y-transformadora"/>
-        <updated>2024-12-05T08:24:00.000Z</updated>
-        <summary type="html"><![CDATA[Los sistemas multiagente están cambiando la forma en que la inteligencia artificial impacta nuestras vidas, y Microsoft está a la vanguardia de este desarrollo. En este artículo, me gustaría explorar la evolución de los sistemas multiagente de Microsoft, tomando como base el artículo recientemente publicado en la TechCommunity de Microsoft: «The Evolution of AI Frameworks:… […]]]></summary>
-        <author>
-            <name>jarmesto</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[React and Fluent based virtual code components are now generally available]]></title>
-        <id>https://www.microsoft.com/en-us/power-platform/blog/power-apps/react-and-fluent-based-virtual-code-components-are-now-generally-available/</id>
-        <link href="https://www.microsoft.com/en-us/power-platform/blog/power-apps/react-and-fluent-based-virtual-code-components-are-now-generally-available/"/>
-        <updated>2024-12-04T20:45:09.000Z</updated>
-        <summary type="html"><![CDATA[We are excited to announce the general availability of React and Fluent-based virtual code components in Microsoft Power Apps
-The post React and Fluent based virtual code components are now generally available appeared first on Microsoft Power Platform Blog.]]></summary>
-        <author>
-            <name>Hemant Gaur</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Deprecation of VAT return direct submission to UK MTD in Dynamics 365 Finance for on-premises deployments]]></title>
         <id>https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2024/12/04/dynamics-365-finance-uk-mtd-vat-integration-deprecation/</id>
         <link href="https://www.microsoft.com/en-us/dynamics-365/blog/it-professional/2024/12/04/dynamics-365-finance-uk-mtd-vat-integration-deprecation/"/>
@@ -51054,103 +51053,6 @@ Due to security requirements, we must modify our implementation approach and can
 The post Deprecation of VAT return direct submission to UK MTD in Dynamics 365 Finance for on-premises deployments  appeared first on Microsoft Dynamics 365 Blog.]]></summary>
         <author>
             <name>Elizaveta Golub</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What’s new in Power Apps: November 2024 Feature Update]]></title>
-        <id>https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-apps-november-2024-feature-update/</id>
-        <link href="https://www.microsoft.com/en-us/power-platform/blog/power-apps/whats-new-in-power-apps-november-2024-feature-update/"/>
-        <updated>2024-12-04T18:08:29.000Z</updated>
-        <summary type="html"><![CDATA[AI-powered Development Check out some of our latest improvements in this month’s Power Apps Pulse! This month, it’s all about adding that shine! Power Apps Studio has a fresh new look, we’ve given you more ways to add web resources, and now you can customize your modern themes to get exactly the right color at each
-The post What’s new in Power Apps: November 2024 Feature Update appeared first on Microsoft Power Platform Blog.]]></summary>
-        <author>
-            <name>Clay Wesener</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Submit IRS 1099 Forms Electronically To IRIS]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-submit-irs-1099-forms-electronically-to-iris</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-submit-irs-1099-forms-electronically-to-iris"/>
-        <updated>2024-12-04T15:00:46.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 14th of the new functionality in the section is submit IRS 1099 forms electronically to […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[D365 FO Export package using Rest API]]></title>
-        <id>https://kishoredynamics11.blogspot.com/2024/12/d365-fo-export-package-using-rest-api.html</id>
-        <link href="https://kishoredynamics11.blogspot.com/2024/12/d365-fo-export-package-using-rest-api.html"/>
-        <updated>2024-12-04T12:57:00.000Z</updated>
-        <summary type="html"><![CDATA[D365 FO Export package.
-1.Create the export project in Data Management and add the required data entities to the export project.
-
-Start the process:
-2.Trigger the below URL with the required parameters to export the data in package.
-
-You can assign an execution ID, otherwise, the system will generate the ID.
-
-
-URL : 
-
-POST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.ExportToPackage
-Input parameters:
-
-{
-    "definitionGroupId":"<Data project name>",
-    "packageName":"<Name to use for downloaded file.>",
-    "executionId":"<Execution Id if it is a rerun>",
-    "reExecute":<bool>,
-    "legalEntityId":"<Legal entity Id>"
-}
-
-
-
-
-
-
-3.In response, the system will send a 200k response and return the execution ID in the response payload.
-4.In job history, you will find the transaction.
-
-
-
-
-
-Get or Download file:
-5.Trigger getExportedPackageURL to retrieve the package, passing the execution ID as an input parameter.
-URL : 
-POST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.GetExportedPackageUrl
-Input parameters:
-{"executionId":"<Execution Id>"}
-
-
-
-
-
-6.The system will return the temporary blob URL in the value field. By using this URL, you can download the file.
-Output:
-
-
-
-
-
-Get the status:
-7. In some scenarios, the data is huge and the system will take some time to process. In such cases, the above step will not work immediately. Before that, we need to check the status of that transaction.
-8.To get the status of the transaction, trigger the below URL and pass the execution ID as an input parameter.
-URL : 
-POST : {Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.GetExecutionSummaryStatus
-Input parameters:
-{"executionId":"<executionId>"}
-
-
-
-
-
-
-
-Keep Daxing!!]]></summary>
-        <author>
-            <name>Dynamics World</name>
         </author>
     </entry>
     <entry>
