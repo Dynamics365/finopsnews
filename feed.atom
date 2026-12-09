@@ -2,10 +2,86 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-08T10:18:13.941Z</updated>
+    <updated>2026-12-09T10:21:31.573Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ALDC: from assisted agents to an agent factory]]></title>
+        <id>https://365community.online/aldc-from-assisted-agents-to-an-agent-factory</id>
+        <link href="https://365community.online/aldc-from-assisted-agents-to-an-agent-factory"/>
+        <updated>2026-12-09T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[For a long time, working with agents in AL has meant having a person next to every step: to launch them, to validate what they did, and to review the result. With ALDC on Claude Code I wanted to take…]]></summary>
+        <author>
+            <name>jarmesto</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Electronic Reporting Generated File Naming Issue – Analysis and Solution D365 F&O]]></title>
+        <id>https://d365fotechexpert.blogspot.com/2026/12/electronic-reporting-generated-file.html</id>
+        <link href="https://d365fotechexpert.blogspot.com/2026/12/electronic-reporting-generated-file.html"/>
+        <updated>2026-12-09T05:17:32.604Z</updated>
+        <summary type="html"><![CDATA[Purpose
+The purpose of this document is to explain the approach implemented to address the file naming issue for e-Invoice documents generated through Electronic Reporting (ER) in Microsoft Dynamics 365 Finance and Operations (D365FO).
+Currently, when invoice documents are generated using Electronic Reporting, the system stores the generated files in the Electronic Reporting Jobs history using automatically generated or system-defined file names. Since these file names do not contain meaningful business information such as the invoice number, users face difficulties in identifying the appropriate invoice document.
+This enhancement is intended to:
+Enable users to easily identify invoice documents from ER job history.
+Improve usability when reviewing, downloading, and sharing invoice files.
+…]]></summary>
+        <author>
+            <name>D365 F&amp;O TechExpert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What is the feature switch: Check contact consent in real-time journeys]]></title>
+        <id>https://365community.online/what-is-the-feature-switch-check-contact-consent-in-real-time-journeys</id>
+        <link href="https://365community.online/what-is-the-feature-switch-check-contact-consent-in-real-time-journeys"/>
+        <updated>2026-12-08T20:13:37.000Z</updated>
+        <summary type="html"><![CDATA[The “Check contact consent in real-time journeys” feature prioritises contact-level Email and Bulk Email settings before consulting consent records. “Do not Allow” blocks all relevant messages, regardless of recorded consent, while “Allow” permits consent-record checks. It creates dual consent sources,…]]></summary>
+        <author>
+            <name>Malin Martnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Copilot Studio | The Switch That Breaks Environment Copy]]></title>
+        <id>https://365community.online/copilot-studio-the-switch-that-breaks-environment-copy</id>
+        <link href="https://365community.online/copilot-studio-the-switch-that-breaks-environment-copy"/>
+        <updated>2026-12-08T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[There is a switch in Microsoft Entra that will stop you from copying a Copilot Studio environment. It stops restores as well. It also stops brand new agents from getting an identity at all. You did not create the thing…]]></summary>
+        <author>
+            <name>Mariano Gomez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What’s New in X++ Development: X++ References Tab in Visual Studio]]></title>
+        <id>https://www.paragchapre.com/?p=17430</id>
+        <link href="https://www.paragchapre.com/new-xpp-references-tab-visual-studio-d365fo/"/>
+        <updated>2026-12-08T11:08:52.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft Dynamics 365 Finance and Operations development continues to evolve, bringing improvements that make X++ development easier, faster, and more efficient. One useful addition for developers is the new X++ References tab in Visual Studio, which provides additional options for exploring and organizing references in X++ code. When working with complex X++ customizations, understanding where…]]></summary>
+        <author>
+            <name>Parag Chapre</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Control Which Dynamics 365 Appointments Sync to Outlook Using XrmToolBox  Sync Filter Manager]]></title>
+        <id>https://365community.online/how-to-control-which-dynamics-365-appointments-sync-to-outlook-using-xrmtoolbox-sync-filter-manager</id>
+        <link href="https://365community.online/how-to-control-which-dynamics-365-appointments-sync-to-outlook-using-xrmtoolbox-sync-filter-manager"/>
+        <updated>2026-12-08T05:38:14.000Z</updated>
+        <summary type="html"><![CDATA[In Dynamics 365, Server-Side Synchronisation allows appointments created in Dynamics 365 to synchronise with Outlook. However, there are scenarios where we may not want every appointment to appear in a user’s Outlook calendar. In this article, we’ll explore how we…]]></summary>
+        <author>
+            <name>Nishant Rana</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Using Outlook Categories to Track Emails and Appointments in Dynamics 365]]></title>
+        <id>https://365community.online/using-outlook-categories-to-track-emails-and-appointments-in-dynamics-365</id>
+        <link href="https://365community.online/using-outlook-categories-to-track-emails-and-appointments-in-dynamics-365"/>
+        <updated>2026-12-08T05:17:52.000Z</updated>
+        <summary type="html"><![CDATA[Dynamics 365 supports tracking Outlook emails and appointments through Server-Side Synchronisation using the Tracked to Dynamics 365 Outlook category. One useful aspect of this approach is that we do not need to deploy or use the Dynamics 365 App for…]]></summary>
+        <author>
+            <name>Nishant Rana</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[SharePoint Migration Tools vs. a Consultant: When Can You Do It Yourself?]]></title>
         <id>https://365community.online/sharepoint-migration-tools-vs-a-consultant-when-can-you-do-it-yourself</id>
@@ -50794,26 +50870,6 @@ In this article, we'll go through various performance related tests I ran agains
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Knowing These 5 Tricks Will Definitely Create Your Catering Solutions Look Outstanding]]></title>
-        <id>https://365community.online/knowing-these-5-tricks-will-definitely-create-your-catering-solutions-look-outstanding</id>
-        <link href="https://365community.online/knowing-these-5-tricks-will-definitely-create-your-catering-solutions-look-outstanding"/>
-        <updated>2024-12-09T21:34:17.000Z</updated>
-        <summary type="html"><![CDATA[Food catering Companies encompasses all food preparation and service that happens beyond a bistro’s dining-room. This features providing for organization events and weddings. This kind of solution is a lot more durable than smorgasbord or plated food catering, providing a raised expertise along with specialist personnel. It may additionally consist of added menu holiday accommodations […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Greatest Cbd Pet Deals With Honors: 6 Factors Why They Don’t Job & What You Can possibly do Concerning It]]></title>
-        <id>https://365community.online/greatest-cbd-pet-deals-with-honors-6-factors-why-they-dont-job-what-you-can-possibly-do-concerning-it</id>
-        <link href="https://365community.online/greatest-cbd-pet-deals-with-honors-6-factors-why-they-dont-job-what-you-can-possibly-do-concerning-it"/>
-        <updated>2024-12-09T19:28:26.000Z</updated>
-        <summary type="html"><![CDATA[Surprises are actually a significant component of any dog parent’s lifestyle. They provide a beneficial reinforcement for training, assist bond with the family pets, and can easily also provide wellness supplements and also nutritional help. best stress gummies Separation stress is a popular issue for canines and also CBD may assist them rest when they […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Pipeline optimization: How to prioritize and close more deals]]></title>
         <id>https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2024/12/09/pipeline-optimization-how-to-prioritize-and-close-more-deals/</id>
         <link href="https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2024/12/09/pipeline-optimization-how-to-prioritize-and-close-more-deals/"/>
@@ -50822,126 +50878,6 @@ In this article, we'll go through various performance related tests I ran agains
 The post Pipeline optimization: How to prioritize and close more deals  appeared first on Microsoft Dynamics 365 Blog.]]></summary>
         <author>
             <name>Jayme Mesecher</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Life, My Project, My Job: Exactly How 8 Easy Facial Plastic Surgeon Helped Me Succeed]]></title>
-        <id>https://365community.online/my-life-my-project-my-job-exactly-how-8-easy-facial-plastic-surgeon-helped-me-succeed</id>
-        <link href="https://365community.online/my-life-my-project-my-job-exactly-how-8-easy-facial-plastic-surgeon-helped-me-succeed"/>
-        <updated>2024-12-09T15:04:02.000Z</updated>
-        <summary type="html"><![CDATA[A face cosmetic surgeon executes reconstructive surgery to improve the physical results of injury, sickness or congenital defect. They also supply aesthetic operations such as a revamp or brow airlift. A specific strength of this subspecialty is its collaboration one of surgical specializeds. The EAFPS highly opposes claims that assert that cosmetic surgery of the […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2: Run Page Scripts In Pipelines For Automated Testing]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-run-page-scripts-in-pipelines-for-automated-testing</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-dynamics-365-business-central-2024-wave-2-run-page-scripts-in-pipelines-for-automated-testing"/>
-        <updated>2024-12-09T15:00:54.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Dynamics 365 Business Central 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Dynamics 365 Business Central 2024 Wave 2. The 14th of the new functionality in the section is run page scripts in pipelines for […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Properly define default items in a combobox (Canvas App)]]></title>
-        <id>https://365community.online/properly-define-default-items-in-a-combobox-canvas-app</id>
-        <link href="https://365community.online/properly-define-default-items-in-a-combobox-canvas-app"/>
-        <updated>2024-12-09T14:14:11.000Z</updated>
-        <summary type="html"><![CDATA[Hello everyone, Today I’m going to discuss about a quick tips. The other I was building a canvas app for a client, nothing fancy so far. One need was around the usage of a multiselect Combo box control (old or modern one) I struggled few minutes about the auto-selection of default value. Let’s explain the […]]]></summary>
-        <author>
-            <name>Clement Olivier</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Every Programmer’s Journey in 8 Steps #programmingmemes #relatablememes #shortsfunny – YouTube]]></title>
-        <id>https://365community.online/every-programmers-journey-in-8-steps-programmingmemes-relatablememes-shortsfunny-youtube</id>
-        <link href="https://365community.online/every-programmers-journey-in-8-steps-programmingmemes-relatablememes-shortsfunny-youtube"/>
-        <updated>2024-12-09T12:30:25.000Z</updated>
-        <summary type="html"><![CDATA[The 8 Stages of Learning to Code – A hilarious journey every programmer can relate to! From the excitement of ‘Hello World!’ to the heartbreak of debugging at 3 AM, this meme video captures it all. Watch, laugh, and tag your coding buddies who’ve been through these struggles. 📌 Subscribe to our channel to get […]]]></summary>
-        <author>
-            <name>365 Community Online</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Source Codes in Microsoft Dynamics 365 Business Central: Maintain Source Codes]]></title>
-        <id>https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-maintain-source-codes</id>
-        <link href="https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-maintain-source-codes"/>
-        <updated>2024-12-09T11:00:55.000Z</updated>
-        <summary type="html"><![CDATA[This article is part of the Source Codes in Microsoft Dynamics 365 Business Central and of the larger ongoing In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Security how-to: Remove dimension values from Voucher transactions]]></title>
-        <id>https://dynamicspedia.com/?p=19194</id>
-        <link href="https://dynamicspedia.com/2024/12/security-how-to-remove-dimension-values-from-voucher-transactions/"/>
-        <updated>2024-12-09T10:59:39.000Z</updated>
-        <summary type="html"><![CDATA[A recent question on the Dynamics Community triggered me to think about use cases of how to hide ledger accounts and dimension values. When I understand the question correctly, a part was to hide the financial dimension values and show only the main accounts In my reply, I elaborated on the Voucher transactions page where […]
-The post Security how-to: Remove dimension values from Voucher transactions appeared first on Dynamicspedia.]]></summary>
-        <author>
-            <name>André Arnaud de Calavon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Deploy Smarter: Microsoft Connected Cache for Enterprise]]></title>
-        <id>https://365community.online/deploy-smarter-microsoft-connected-cache-for-enterprise</id>
-        <link href="https://365community.online/deploy-smarter-microsoft-connected-cache-for-enterprise"/>
-        <updated>2024-12-09T10:14:52.000Z</updated>
-        <summary type="html"><![CDATA[In this blog post, I will take you through a recently released feature for Intune. Namely, Microsoft Connected Cache for Enterprise. Microsoft Connected Cache for Enterprise is a software-only caching solution that distributes Microsoft content throughout enterprise and educational networks, which is, at the time of writing, currently in preview. Azure CLI or the Azure […]]]></summary>
-        <author>
-            <name>Jeroen Burgerhout</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Novedades y evolución de la integración SAP y Microsoft tras el Ignite]]></title>
-        <id>https://365community.online/novedades-y-evolucion-de-la-integracion-sap-y-microsoft-tras-el-ignite</id>
-        <link href="https://365community.online/novedades-y-evolucion-de-la-integracion-sap-y-microsoft-tras-el-ignite"/>
-        <updated>2024-12-09T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[SAP y Microsoft, una relación fuerte El trabajo en estrecha colaboración entre SAP y Microsoft sobre temas como la privacidad de datos y la protección de los datos en el área de la inteligencia artificial es muy importante para todas las inversiones en inteligencia artificial de SAP. Y, por supuesto, para Microsoft, ya que el […]]]></summary>
-        <author>
-            <name>jarmesto</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Time Is Running Out! Think Regarding These 8 Ways To Change Your Handyman]]></title>
-        <id>https://365community.online/the-time-is-running-out-think-regarding-these-8-ways-to-change-your-handyman</id>
-        <link href="https://365community.online/the-time-is-running-out-think-regarding-these-8-ways-to-change-your-handyman"/>
-        <updated>2024-12-09T08:45:51.000Z</updated>
-        <summary type="html"><![CDATA[A handyman is actually someone that completes a stable of different tasks in home and industrial environments. They commonly operate as independent professionals or even as portion of a larger team, including a general professional. When hiring a handyman, examination that they have the appropriate insurance coverage. Acquiring insured with Thimble is actually simple and […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Database Inserts - Primary Data Entity Comparison]]></title>
-        <id>1692 at https://www.atomicax.com</id>
-        <link href="https://www.atomicax.com/article/database-inserts-primary-data-entity-comparison"/>
-        <updated>2024-12-09T03:19:00.000Z</updated>
-        <summary type="html"><![CDATA[Submitted by Nathan Clouse on 12/08/24.
-
-
-Last modified: 
-
-12/08/24
-
-
-
-
-
-
-
-
-
-
-
-
-Database Inserts - Primary Data Entity Comparison between dev box and sandbox environments
-In the previous article on this topic, I talked about basic data insert performance under several scenarios under different considerations. This is a further expansion on the table by using a data entity for customers, rather than interacting with CustTable directly. We expect data entities to be slower than table buffers but how much slower? Also does the performance degradation get offset by the simplicity of using a data entity? Also in this article I'll be providing shorter explanations and just calling out observations. Based on previous articles here, here, and here, we have established a pattern of performance by e…]]></summary>
-        <author>
-            <name>Nathan Clouse</name>
         </author>
     </entry>
     <entry>
