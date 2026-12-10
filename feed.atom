@@ -2,10 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-09T10:21:31.573Z</updated>
+    <updated>2026-12-10T13:40:28.521Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Docentric AX 3.6.0 Released]]></title>
+        <id>https://ax.docentric.com/?p=36084</id>
+        <link href="https://ax.docentric.com/docentric-ax-3-6-0-released/"/>
+        <updated>2026-12-09T23:02:41.000Z</updated>
+        <summary type="html"><![CDATA[Exciting news! 📢 Docentric AX 3.6.0 is here, packed with new features for both Free and Full Edition users. 🎁 Free Edition 👉🏽 Bulk Attachment Upload Great news for all D365FO users! You can now upload multiple attachments at once, instead of one by one. […]
+The post Docentric AX 3.6.0 Released appeared first on Docentric AX.]]></summary>
+        <author>
+            <name>Sanja Kolundzija</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post 1: Business skills in D365 ERP: what they are and how to build your first one]]></title>
+        <id>https://d365cliffsnotes.com/post-1-business-skills-in-d365-erp-what-they-are-and-how-to-build-your-first-one</id>
+        <link href="https://d365cliffsnotes.com/post-1-business-skills-in-d365-erp-what-they-are-and-how-to-build-your-first-one"/>
+        <updated>2026-12-09T18:42:51.000Z</updated>
+        <summary type="html"><![CDATA[Business skills in D365 ERP: what they are and how to build your first one]]></summary>
+        <author>
+            <name>Rakesh Darge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dataverse Offline: Three Things I Found That Don’t Work as Expected]]></title>
+        <id>https://365community.online/dataverse-offline-three-things-i-found-that-dont-work-as-expected</id>
+        <link href="https://365community.online/dataverse-offline-three-things-i-found-that-dont-work-as-expected"/>
+        <updated>2026-12-09T16:22:56.000Z</updated>
+        <summary type="html"><![CDATA[I haven’t been posting here as often lately. Not because I’ve run out of things to explore, but because the way developers find answers has changed quite a bit. These days, Copilots and other generative AI tools can answer many…]]></summary>
+        <author>
+            <name>Andrew Butenko</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can AI Answer From SharePoint Lists? Registers, Rows and Each Person’s Permissions]]></title>
+        <id>https://365community.online/can-ai-answer-from-sharepoint-lists-registers-rows-and-each-persons-permissions</id>
+        <link href="https://365community.online/can-ai-answer-from-sharepoint-lists-registers-rows-and-each-persons-permissions"/>
+        <updated>2026-12-09T10:29:59.000Z</updated>
+        <summary type="html"><![CDATA[A question about a SharePoint list is about rows, columns and today's date, not about passages of text. What has to be true for AI answers from lists to respect each person's permissions, and how to check it in a…]]></summary>
+        <author>
+            <name>Kaspars Jurjāns</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Human-in-the-Loop by Design: Blind Score Review, Cryptographic State Machines, and Isolated Regrades]]></title>
+        <id>https://365community.online/human-in-the-loop-by-design-blind-score-review-cryptographic-state-machines-and-isolated-regrades</id>
+        <link href="https://365community.online/human-in-the-loop-by-design-blind-score-review-cryptographic-state-machines-and-isolated-regrades"/>
+        <updated>2026-12-09T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In Part 3 of our series on Azure Handwriting Grader Skills, we examine the cryptographic and architectural patterns required to make human oversight mathematically sound and crash-resilient: The Six-Gate Cryptographic State Machine: Binding every pipeline milestone with SHA-256 digests so…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ALDC: from assisted agents to an agent factory]]></title>
         <id>https://365community.online/aldc-from-assisted-agents-to-an-agent-factory</id>
@@ -14,6 +65,36 @@
         <summary type="html"><![CDATA[For a long time, working with agents in AL has meant having a person next to every step: to launch them, to validate what they did, and to review the result. With ALDC on Claude Code I wanted to take…]]></summary>
         <author>
             <name>jarmesto</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Taking Azure SRE Agent beyond ServiceNow incidents]]></title>
+        <id>https://365community.online/taking-azure-sre-agent-beyond-servicenow-incidents</id>
+        <link href="https://365community.online/taking-azure-sre-agent-beyond-servicenow-incidents"/>
+        <updated>2026-12-09T06:50:30.000Z</updated>
+        <summary type="html"><![CDATA[The “Can it do this?” question “Azure SRE Agent is great at investigating incidents, can it also help me with …?”. This is a common theme we’ve heard from customers and field engineers alike when they connect the agent to…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Least-privilege device visibility in Microsoft Purview]]></title>
+        <id>https://365community.online/least-privilege-device-visibility-in-microsoft-purview</id>
+        <link href="https://365community.online/least-privilege-device-visibility-in-microsoft-purview"/>
+        <updated>2026-12-09T06:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A help desk engineer needs to check whether a device is onboarded. An endpoint operations team wants to review configuration status. A security analyst needs to understand whether a device has received its DLP policies. These are visibility tasks. They…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolve GitHub EMU Username Conflicts with Microsoft Entra ID]]></title>
+        <id>https://365community.online/resolve-github-emu-username-conflicts-with-microsoft-entra-id</id>
+        <link href="https://365community.online/resolve-github-emu-username-conflicts-with-microsoft-entra-id"/>
+        <updated>2026-12-09T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[GitHub Enterprise Managed Users (EMU) has become the default choice for many enterprises that want their developer identities to be fully governed by Microsoft Entra ID. Users are created, updated and deprovisioned through SCIM, and nobody has to manage a…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -30,6 +111,16 @@ Improve usability when reviewing, downloading, and sharing invoice files.
 …]]></summary>
         <author>
             <name>D365 F&amp;O TechExpert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Security Update for SQL Server 2025 RTM CU11]]></title>
+        <id>https://365community.online/security-update-for-sql-server-2025-rtm-cu11</id>
+        <link href="https://365community.online/security-update-for-sql-server-2025-rtm-cu11"/>
+        <updated>2026-12-09T01:04:46.000Z</updated>
+        <summary type="html"><![CDATA[The Security Update for SQL Server 2025 RTM CU11 is now available for download at the Microsoft Download Center and Microsoft Update Catalog sites. This package cumulatively includes all previous security fixes for SQL Server 2025 RTM CUs, plus it…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -50767,106 +50858,6 @@ In this article, we'll go through various performance related tests I ran agains
         <summary type="html"><![CDATA[Inogic is recognized for consistently upgrading its solutions to enhance CRM performance and meet evolving industry demands. This time, our focus is on addressing key needs in file management. Mostly everyone has dealt with multiple document updates and saved various versions. However, retrieving an earlier version when needed can be challenging. Isn’t it? No need […]]]></summary>
         <author>
             <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Greatest CBD Hanker Muscle Mass and Junction Ache]]></title>
-        <id>https://365community.online/the-greatest-cbd-hanker-muscle-mass-and-junction-ache</id>
-        <link href="https://365community.online/the-greatest-cbd-hanker-muscle-mass-and-junction-ache"/>
-        <updated>2024-12-10T22:53:55.000Z</updated>
-        <summary type="html"><![CDATA[CBD lotions are a handy way to soothe discomfort right where you require it. The greatest ones are actually created coming from all-natural substances and also consist of no harmful chemicals or synthetic scents. Try to find ones created in the USA as they are actually upheld much higher regulatory criteria. best delta 8 vape […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Disposable Bit Pens Honors: 5 Main Reason Whies They Don’t Job & What You Can possibly do About It]]></title>
-        <id>https://365community.online/disposable-bit-pens-honors-5-main-reason-whies-they-dont-job-what-you-can-possibly-do-about-it</id>
-        <link href="https://365community.online/disposable-bit-pens-honors-5-main-reason-whies-they-dont-job-what-you-can-possibly-do-about-it"/>
-        <updated>2024-12-10T18:29:33.000Z</updated>
-        <summary type="html"><![CDATA[If you remain in the market for a brand new throw away bit marker, it is necessary to understand what to try to find. Stay away from low-grade markers that water leak, clog, or even produce battery-related problems. best legal delta 9 gummies Likewise, try to find a throw away that is reusable as opposed […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Power Automate 2024 Wave 2: Receive Intelligent License Recommendations For Admins]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-receive-intelligent-license-recommendations-for-admins</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-receive-intelligent-license-recommendations-for-admins"/>
-        <updated>2024-12-10T15:00:38.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 10th of the new functionality in the Cloud flows section is receive intelligent license recommendations for admins. This feature […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Website Design Honors: 5 Reasons They Don’t Work & What You Can possibly do Regarding It]]></title>
-        <id>https://365community.online/website-design-honors-5-reasons-they-dont-work-what-you-can-possibly-do-regarding-it</id>
-        <link href="https://365community.online/website-design-honors-5-reasons-they-dont-work-what-you-can-possibly-do-regarding-it"/>
-        <updated>2024-12-10T14:56:41.000Z</updated>
-        <summary type="html"><![CDATA[Web website style is actually the process of developing visually feeling free to web sites that make it possible for consumers to take designated actions. It depends on user interface and also UX style concepts. It additionally includes visual concept guidelines like harmony, activity, and also white area. Reliable website design ought to have user-friendly […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Fix the Wrong Data Type Column in DataVerse for Microsoft Dynamics 365 CE (Power Apps) – YouTube]]></title>
-        <id>https://365community.online/how-to-fix-the-wrong-data-type-column-in-dataverse-for-microsoft-dynamics-365-ce-power-apps-youtube</id>
-        <link href="https://365community.online/how-to-fix-the-wrong-data-type-column-in-dataverse-for-microsoft-dynamics-365-ce-power-apps-youtube"/>
-        <updated>2024-12-10T12:30:03.000Z</updated>
-        <summary type="html"><![CDATA[In this video, we’ll walk you through the steps of fixing the wrong data type for a column in Dataverse using Power Apps within Microsoft Dynamics 365 Customer Engagement (CE). We’ll show you how to remove the incorrect column, create a new one with the correct data type, and add it to your form. #microsoftdynamics […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Moment Is Actually Managing Out! Think of These 9 Ways To Change Your Furniture Repair]]></title>
-        <id>https://365community.online/the-moment-is-actually-managing-out-think-of-these-9-ways-to-change-your-furniture-repair</id>
-        <link href="https://365community.online/the-moment-is-actually-managing-out-think-of-these-9-ways-to-change-your-furniture-repair"/>
-        <updated>2024-12-10T11:20:39.000Z</updated>
-        <summary type="html"><![CDATA[Upholstery participates in an essential duty in furniture design, incorporating comfort as well as aesthetic beauty. Nonetheless, furniture may come to be wrecked in time, needing repair service. Antique Furniture Repair & Restoration Cloth furniture leans to damages, however can easily be restored along with methods like patching or darning. Polyester is less prone to […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Power Automate 2024 Wave 2: Use Undo And Redo While You Build Cloud Flows In The Designer]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-use-undo-and-redo-while-you-build-cloud-flows-in-the-designer</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-use-undo-and-redo-while-you-build-cloud-flows-in-the-designer"/>
-        <updated>2024-12-10T11:00:07.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 9th of the new functionality in the Cloud flows section is use undo and redo while you build cloud […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dynamics 365 Business Central: be careful on your upgrade code.]]></title>
-        <id>https://365community.online/dynamics-365-business-central-be-careful-on-your-upgrade-code</id>
-        <link href="https://365community.online/dynamics-365-business-central-be-careful-on-your-upgrade-code"/>
-        <updated>2024-12-10T09:23:13.000Z</updated>
-        <summary type="html"><![CDATA[It’s the second time that I see partners asking informations about the following message coming from Dynamics 365 Business Central: The Dynamics 365 Business Central service update failed. The scheduled update to Dynamics 365 Business Central version X.Y for the environment Production couldn’t be completed within the update window set on the environment for the […]]]></summary>
-        <author>
-            <name>Stefano Demiliani</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Smart Paste and Smart Grid(search) in Model Driven Apps]]></title>
-        <id>https://365community.online/smart-paste-and-smart-gridsearch-in-model-driven-apps</id>
-        <link href="https://365community.online/smart-paste-and-smart-gridsearch-in-model-driven-apps"/>
-        <updated>2024-12-10T08:39:00.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever had to enter information from a document, note or an email into a model driven app? Usually this takes a bit of time as you have to read the content in the document/note/email first, and then enter the information in the correct fields of a form. How great would it be to […]]]></summary>
-        <author>
-            <name>Dian Taylor</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Copilot Smart Paste & Smart Grids in Model-Driven Apps – YouTube]]></title>
-        <id>https://365community.online/copilot-smart-paste-smart-grids-in-model-driven-apps-youtube</id>
-        <link href="https://365community.online/copilot-smart-paste-smart-grids-in-model-driven-apps-youtube"/>
-        <updated>2024-12-10T08:37:00.000Z</updated>
-        <summary type="html"><![CDATA[Copilot Smart Paste & Smart Grids in Model-Driven Apps In this video I will demonstrate how to use two new preview features for model-driven apps called Smart Paste and Smart Grid. Smart Paste allows users to copy text from any source and paste it into a form, where Copilot will automatically fill in the relevant […]]]></summary>
-        <author>
-            <name>Dian Taylor</name>
         </author>
     </entry>
     <entry>
