@@ -2,10 +2,90 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-10T13:40:28.521Z</updated>
+    <updated>2026-12-11T14:11:06.064Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Power Platform Pipelines – PreApproval Steps]]></title>
+        <id>https://365community.online/power-platform-pipelines-preapproval-steps</id>
+        <link href="https://365community.online/power-platform-pipelines-preapproval-steps"/>
+        <updated>2026-12-11T09:59:38.000Z</updated>
+        <summary type="html"><![CDATA[I have written, a few times (or more), about how to configure delegated deployments with oAuth connectors and the sort of workaround you need to do, re-writing connections/connection references. It's a architectural pattern that I know a lot of organisations…]]></summary>
+        <author>
+            <name>Matt Collins-Jones</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolve disconnected content type issues in SharePoint]]></title>
+        <id>https://365community.online/resolve-disconnected-content-type-issues-in-sharepoint</id>
+        <link href="https://365community.online/resolve-disconnected-content-type-issues-in-sharepoint"/>
+        <updated>2026-12-10T17:55:52.000Z</updated>
+        <summary type="html"><![CDATA[In this post I’m going to discuss various approaches to fixing site disconnected content types. These content types have been disconnected from the content type]]></summary>
+        <author>
+            <name>Pieter Veenstra</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Back up and restore Dataverse developer environments with GitHub Copilot]]></title>
+        <id>https://365community.online/back-up-and-restore-dataverse-developer-environments-with-github-copilot</id>
+        <link href="https://365community.online/back-up-and-restore-dataverse-developer-environments-with-github-copilot"/>
+        <updated>2026-12-10T17:19:54.000Z</updated>
+        <summary type="html"><![CDATA[The free Power Apps Developer Plan is going away. Here's how I use GitHub Copilot and a set of free skills to back up a Dataverse developer environment to a private GitHub repo, and restore it when I need it.]]></summary>
+        <author>
+            <name>Nick Doelman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.]]></title>
+        <id>https://365community.online/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises</id>
+        <link href="https://365community.online/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises"/>
+        <updated>2026-12-10T07:01:12.000Z</updated>
+        <summary type="html"><![CDATA[On December 8, 2026, as part of the December Patch Tuesday, Microsoft released a fix for CVE-2026-142748, a critical remote … More]]></summary>
+        <author>
+            <name>Stefano Demiliani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sorting 22 million Rows: PostgreSQL 19 Radix Sort in Action]]></title>
+        <id>https://365community.online/sorting-22-million-rows-postgresql-19-radix-sort-in-action</id>
+        <link href="https://365community.online/sorting-22-million-rows-postgresql-19-radix-sort-in-action"/>
+        <updated>2026-12-10T06:44:43.000Z</updated>
+        <summary type="html"><![CDATA[Sorting in PostgreSQL When data is queried with no order by, the result appears unordered and is dependent on scan type, data order on disk and join types. ORDER BY clause specifies the sort order but for the sorting to…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web IQ Auto: From complex questions to cited evidence]]></title>
+        <id>https://365community.online/web-iq-auto-from-complex-questions-to-cited-evidence</id>
+        <link href="https://365community.online/web-iq-auto-from-complex-questions-to-cited-evidence"/>
+        <updated>2026-12-10T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Building a grounded agent requires more than connecting it to a web search tool. For complex user queries, developers must break down open-ended requests into multiple queries, choose the right web sources per query, coordinate retrieval across multiple web sources,…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Isolating AI agent code execution with Azure Container Apps sandboxes and Azure Kubernetes Service]]></title>
+        <id>https://365community.online/isolating-ai-agent-code-execution-with-azure-container-apps-sandboxes-and-azure-kubernetes-service</id>
+        <link href="https://365community.online/isolating-ai-agent-code-execution-with-azure-container-apps-sandboxes-and-azure-kubernetes-service"/>
+        <updated>2026-12-10T03:57:41.000Z</updated>
+        <summary type="html"><![CDATA[AI coding agents don't just generate text. They clone repositories, install dependencies, edit files and run tests. That makes the place where the agent's code runs one of the most important security and reliability decisions in your design. This post…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Process Monitor v4.2, Sysmon v15.3, Process Explorer, Process Explorer for macOS, and more]]></title>
+        <id>https://365community.online/process-monitor-v4-2-sysmon-v15-3-process-explorer-process-explorer-for-macos-and-more</id>
+        <link href="https://365community.online/process-monitor-v4-2-sysmon-v15-3-process-explorer-process-explorer-for-macos-and-more"/>
+        <updated>2026-12-10T00:06:30.000Z</updated>
+        <summary type="html"><![CDATA[Process Monitor v4.2 Process Monitor, a utility for observing file system, Registry, and process and thread activity in real time, now includes a command-line version and support for agent skills.   Sysmon v15.3 Sysmon, an advanced host security monitoring tool,…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Docentric AX 3.6.0 Released]]></title>
         <id>https://ax.docentric.com/?p=36084</id>
@@ -15,6 +95,16 @@
 The post Docentric AX 3.6.0 Released appeared first on Docentric AX.]]></summary>
         <author>
             <name>Sanja Kolundzija</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mixed Reality Link 26.12010.1111.1: Release Notes]]></title>
+        <id>https://365community.online/mixed-reality-link-26-12010-1111-1-release-notes</id>
+        <link href="https://365community.online/mixed-reality-link-26-12010-1111-1-release-notes"/>
+        <updated>2026-12-09T22:33:55.000Z</updated>
+        <summary type="html"><![CDATA[These notes cover our two latest releases of Mixed Reality Link on PC and Windows App on Meta Quest. Mixed Reality Link on PC Latest version: 26.12010.1111.1 Also includes improvements introduced in version 26.11160.1104.1. More efficient streaming on AMD and…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -50758,106 +50848,6 @@ Database Inserts - Transaction Table Comparison
 In this article, we'll go through various performance related tests I ran against the table SalesTable. In the past, here and , we ran tests against a custom code table then also CustTable. Each table had a different usage profile meaning a different number of columns, code behind it, indices, extensions, event handles, and delegates. Using those two articles, we could see as we ask X++ to do more stuff, it slows down. That makes sense. However, as we get closer to a table that changes rapidly, what kind of performance would we expect to see? We can review the results below under lots of different scenarios. I'd half expect poor performance because of all the diff…]]></summary>
         <author>
             <name>Nathan Clouse</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Absolute Best Bit Pens Awards: 8 Explanations Why They Don’t Work & What You May do Regarding It]]></title>
-        <id>https://365community.online/absolute-best-bit-pens-awards-8-explanations-why-they-dont-work-what-you-may-do-regarding-it</id>
-        <link href="https://365community.online/absolute-best-bit-pens-awards-8-explanations-why-they-dont-work-what-you-may-do-regarding-it"/>
-        <updated>2024-12-11T22:31:20.000Z</updated>
-        <summary type="html"><![CDATA[Dab markers can be found in all shapes and measurements. It is crucial to take into consideration a few factors when selecting the very best one for you. If prudence as well as mobility are actually leading priorities, you could want a little concept. Various other factors to think about include electric battery daily life […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Welsh Azure User Group December 2024 Meet Up!]]></title>
-        <id>https://365community.online/welsh-azure-user-group-december-2024-meet-up</id>
-        <link href="https://365community.online/welsh-azure-user-group-december-2024-meet-up"/>
-        <updated>2024-12-11T21:03:34.000Z</updated>
-        <summary type="html"><![CDATA[It was the day of our Welsh Azure User Group #WAUG December 2024 meet up and we had yet another two amazing speakers join us. We were joined by a few friends of the User Group, starting with the awesome Mohammed Sajid discussing Entra ID and Global Secure Access and then the brilliant John Kilmister […]]]></summary>
-        <author>
-            <name>John Lunn</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Credentials Do You Required to Come To Be a Roofing company?]]></title>
-        <id>https://365community.online/what-credentials-do-you-required-to-come-to-be-a-roofing-company</id>
-        <link href="https://365community.online/what-credentials-do-you-required-to-come-to-be-a-roofing-company"/>
-        <updated>2024-12-11T18:59:50.000Z</updated>
-        <summary type="html"><![CDATA[A roofing contractor focuses on sustaining, repairing or even mounting roofing. They work in a crew setting and are actually commonly proficiented in a number of different roof replacement components. Company roofing contractors carry out everything coming from insurance coverage claims to repair services and also examinations authentic place companies. They also possess a dedicated […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Power Automate 2024 Wave 2: Recommendations To Reassign Orphaned Cloud Flows]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-recommendations-to-reassign-orphaned-cloud-flows</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-recommendations-to-reassign-orphaned-cloud-flows"/>
-        <updated>2024-12-11T15:00:11.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 11th of the new functionality in the Cloud flows section is recommendations to reassign orphaned cloud flows. Today, admins […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Most Effective Household Furniture Shops for Your Home today]]></title>
-        <id>https://365community.online/the-most-effective-household-furniture-shops-for-your-home-today</id>
-        <link href="https://365community.online/the-most-effective-household-furniture-shops-for-your-home-today"/>
-        <updated>2024-12-11T12:27:46.000Z</updated>
-        <summary type="html"><![CDATA[Home Furniture Outlet Awards: 7 Reasons They Don’t Job & What You Can Carry out Regarding It Searching for furniture could be a difficult knowledge. You start feverishly pinning nail down Pinterest and afterwards struck household furniture establishment after furnishings outlet merely to discover that nothing resembles what you desire. Fortunately, there are actually a […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dynamics 365 Business Central: using resources in AL extensions.]]></title>
-        <id>https://365community.online/dynamics-365-business-central-using-resources-in-al-extensions</id>
-        <link href="https://365community.online/dynamics-365-business-central-using-resources-in-al-extensions"/>
-        <updated>2024-12-11T11:35:20.000Z</updated>
-        <summary type="html"><![CDATA[The new AL Language version 14.2 introduces the possibility to package resources inside an AL extension and use those resources from your AL code. This feature is a great addition because it permits you to add images, data file, configuration packages and more into your AL extension’s package and then use them at runtime (during […]]]></summary>
-        <author>
-            <name>Stefano Demiliani</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Source Codes in Microsoft Dynamics 365 Business Central: Control Which Source Codes Are Used]]></title>
-        <id>https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-control-which-source-codes-are-used</id>
-        <link href="https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-control-which-source-codes-are-used"/>
-        <updated>2024-12-11T11:00:41.000Z</updated>
-        <summary type="html"><![CDATA[This article is part of the Source Codes in Microsoft Dynamics 365 Business Central and of the larger ongoing In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Duty of Google.com My Service in Local S.e.o: A Complete Overview]]></title>
-        <id>https://365community.online/the-duty-of-google-com-my-service-in-local-s-e-o-a-complete-overview</id>
-        <link href="https://365community.online/the-duty-of-google-com-my-service-in-local-s-e-o-a-complete-overview"/>
-        <updated>2024-12-11T10:49:00.000Z</updated>
-        <summary type="html"><![CDATA[Google My Company (GMB) has become one of the best vital resources for services to enhance their neighborhood search engine optimisation as well as attract more clients. When adequately set up and also enhanced, GMB can dramatically boost your visibility in Google’s search results page, particularly in the sought after neighborhood pack as well as […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Reactive Internet Internet Site Layout Boosts Internet Search Engine Rankings]]></title>
-        <id>https://365community.online/how-reactive-internet-internet-site-layout-boosts-internet-search-engine-rankings</id>
-        <link href="https://365community.online/how-reactive-internet-internet-site-layout-boosts-internet-search-engine-rankings"/>
-        <updated>2024-12-11T06:57:14.000Z</updated>
-        <summary type="html"><![CDATA[Website layout includes producing an attractive, user-friendly site that steers visitor traffic and also purchases. It additionally involves guaranteeing that the website bunches swiftly and is very easy to get through on various units. Helpful website design utilize layout trends and also a graphic pecking order to create clarity. They likewise consist of graphic elements […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing File Versioning and Modified Date Tracking in Dynamics 365 CRM!]]></title>
-        <id>https://365community.online/introducing-file-versioning-and-modified-date-tracking-in-dynamics-365-crm</id>
-        <link href="https://365community.online/introducing-file-versioning-and-modified-date-tracking-in-dynamics-365-crm"/>
-        <updated>2024-12-11T06:24:18.000Z</updated>
-        <summary type="html"><![CDATA[Inogic is recognized for consistently upgrading its solutions to enhance CRM performance and meet evolving industry demands. This time, our focus is on addressing key needs in file management. Mostly everyone has dealt with multiple document updates and saved various versions. However, retrieving an earlier version when needed can be challenging. Isn’t it? No need […]]]></summary>
-        <author>
-            <name>Inogic</name>
         </author>
     </entry>
     <entry>

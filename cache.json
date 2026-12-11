@@ -558,6 +558,96 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/power-platform-pipelines-preapproval-steps",
+          "author": "Matt Collins-Jones",
+          "description": "I have written, a few times (or more), about how to configure delegated deployments with oAuth connectors and the sort of workaround you need to do, re-writing connections/connection references. It's a architectural pattern that I know a lot of organisations…",
+          "link": "https://365community.online/power-platform-pipelines-preapproval-steps",
+          "publishedOn": "2026-12-11T09:59:38.000Z",
+          "wordCount": 1905,
+          "title": "Power Platform Pipelines – PreApproval Steps",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/resolve-disconnected-content-type-issues-in-sharepoint",
+          "author": "Pieter Veenstra",
+          "description": "In this post I’m going to discuss various approaches to fixing site disconnected content types. These content types have been disconnected from the content type",
+          "link": "https://365community.online/resolve-disconnected-content-type-issues-in-sharepoint",
+          "publishedOn": "2026-12-10T17:55:52.000Z",
+          "wordCount": 2279,
+          "title": "Resolve disconnected content type issues in SharePoint",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/back-up-and-restore-dataverse-developer-environments-with-github-copilot",
+          "author": "Nick Doelman",
+          "description": "The free Power Apps Developer Plan is going away. Here's how I use GitHub Copilot and a set of free skills to back up a Dataverse developer environment to a private GitHub repo, and restore it when I need it.",
+          "link": "https://365community.online/back-up-and-restore-dataverse-developer-environments-with-github-copilot",
+          "publishedOn": "2026-12-10T17:19:54.000Z",
+          "wordCount": 3277,
+          "title": "Back up and restore Dataverse developer environments with GitHub Copilot",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises",
+          "author": "Stefano Demiliani",
+          "description": "On December 8, 2026, as part of the December Patch Tuesday, Microsoft released a fix for CVE-2026-142748, a critical remote … More",
+          "link": "https://365community.online/cve-2026-142748-critical-asp-net-flaw-and-what-it-means-for-dynamics-nav-and-dynamics-365-business-central-on-premises",
+          "publishedOn": "2026-12-10T07:01:12.000Z",
+          "wordCount": 3078,
+          "title": "CVE-2026-142748: critical ASP.NET flaw and what it means for Dynamics NAV and Dynamics 365 Business Central on-premises.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/sorting-22-million-rows-postgresql-19-radix-sort-in-action",
+          "author": "Microsoft Tech Community",
+          "description": "Sorting in PostgreSQL When data is queried with no order by, the result appears unordered and is dependent on scan type, data order on disk and join types. ORDER BY clause specifies the sort order but for the sorting to…",
+          "link": "https://365community.online/sorting-22-million-rows-postgresql-19-radix-sort-in-action",
+          "publishedOn": "2026-12-10T06:44:43.000Z",
+          "wordCount": 3518,
+          "title": "Sorting 22 million Rows: PostgreSQL 19 Radix Sort in Action",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/web-iq-auto-from-complex-questions-to-cited-evidence",
+          "author": "Microsoft Tech Community",
+          "description": "Building a grounded agent requires more than connecting it to a web search tool. For complex user queries, developers must break down open-ended requests into multiple queries, choose the right web sources per query, coordinate retrieval across multiple web sources,…",
+          "link": "https://365community.online/web-iq-auto-from-complex-questions-to-cited-evidence",
+          "publishedOn": "2026-12-10T05:30:00.000Z",
+          "wordCount": 3246,
+          "title": "Web IQ Auto: From complex questions to cited evidence",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/isolating-ai-agent-code-execution-with-azure-container-apps-sandboxes-and-azure-kubernetes-service",
+          "author": "Microsoft Tech Community",
+          "description": "AI coding agents don't just generate text. They clone repositories, install dependencies, edit files and run tests. That makes the place where the agent's code runs one of the most important security and reliability decisions in your design. This post…",
+          "link": "https://365community.online/isolating-ai-agent-code-execution-with-azure-container-apps-sandboxes-and-azure-kubernetes-service",
+          "publishedOn": "2026-12-10T03:57:41.000Z",
+          "wordCount": 5034,
+          "title": "Isolating AI agent code execution with Azure Container Apps sandboxes and Azure Kubernetes Service",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/process-monitor-v4-2-sysmon-v15-3-process-explorer-process-explorer-for-macos-and-more",
+          "author": "Microsoft Tech Community",
+          "description": "Process Monitor v4.2 Process Monitor, a utility for observing file system, Registry, and process and thread activity in real time, now includes a command-line version and support for agent skills.   Sysmon v15.3 Sysmon, an advanced host security monitoring tool,…",
+          "link": "https://365community.online/process-monitor-v4-2-sysmon-v15-3-process-explorer-process-explorer-for-macos-and-more",
+          "publishedOn": "2026-12-10T00:06:30.000Z",
+          "wordCount": 1760,
+          "title": "Process Monitor v4.2, Sysmon v15.3, Process Explorer, Process Explorer for macOS, and more",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/mixed-reality-link-26-12010-1111-1-release-notes",
+          "author": "Microsoft Tech Community",
+          "description": "These notes cover our two latest releases of Mixed Reality Link on PC and Windows App on Meta Quest. Mixed Reality Link on PC Latest version: 26.12010.1111.1 Also includes improvements introduced in version 26.11160.1104.1. More efficient streaming on AMD and…",
+          "link": "https://365community.online/mixed-reality-link-26-12010-1111-1-release-notes",
+          "publishedOn": "2026-12-09T22:33:55.000Z",
+          "wordCount": 1704,
+          "title": "Mixed Reality Link 26.12010.1111.1: Release Notes",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/dataverse-offline-three-things-i-found-that-dont-work-as-expected",
           "author": "Andrew Butenko",
           "description": "I haven’t been posting here as often lately. Not because I’ve run out of things to explore, but because the way developers find answers has changed quite a bit. These days, Copilots and other generative AI tools can answer many…",
@@ -38795,106 +38885,6 @@
           "publishedOn": "2024-12-12T05:04:26.000Z",
           "wordCount": 1072,
           "title": "How to configure System Dashboard with Custom Charts in Dynamics 365 CRM – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/absolute-best-bit-pens-awards-8-explanations-why-they-dont-work-what-you-may-do-regarding-it",
-          "author": "Emma D’Arcy",
-          "description": "Dab markers can be found in all shapes and measurements. It is crucial to take into consideration a few factors when selecting the very best one for you. If prudence as well as mobility are actually leading priorities, you could want a little concept. Various other factors to think about include electric battery daily life […]",
-          "link": "https://365community.online/absolute-best-bit-pens-awards-8-explanations-why-they-dont-work-what-you-may-do-regarding-it",
-          "publishedOn": "2024-12-11T22:31:20.000Z",
-          "wordCount": 1130,
-          "title": "Absolute Best Bit Pens Awards: 8 Explanations Why They Don’t Work & What You May do Regarding It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/welsh-azure-user-group-december-2024-meet-up",
-          "author": "John Lunn",
-          "description": "It was the day of our Welsh Azure User Group #WAUG December 2024 meet up and we had yet another two amazing speakers join us. We were joined by a few friends of the User Group, starting with the awesome Mohammed Sajid discussing Entra ID and Global Secure Access and then the brilliant John Kilmister […]",
-          "link": "https://365community.online/welsh-azure-user-group-december-2024-meet-up",
-          "publishedOn": "2024-12-11T21:03:34.000Z",
-          "wordCount": 1078,
-          "title": "Welsh Azure User Group December 2024 Meet Up!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/what-credentials-do-you-required-to-come-to-be-a-roofing-company",
-          "author": "Emma D’Arcy",
-          "description": "A roofing contractor focuses on sustaining, repairing or even mounting roofing. They work in a crew setting and are actually commonly proficiented in a number of different roof replacement components. Company roofing contractors carry out everything coming from insurance coverage claims to repair services and also examinations authentic place companies. They also possess a dedicated […]",
-          "link": "https://365community.online/what-credentials-do-you-required-to-come-to-be-a-roofing-company",
-          "publishedOn": "2024-12-11T18:59:50.000Z",
-          "wordCount": 1101,
-          "title": "What Credentials Do You Required to Come To Be a Roofing company?",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-recommendations-to-reassign-orphaned-cloud-flows",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 11th of the new functionality in the Cloud flows section is recommendations to reassign orphaned cloud flows. Today, admins […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-recommendations-to-reassign-orphaned-cloud-flows",
-          "publishedOn": "2024-12-11T15:00:11.000Z",
-          "wordCount": 1121,
-          "title": "New Functionality In Microsoft Power Automate 2024 Wave 2: Recommendations To Reassign Orphaned Cloud Flows",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-most-effective-household-furniture-shops-for-your-home-today",
-          "author": "Emma D’Arcy",
-          "description": "Home Furniture Outlet Awards: 7 Reasons They Don’t Job & What You Can Carry out Regarding It Searching for furniture could be a difficult knowledge. You start feverishly pinning nail down Pinterest and afterwards struck household furniture establishment after furnishings outlet merely to discover that nothing resembles what you desire. Fortunately, there are actually a […]",
-          "link": "https://365community.online/the-most-effective-household-furniture-shops-for-your-home-today",
-          "publishedOn": "2024-12-11T12:27:46.000Z",
-          "wordCount": 1095,
-          "title": "The Most Effective Household Furniture Shops for Your Home today",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/dynamics-365-business-central-using-resources-in-al-extensions",
-          "author": "Stefano Demiliani",
-          "description": "The new AL Language version 14.2 introduces the possibility to package resources inside an AL extension and use those resources from your AL code. This feature is a great addition because it permits you to add images, data file, configuration packages and more into your AL extension’s package and then use them at runtime (during […]",
-          "link": "https://365community.online/dynamics-365-business-central-using-resources-in-al-extensions",
-          "publishedOn": "2024-12-11T11:35:20.000Z",
-          "wordCount": 1098,
-          "title": "Dynamics 365 Business Central: using resources in AL extensions.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-control-which-source-codes-are-used",
-          "author": "Ian Grieve",
-          "description": "This article is part of the Source Codes in Microsoft Dynamics 365 Business Central and of the larger ongoing In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics […]",
-          "link": "https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-control-which-source-codes-are-used",
-          "publishedOn": "2024-12-11T11:00:41.000Z",
-          "wordCount": 1116,
-          "title": "Source Codes in Microsoft Dynamics 365 Business Central: Control Which Source Codes Are Used",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-duty-of-google-com-my-service-in-local-s-e-o-a-complete-overview",
-          "author": "Emma D’Arcy",
-          "description": "Google My Company (GMB) has become one of the best vital resources for services to enhance their neighborhood search engine optimisation as well as attract more clients. When adequately set up and also enhanced, GMB can dramatically boost your visibility in Google’s search results page, particularly in the sought after neighborhood pack as well as […]",
-          "link": "https://365community.online/the-duty-of-google-com-my-service-in-local-s-e-o-a-complete-overview",
-          "publishedOn": "2024-12-11T10:49:00.000Z",
-          "wordCount": 1114,
-          "title": "The Duty of Google.com My Service in Local S.e.o: A Complete Overview",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-reactive-internet-internet-site-layout-boosts-internet-search-engine-rankings",
-          "author": "Emma D’Arcy",
-          "description": "Website layout includes producing an attractive, user-friendly site that steers visitor traffic and also purchases. It additionally involves guaranteeing that the website bunches swiftly and is very easy to get through on various units. Helpful website design utilize layout trends and also a graphic pecking order to create clarity. They likewise consist of graphic elements […]",
-          "link": "https://365community.online/how-reactive-internet-internet-site-layout-boosts-internet-search-engine-rankings",
-          "publishedOn": "2024-12-11T06:57:14.000Z",
-          "wordCount": 1097,
-          "title": "How Reactive Internet Internet Site Layout Boosts Internet Search Engine Rankings",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/introducing-file-versioning-and-modified-date-tracking-in-dynamics-365-crm",
-          "author": "Inogic",
-          "description": "Inogic is recognized for consistently upgrading its solutions to enhance CRM performance and meet evolving industry demands. This time, our focus is on addressing key needs in file management. Mostly everyone has dealt with multiple document updates and saved various versions. However, retrieving an earlier version when needed can be challenging. Isn’t it? No need […]",
-          "link": "https://365community.online/introducing-file-versioning-and-modified-date-tracking-in-dynamics-365-crm",
-          "publishedOn": "2024-12-11T06:24:18.000Z",
-          "wordCount": 1345,
-          "title": "Introducing File Versioning and Modified Date Tracking in Dynamics 365 CRM!",
           "imageUrl": null
         }
       ]
