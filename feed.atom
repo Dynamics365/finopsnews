@@ -2,10 +2,72 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-14T13:06:04.500Z</updated>
+    <updated>2026-12-15T18:55:23.277Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Custom properties for Application Insights telemetry in F&O]]></title>
+        <id>https://dev.goshoom.net/?p=10375</id>
+        <link href="https://dev.goshoom.net/2026/12/custom-properties-for-application-insights-telemetry-in-fo/"/>
+        <updated>2026-12-14T21:56:06.000Z</updated>
+        <summary type="html"><![CDATA[F&O can send telemetry to Application Insights, and I use it a lot. It creates a log that we can analyze after a problem occurres, we can log details that wouldn’t be suitable for infolog, we can set up alerts on certain entries and so on. What makes the data really useful are custom properties, ...
+Continue reading ‘Custom properties for Application Insights telemetry in F&O’ »]]></summary>
+        <author>
+            <name>Martin Dráb</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[X++ to SQL: How To Translate X++ Select Statements]]></title>
+        <id>https://365community.online/x-to-sql-how-to-translate-x-select-statements</id>
+        <link href="https://365community.online/x-to-sql-how-to-translate-x-select-statements"/>
+        <updated>2026-12-14T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[One of the most useful tricks I have picked up as a D365 developer is translating X++ to SQL and running the query in SQL Server Management Studio (SSMS). In X++, testing a query means building, running, and digging through…]]></summary>
+        <author>
+            <name>Peter Ramer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[X++ to SQL: How To Translate X++ Select Statements]]></title>
+        <id>https://dynamics365musings.com/?p=4948</id>
+        <link href="https://dynamics365musings.com/x-to-sql-d365-development/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=x-to-sql-d365-development"/>
+        <updated>2026-12-14T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[One of the most useful tricks I have picked up as a D365 developer is translating X++ to SQL and running the query in SQL Server Management Studio (SSMS). In X++, testing a query means building, running, and digging through the debugger or the infolog. In SSMS, you can change one line, press F5, and... Continue Reading →
+The post X++ to SQL: How To Translate X++ Select Statements appeared first on Dynamics 365 Musings.]]></summary>
+        <author>
+            <name>Peter Ramer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALDC 6.0 brings a local development factory to Business Central]]></title>
+        <id>https://365community.online/aldc-6-0-brings-a-local-development-factory-to-business-central</id>
+        <link href="https://365community.online/aldc-6-0-brings-a-local-development-factory-to-business-central"/>
+        <updated>2026-12-14T12:36:10.000Z</updated>
+        <summary type="html"><![CDATA[How AL agents work in parallel on a single extension, and what changes for teams using ALDC in Copilot Chat.]]></summary>
+        <author>
+            <name>jarmesto</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AD CS: Composite post-quantum certificates]]></title>
+        <id>https://365community.online/ad-cs-composite-post-quantum-certificates</id>
+        <link href="https://365community.online/ad-cs-composite-post-quantum-certificates"/>
+        <updated>2026-12-13T21:19:20.000Z</updated>
+        <summary type="html"><![CDATA[Active Directory Certificate Services (AD CS) can issue certificates signed with ML-DSA. It doesn't yet have a documented, supported way to issue certificates signed with both ML-DSA and a classical algorithm. Microsoft lists that capability as planned for Phase 2. That…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lessons Learned #567: Query Store + Copilot Agents: Which Is the Baddest Query in Your SQL Workload?]]></title>
+        <id>https://365community.online/lessons-learned-567-query-store-copilot-agents-which-is-the-baddest-query-in-your-sql-workload</id>
+        <link href="https://365community.online/lessons-learned-567-query-store-copilot-agents-which-is-the-baddest-query-in-your-sql-workload"/>
+        <updated>2026-12-13T19:54:27.000Z</updated>
+        <summary type="html"><![CDATA[“How do I find the query that’s taking the most time?” A customer asked me this during a support case. To show how I’d answer it, I recreated the problem in a SQL Server lab. What stood out was that…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Extending a Custom Preference Centre Using OOB Marketing Forms to Support Leads in Dynamics 365 Customer Insights – Journeys]]></title>
         <id>https://365community.online/extending-a-custom-preference-centre-using-oob-marketing-forms-to-support-leads-in-dynamics-365-customer-insights-journeys</id>
@@ -14,16 +76,6 @@
         <summary type="html"><![CDATA[Introduction In my previous article, Building a Custom Preference Centre Using Marketing Forms in Dynamics 365 Customer Insights – Journeys, we explored how to build a custom preference centre using out-of-the-box (OOB) Marketing Forms in Dynamics 365 Customer Insights –…]]></summary>
         <author>
             <name>Nishant Rana</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Consulting, Not Clicking: What AI Changes for Dynamics 365 Functional Consultants (Part 1)]]></title>
-        <id>http://exploredynamics365.home.blog/?p=3232</id>
-        <link href="https://exploredynamics365.home.blog/2026/12/13/consulting-not-clicking-what-ai-changes-for-dynamics-365-functional-consultants-part-1/"/>
-        <updated>2026-12-13T12:30:35.000Z</updated>
-        <summary type="html"><![CDATA[The AI-Era Consultant Playbook · Part 1 of 6 AI is taking over the clicks. What’s left is consulting, and it was always most of the job. This series is a practical playbook for working that way on Dynamics 365 projects: stage by stage, with the prompts, agent skills and tools to do it. Two […]]]></summary>
-        <author>
-            <name>Saurabh Bharti</name>
         </author>
     </entry>
     <entry>
@@ -50546,56 +50598,6 @@ The post Troubleshoot the VAT Declaration in D365 for Finance appeared first on 
 The post The F&O Twist on Process Mining – Order to Cash example appeared first on Dynamicspedia.]]></summary>
         <author>
             <name>André Arnaud de Calavon</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Impact of Electricians on Sustainable Electricity Solutions]]></title>
-        <id>https://365community.online/the-impact-of-electricians-on-sustainable-electricity-solutions</id>
-        <link href="https://365community.online/the-impact-of-electricians-on-sustainable-electricity-solutions"/>
-        <updated>2024-12-15T20:16:03.000Z</updated>
-        <summary type="html"><![CDATA[As the world faces temperature improvement and the requirement for sustainable solutions, electrical experts are playing a progressively important job in the change to green energy. While domestic electricians have actually long been liable for putting up as well as preserving electrical devices, their job in renewable energy has become much more critical than in […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Betting Honors: 8 Reasons They Do Not Job & What You Can possibly do Concerning It]]></title>
-        <id>https://365community.online/betting-honors-8-reasons-they-do-not-job-what-you-can-possibly-do-concerning-it</id>
-        <link href="https://365community.online/betting-honors-8-reasons-they-do-not-job-what-you-can-possibly-do-concerning-it"/>
-        <updated>2024-12-15T16:21:46.000Z</updated>
-        <summary type="html"><![CDATA[Gambling includes taking the chance of amount of money or even residential property on an uncertain result. It is actually a well-known pastime that has actually created some millionaires and also others experience economic destroy. It is actually additionally a resource of intense dispute and also has actually led to powerful pro- and anti-gambling movements. […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How a Topical Map Solution Improves Online Search Engine Rankings]]></title>
-        <id>https://365community.online/how-a-topical-map-solution-improves-online-search-engine-rankings</id>
-        <link href="https://365community.online/how-a-topical-map-solution-improves-online-search-engine-rankings"/>
-        <updated>2024-12-15T12:11:22.000Z</updated>
-        <summary type="html"><![CDATA[Contemporary maps are actually an essential action in enhancing s.e.o by developing your web site as an authorization on a topic. They aid you arrange as well as prepare your web content tactic, enhance site framework, as well as boost info power structure as well as interlinking. The most ideal topical chart company can easily […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Lifestyle, My Project, My Profession: Exactly How 7 Basic Electrical Contractor Helped Me Prosper]]></title>
-        <id>https://365community.online/my-lifestyle-my-project-my-profession-exactly-how-7-basic-electrical-contractor-helped-me-prosper</id>
-        <link href="https://365community.online/my-lifestyle-my-project-my-profession-exactly-how-7-basic-electrical-contractor-helped-me-prosper"/>
-        <updated>2024-12-15T05:38:45.000Z</updated>
-        <summary type="html"><![CDATA[Power work is actually suitable for people that fit in bodily settings and enjoy hands-on, problem-solving tasks. A profession as a power service technician supplies a stable income and also the option to go up rapidly in the trade. Fortis’ Electrical Solutions Specialist plan combines class direction with functional laboratory activities to prepare students for […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Drug Manufacturing Honors: 8 Reasons That They Don’t Work & What You Can Do About It]]></title>
-        <id>https://365community.online/drug-manufacturing-honors-8-reasons-that-they-dont-work-what-you-can-do-about-it</id>
-        <link href="https://365community.online/drug-manufacturing-honors-8-reasons-that-they-dont-work-what-you-can-do-about-it"/>
-        <updated>2024-12-15T01:55:58.000Z</updated>
-        <summary type="html"><![CDATA[Pharmaceutical manufacturing is one of the best complex as well as regulated fields worldwide. Bringing a new medication to market may take 10-15 years as well as includes comprehensive trial and error, regulative authorization, as well as marketing and purchases. Agreement suppliers and also CDMOs are aiding to increase this procedure by delivering medication firms […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
         </author>
     </entry>
     <entry>

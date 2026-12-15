@@ -548,6 +548,46 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/x-to-sql-how-to-translate-x-select-statements",
+          "author": "Peter Ramer",
+          "description": "One of the most useful tricks I have picked up as a D365 developer is translating X++ to SQL and running the query in SQL Server Management Studio (SSMS). In X++, testing a query means building, running, and digging through…",
+          "link": "https://365community.online/x-to-sql-how-to-translate-x-select-statements",
+          "publishedOn": "2026-12-14T14:00:00.000Z",
+          "wordCount": 4006,
+          "title": "X++ to SQL: How To Translate X++ Select Statements",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/aldc-6-0-brings-a-local-development-factory-to-business-central",
+          "author": "jarmesto",
+          "description": "How AL agents work in parallel on a single extension, and what changes for teams using ALDC in Copilot Chat.",
+          "link": "https://365community.online/aldc-6-0-brings-a-local-development-factory-to-business-central",
+          "publishedOn": "2026-12-14T12:36:10.000Z",
+          "wordCount": 2182,
+          "title": "ALDC 6.0 brings a local development factory to Business Central",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/ad-cs-composite-post-quantum-certificates",
+          "author": "Microsoft Tech Community",
+          "description": "Active Directory Certificate Services (AD CS) can issue certificates signed with ML-DSA. It doesn't yet have a documented, supported way to issue certificates signed with both ML-DSA and a classical algorithm. Microsoft lists that capability as planned for Phase 2. That…",
+          "link": "https://365community.online/ad-cs-composite-post-quantum-certificates",
+          "publishedOn": "2026-12-13T21:19:20.000Z",
+          "wordCount": 2921,
+          "title": "AD CS: Composite post-quantum certificates",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/lessons-learned-567-query-store-copilot-agents-which-is-the-baddest-query-in-your-sql-workload",
+          "author": "Microsoft Tech Community",
+          "description": "“How do I find the query that’s taking the most time?” A customer asked me this during a support case. To show how I’d answer it, I recreated the problem in a SQL Server lab. What stood out was that…",
+          "link": "https://365community.online/lessons-learned-567-query-store-copilot-agents-which-is-the-baddest-query-in-your-sql-workload",
+          "publishedOn": "2026-12-13T19:54:27.000Z",
+          "wordCount": 3851,
+          "title": "Lessons Learned #567: Query Store + Copilot Agents: Which Is the Baddest Query in Your SQL Workload?",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/extending-a-custom-preference-centre-using-oob-marketing-forms-to-support-leads-in-dynamics-365-customer-insights-journeys",
           "author": "Nishant Rana",
           "description": "Introduction In my previous article, Building a Custom Preference Centre Using Marketing Forms in Dynamics 365 Customer Insights – Journeys, we explored how to build a custom preference centre using out-of-the-box (OOB) Marketing Forms in Dynamics 365 Customer Insights –…",
@@ -38706,56 +38746,6 @@
           "wordCount": 1101,
           "title": "Graciela Martinez brings Power Automate to the rescue: automate those boring Excel tasks! – YouTube",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-impact-of-electricians-on-sustainable-electricity-solutions",
-          "author": "Emma D’Arcy",
-          "description": "As the world faces temperature improvement and the requirement for sustainable solutions, electrical experts are playing a progressively important job in the change to green energy. While domestic electricians have actually long been liable for putting up as well as preserving electrical devices, their job in renewable energy has become much more critical than in […]",
-          "link": "https://365community.online/the-impact-of-electricians-on-sustainable-electricity-solutions",
-          "publishedOn": "2024-12-15T20:16:03.000Z",
-          "wordCount": 1092,
-          "title": "The Impact of Electricians on Sustainable Electricity Solutions",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/betting-honors-8-reasons-they-do-not-job-what-you-can-possibly-do-concerning-it",
-          "author": "Emma D’Arcy",
-          "description": "Gambling includes taking the chance of amount of money or even residential property on an uncertain result. It is actually a well-known pastime that has actually created some millionaires and also others experience economic destroy. It is actually additionally a resource of intense dispute and also has actually led to powerful pro- and anti-gambling movements. […]",
-          "link": "https://365community.online/betting-honors-8-reasons-they-do-not-job-what-you-can-possibly-do-concerning-it",
-          "publishedOn": "2024-12-15T16:21:46.000Z",
-          "wordCount": 1121,
-          "title": "Betting Honors: 8 Reasons They Do Not Job & What You Can possibly do Concerning It",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-a-topical-map-solution-improves-online-search-engine-rankings",
-          "author": "Emma D’Arcy",
-          "description": "Contemporary maps are actually an essential action in enhancing s.e.o by developing your web site as an authorization on a topic. They aid you arrange as well as prepare your web content tactic, enhance site framework, as well as boost info power structure as well as interlinking. The most ideal topical chart company can easily […]",
-          "link": "https://365community.online/how-a-topical-map-solution-improves-online-search-engine-rankings",
-          "publishedOn": "2024-12-15T12:11:22.000Z",
-          "wordCount": 1095,
-          "title": "How a Topical Map Solution Improves Online Search Engine Rankings",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/my-lifestyle-my-project-my-profession-exactly-how-7-basic-electrical-contractor-helped-me-prosper",
-          "author": "Emma D’Arcy",
-          "description": "Power work is actually suitable for people that fit in bodily settings and enjoy hands-on, problem-solving tasks. A profession as a power service technician supplies a stable income and also the option to go up rapidly in the trade. Fortis’ Electrical Solutions Specialist plan combines class direction with functional laboratory activities to prepare students for […]",
-          "link": "https://365community.online/my-lifestyle-my-project-my-profession-exactly-how-7-basic-electrical-contractor-helped-me-prosper",
-          "publishedOn": "2024-12-15T05:38:45.000Z",
-          "wordCount": 1123,
-          "title": "My Lifestyle, My Project, My Profession: Exactly How 7 Basic Electrical Contractor Helped Me Prosper",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/drug-manufacturing-honors-8-reasons-that-they-dont-work-what-you-can-do-about-it",
-          "author": "Emma D’Arcy",
-          "description": "Pharmaceutical manufacturing is one of the best complex as well as regulated fields worldwide. Bringing a new medication to market may take 10-15 years as well as includes comprehensive trial and error, regulative authorization, as well as marketing and purchases. Agreement suppliers and also CDMOs are aiding to increase this procedure by delivering medication firms […]",
-          "link": "https://365community.online/drug-manufacturing-honors-8-reasons-that-they-dont-work-what-you-can-do-about-it",
-          "publishedOn": "2024-12-15T01:55:58.000Z",
-          "wordCount": 1106,
-          "title": "Drug Manufacturing Honors: 8 Reasons That They Don’t Work & What You Can Do About It",
-          "imageUrl": null
         }
       ]
     },
@@ -40304,6 +40294,16 @@
       "feedUrl": "https://dynamics365musings.com/feed/",
       "siteUrl": "https://dynamics365musings.com/",
       "articles": [
+        {
+          "id": "https://dynamics365musings.com/?p=4948",
+          "author": "Peter Ramer",
+          "description": "One of the most useful tricks I have picked up as a D365 developer is translating X++ to SQL and running the query in SQL Server Management Studio (SSMS). In X++, testing a query means building, running, and digging through the debugger or the infolog. In SSMS, you can change one line, press F5, and... Continue Reading →\nThe post X++ to SQL: How To Translate X++ Select Statements appeared first on Dynamics 365 Musings.",
+          "link": "https://dynamics365musings.com/x-to-sql-d365-development/?utm_source=rss&utm_medium=rss&utm_campaign=x-to-sql-d365-development",
+          "publishedOn": "2026-12-14T14:00:00.000Z",
+          "wordCount": 5889,
+          "title": "X++ to SQL: How To Translate X++ Select Statements",
+          "imageUrl": "https://dynamics365musings.com/wp-content/uploads/2026/11/X-to-SQL.png"
+        },
         {
           "id": "https://dynamics365musings.com/?p=4949",
           "author": "Peter Ramer",
@@ -43590,6 +43590,16 @@
       "siteUrl": "https://dev.goshoom.net",
       "articles": [
         {
+          "id": "https://dev.goshoom.net/?p=10375",
+          "author": "Martin Dráb",
+          "description": "F&O can send telemetry to Application Insights, and I use it a lot. It creates a log that we can analyze after a problem occurres, we can log details that wouldn’t be suitable for infolog, we can set up alerts on certain entries and so on. What makes the data really useful are custom properties, ...\nContinue reading ‘Custom properties for Application Insights telemetry in F&O’ »",
+          "link": "https://dev.goshoom.net/2026/12/custom-properties-for-application-insights-telemetry-in-fo/",
+          "publishedOn": "2026-12-14T21:56:06.000Z",
+          "wordCount": 2848,
+          "title": "Custom properties for Application Insights telemetry in F&O",
+          "imageUrl": null
+        },
+        {
           "id": "https://dev.goshoom.net/?p=10358",
           "author": "Martin Dráb",
           "description": "AI has rapidly transformed how I do my job, and there’s no going back. Even if models suddenly become much more expensive, we’ll think more carefully about how we use them, we may limit AI to fairly routine tasks and so on, but no one will return to doing everything manually. The question is how ...\nContinue reading ‘Refactoring with AI’ »",
@@ -43736,16 +43746,6 @@
       "feedUrl": "https://exploredynamics365.home.blog/blog-feed/feed/",
       "siteUrl": "https://exploredynamics365.home.blog",
       "articles": [
-        {
-          "id": "http://exploredynamics365.home.blog/?p=3232",
-          "author": "Saurabh Bharti",
-          "description": "The AI-Era Consultant Playbook · Part 1 of 6 AI is taking over the clicks. What’s left is consulting, and it was always most of the job. This series is a practical playbook for working that way on Dynamics 365 projects: stage by stage, with the prompts, agent skills and tools to do it. Two […]",
-          "link": "https://exploredynamics365.home.blog/2026/12/13/consulting-not-clicking-what-ai-changes-for-dynamics-365-functional-consultants-part-1/",
-          "publishedOn": "2026-12-13T12:30:35.000Z",
-          "wordCount": 5009,
-          "title": "Consulting, Not Clicking: What AI Changes for Dynamics 365 Functional Consultants (Part 1)",
-          "imageUrl": "https://i0.wp.com/exploredynamics365.home.blog/wp-content/uploads/2026/12/part-1-cover.png?fit=1200%2C628&ssl=1"
-        },
         {
           "id": "http://exploredynamics365.home.blog/?p=3222",
           "author": "Arvind Bharti",
