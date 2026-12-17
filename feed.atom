@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-16T11:22:00.831Z</updated>
+    <updated>2026-12-17T05:05:49.176Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Give ERP Agents Manners, and Keep the Permissions]]></title>
+        <id>https://365community.online/give-erp-agents-manners-and-keep-the-permissions</id>
+        <link href="https://365community.online/give-erp-agents-manners-and-keep-the-permissions"/>
+        <updated>2026-12-16T15:31:10.000Z</updated>
+        <summary type="html"><![CDATA[Someone published a book written for AI agents to read. It is called Etiquette for Agents, it is free, and it covers how an agent should behave inside a company: taking instructions, asking questions, reporting its work, respecting systems of…]]></summary>
+        <author>
+            <name>Dag Calafell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Understanding Document Titles on Common SSRS Reports]]></title>
+        <id>https://ax.docentric.com/?p=35598</id>
+        <link href="https://ax.docentric.com/understanding-document-titles-on-common-ssrs-reports/"/>
+        <updated>2026-12-16T14:35:26.000Z</updated>
+        <summary type="html"><![CDATA[Short answer On D365FO SSRS reports, the reporting framework works out the document title for each document and puts the result in the DocumentTitle field, in the Parameters section of the report data source. The decision is based on business conditions such as Original or […]
+The post Understanding Document Titles on Common SSRS Reports appeared first on Docentric AX.]]></summary>
+        <author>
+            <name>Dalila Isanovic</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Docentric Template Governance and SharePoint Versioning: Watch the Webinar]]></title>
         <id>https://ax.docentric.com/?p=36120</id>
@@ -15,6 +36,66 @@
 The post Docentric Template Governance and SharePoint Versioning: Watch the Webinar appeared first on Docentric AX.]]></summary>
         <author>
             <name>Marko Panjan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wrong person, right job: getting resources right in Dynamics 365 Field Service]]></title>
+        <id>https://365community.online/wrong-person-right-job-getting-resources-right-in-dynamics-365-field-service</id>
+        <link href="https://365community.online/wrong-person-right-job-getting-resources-right-in-dynamics-365-field-service"/>
+        <updated>2026-12-16T07:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Not every resource is an engineer. How user, contact, account, equipment, facility, crew, pool and generic resources change who Field Service sends.]]></summary>
+        <author>
+            <name>Proximo 3</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside ACR Artifact Cache: Minimizing Upstream Work]]></title>
+        <id>https://365community.online/inside-acr-artifact-cache-minimizing-upstream-work</id>
+        <link href="https://365community.online/inside-acr-artifact-cache-minimizing-upstream-work"/>
+        <updated>2026-12-16T00:46:36.000Z</updated>
+        <summary type="html"><![CDATA[By: Akash Singhal, Kiran Challa, Luis Dieguez, Nathan Anderson Introduction When a customer pulls an image directly from an upstream registry, the upstream performs the work needed to satisfy that pull. Pulling the same un-cached image through ACR Artifact Cache…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PostgreSQL Visibility Map]]></title>
+        <id>https://365community.online/postgresql-visibility-map</id>
+        <link href="https://365community.online/postgresql-visibility-map"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Introduction   Most people know that PostgreSQL databases need periodic maintenance called vacuuming. The VACUUM command, normally run on a regular schedule by the autovacuum daemon, processes each table to recover or reuse the disk space held by updated and…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resetting ASP.NET keys on Exchange servers]]></title>
+        <id>https://365community.online/resetting-asp-net-keys-on-exchange-servers</id>
+        <link href="https://365community.online/resetting-asp-net-keys-on-exchange-servers"/>
+        <updated>2026-12-15T22:16:30.000Z</updated>
+        <summary type="html"><![CDATA[Introducing the Reset-ExchangeAspNetKeys script for Exchange Server We are pleased to announce the availability of Reset-ExchangeAspNetKeys.ps1, a new script designed to help Exchange Server administrators rotate the ASP.NET keys used by Exchange web applications. ASP.NET keys help protect data used…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Security recommendations for Office Online Server beyond end of support]]></title>
+        <id>https://365community.online/security-recommendations-for-office-online-server-beyond-end-of-support</id>
+        <link href="https://365community.online/security-recommendations-for-office-online-server-beyond-end-of-support"/>
+        <updated>2026-12-15T20:51:18.000Z</updated>
+        <summary type="html"><![CDATA[Office Online Server reaches end of support on December 31, 2026. After that date, Microsoft will no longer provide bug fixes or technical support for the product.  Customers should begin planning their migration to Microsoft 365 or another supported solution…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Missed Ignite? Catch up on Marketplace sessions!]]></title>
+        <id>https://365community.online/missed-ignite-catch-up-on-marketplace-sessions</id>
+        <link href="https://365community.online/missed-ignite-catch-up-on-marketplace-sessions"/>
+        <updated>2026-12-15T20:49:27.000Z</updated>
+        <summary type="html"><![CDATA[At Microsoft Ignite 2026, Microsoft Marketplace announced new ways to bundle software and services, sell across borders, and close deals faster give partners more ways to lead customer Frontier Transformation. Though the event is over, our Marketplace sessions are just…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -50395,146 +50476,6 @@ In this article, we'll go through various performance related tests I ran agains
 The post Microsoft is named a Leader in the 2024 Gartner® Magic Quadrant™ for CRM Customer Engagement Center  appeared first on Microsoft Dynamics 365 Blog.]]></summary>
         <author>
             <name>Jeff Comstock</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Functionality In Microsoft Power Automate 2024 Wave 2: Get Increased Accuracy In Responses From Copilot]]></title>
-        <id>https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-get-increased-accuracy-in-responses-from-copilot</id>
-        <link href="https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-get-increased-accuracy-in-responses-from-copilot"/>
-        <updated>2024-12-17T15:00:07.000Z</updated>
-        <summary type="html"><![CDATA[This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 9th of the new functionality in the Copilot for Power Automate section is get increased accuracy in responses from […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Managed IT Services Can Do For Your Service]]></title>
-        <id>https://365community.online/what-managed-it-services-can-do-for-your-service</id>
-        <link href="https://365community.online/what-managed-it-services-can-do-for-your-service"/>
-        <updated>2024-12-17T13:44:37.000Z</updated>
-        <summary type="html"><![CDATA[Handled IT Companies deliver services along with skills and cost-efficiency. Under a service amount arrangement, they offer remote control tracking and also various other companies to help organizations optimize their procedures. MSPs give many perks featuring: filling out gaps in technology skills, decreasing expenses with productivities of range as well as automation, and also giving […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dequeue Process in D365FO]]></title>
-        <id>https://kishoredynamics11.blogspot.com/2024/12/dequeue-process-in-d365fo.html</id>
-        <link href="https://kishoredynamics11.blogspot.com/2024/12/dequeue-process-in-d365fo.html"/>
-        <updated>2024-12-17T12:09:00.000Z</updated>
-        <summary type="html"><![CDATA[API for export (Dequeue) Process in D365FO. By using this we can export the file to other system.
-
-1.Create the Export project and select the Data entity and file type.
-2.Click on the three dots, select 'Manage,' and then 'Manage recurring data jobs.'
-
-
-
-
-
-3.Click on 'New,' give the project a name, provide the application ID, and set 'Enabled' to true.
-4.Click on 'Set processing recurrence' and select the batch time. Set 'Is recurring job enabled' to 'Yes.'
-5.Copy the generated ID from the ID field, which will be used in the deque URL.
-
-
-
-
-
-6.Replace the placeholder activity ID in the deque URL with the ID copied from the data project.
-
-{{resource}}/api/connector/dequeue/{activity ID}?company=USMF
-7.If you click 'Send,' you will receive a 200 OK message and a download location in the response JSON.
-
-
-
-
-
-8.If a record is not available, it will return a 204 No Content status.
-
-
-
-
-
-9.Once the batch job is processed, the message status will be in the 'Processed' state. After triggering the URL, the message status changes to 'Dequeued.'
-
-
-
-
-
- 
-Keep Daxing!!]]></summary>
-        <author>
-            <name>Dynamics World</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Start using properly the D365FO Number Sequences in your forms: NumberSeqFormHandler X++ class]]></title>
-        <id>http://fernitudela.dev/?p=1669</id>
-        <link href="https://fernitudela.dev/2024/12/17/start-using-properly-the-d365fo-number-sequences-in-your-forms-numberseqformhandler-x-class/"/>
-        <updated>2024-12-17T11:45:14.000Z</updated>
-        <summary type="html"><![CDATA[Start using properly the D365FO Number Sequences in your forms: NumberSeqFormHandler X++ class.
-It will include the code snippets and also a video explanation about why using this class. … More Start using properly the D365FO Number Sequences in your forms: NumberSeqFormHandler X++ class]]></summary>
-        <author>
-            <name>Fernando Tudela Desantes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Source Codes in Microsoft Dynamics 365 Business Central: Use a Different Source Code for Journals]]></title>
-        <id>https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-use-a-different-source-code-for-journals</id>
-        <link href="https://365community.online/source-codes-in-microsoft-dynamics-365-business-central-use-a-different-source-code-for-journals"/>
-        <updated>2024-12-17T11:00:37.000Z</updated>
-        <summary type="html"><![CDATA[This article is part of the Source Codes in Microsoft Dynamics 365 Business Central and of the larger ongoing In Microsoft Dynamics 365 Business Central (Administration), how do I… series and of the wider In Microsoft Dynamics 365 Business Central, how do I… series which I am posting as I familiarise myself with Microsoft Dynamics […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Creating Effective Industrial Venting Units]]></title>
-        <id>https://365community.online/creating-effective-industrial-venting-units</id>
-        <link href="https://365community.online/creating-effective-industrial-venting-units"/>
-        <updated>2024-12-17T10:06:01.000Z</updated>
-        <summary type="html"><![CDATA[Designing a reliable industrial air flow system requires mindful preparing and consideration of different factors. Whether for a factory, warehouse, or laboratory, the best style makes certain safety, effectiveness, as well as compliance with regulatory specifications. oem hvac parts Evaluating Place Of Work Demands The 1st step in designing a venting system is actually examining […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prepare for 2025: Transform Your Dynamics 365 CRM with Inogic’s Sales Enablement Apps]]></title>
-        <id>https://365community.online/prepare-for-2025-transform-your-dynamics-365-crm-with-inogics-sales-enablement-apps</id>
-        <link href="https://365community.online/prepare-for-2025-transform-your-dynamics-365-crm-with-inogics-sales-enablement-apps"/>
-        <updated>2024-12-17T09:31:26.000Z</updated>
-        <summary type="html"><![CDATA[The holiday season is a time for joy, family gatherings, and celebrations, it also brings the hustle of wrapping up year-end tasks and preparing for 2025. But don’t let business deadlines steal the spotlight this holiday season. With the right apps from Inogic, you can effortlessly breeze through your CRM tasks, leaving more room to […]]]></summary>
-        <author>
-            <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exactly how to Build an Art Work Business]]></title>
-        <id>https://365community.online/exactly-how-to-build-an-art-work-business</id>
-        <link href="https://365community.online/exactly-how-to-build-an-art-work-business"/>
-        <updated>2024-12-17T09:12:04.000Z</updated>
-        <summary type="html"><![CDATA[An art work provider provides domestic as well as office clients along with a variety of services, from standard interior and exterior paint projects to intricate ornamental paint job. Customers frequently applaud highly-rated art work firms for their skilled service technicians, attentive client service and prompt project fulfillment. To begin your art work organization, develop […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Split Your Audience By Number Or Percentage In Customer Insights – Journeys]]></title>
-        <id>https://365community.online/split-your-audience-by-number-or-percentage-in-customer-insights-journeys</id>
-        <link href="https://365community.online/split-your-audience-by-number-or-percentage-in-customer-insights-journeys"/>
-        <updated>2024-12-17T08:20:00.000Z</updated>
-        <summary type="html"><![CDATA[One of the items that was released in August 2024, and just made generally available (out of preview) in November 2024 is the audience split tile for your Realtime Marketing Journeys. This one allows you to split your audience members going through a journey by either number or percentage. This is a quick easy post […]]]></summary>
-        <author>
-            <name>Megan V. Walker</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It’s Time to Step into the Christmas Spirit! – YouTube]]></title>
-        <id>https://365community.online/its-time-to-step-into-the-christmas-spirit-youtube</id>
-        <link href="https://365community.online/its-time-to-step-into-the-christmas-spirit-youtube"/>
-        <updated>2024-12-17T07:02:06.000Z</updated>
-        <summary type="html"><![CDATA[Holiday greetings from #TeamSimplanova source]]></summary>
-        <author>
-            <name>Ieva Kukeviciene</name>
         </author>
     </entry>
     <entry>
