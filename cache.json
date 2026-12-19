@@ -538,23 +538,103 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/roadmap-to-reality-microsoft-365-features-you-can-use-today",
+          "author": "Onyinye Madubuko",
+          "description": "This blog post is dedicated to Festive Tech Calender 2026, the #festivetechcalendar team is raising money for the Beatson Cancer Charity with the hope of raising £1000 for the charity organization. If you would like to d...",
+          "link": "https://365community.online/roadmap-to-reality-microsoft-365-features-you-can-use-today",
+          "publishedOn": "2026-12-18T17:02:54.000Z",
+          "wordCount": 1510,
+          "title": "Roadmap to Reality: Microsoft 365 Features You Can Use Today",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/are-we-missing-some-of-the-most-interesting-database-stories-at-conferences",
+          "author": "Microsoft Tech Community",
+          "description": "I love hearing experts explain how things work, introduce new features, and share impressive achievements. But I sometimes miss the kind of talks and discussions we have at local meetups or customer workshops, where people share what they actually do…",
+          "link": "https://365community.online/are-we-missing-some-of-the-most-interesting-database-stories-at-conferences",
+          "publishedOn": "2026-12-18T10:05:57.000Z",
+          "wordCount": 2255,
+          "title": "Are we missing some of the most interesting database stories at conferences?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/dynamics-365-business-central-sharing-packaged-resources-between-apps-in-al",
+          "author": "Stefano Demiliani",
+          "description": "A Dynamics 365 Business Central app is mostly code, but it can also carry ordinary files: a JSON configuration file, … More",
+          "link": "https://365community.online/dynamics-365-business-central-sharing-packaged-resources-between-apps-in-al",
+          "publishedOn": "2026-12-18T07:45:24.000Z",
+          "wordCount": 3896,
+          "title": "Dynamics 365 Business Central: sharing packaged resources between apps in AL.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/self-aware-apps-what-happens-when-your-team-can-see-the-whole-application",
+          "author": "Microsoft Tech Community",
+          "description": "Ask a simple question in a planning meeting: \"Which bugs made users leave our platform?\" Watch what happens. One person gets the job. They pull the churn numbers from the revenue system, then search the support tickets, then scroll through…",
+          "link": "https://365community.online/self-aware-apps-what-happens-when-your-team-can-see-the-whole-application",
+          "publishedOn": "2026-12-18T04:31:29.000Z",
+          "wordCount": 3329,
+          "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/external-id-unveils-new-advanced-branding-and-visual-customizations-for-hosted-authentication-flows",
+          "author": "Microsoft Tech Community",
+          "description": "Sign-in is a moment that shapes how users see your brand. From the first account creation to every return visit, make it an experience that builds confidence, keeps users engaged, and feels unmistakably yours. Microsoft Entra External ID’s modern design…",
+          "link": "https://365community.online/external-id-unveils-new-advanced-branding-and-visual-customizations-for-hosted-authentication-flows",
+          "publishedOn": "2026-12-18T00:50:42.000Z",
+          "wordCount": 3042,
+          "title": "External ID unveils new, advanced branding and visual customizations for hosted authentication flows",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/ready-for-january-12-2027-prepare-for-your-windows-server-2016-end-of-support",
+          "author": "Microsoft Tech Community",
+          "description": "Preparing for January 12, 2027 Windows Server 2016 reaches end of support on January 12, 2027. After that date, servers running Windows Server 2016 will no longer receive regular security updates, non-security fixes or technical support. In February, we shared…",
+          "link": "https://365community.online/ready-for-january-12-2027-prepare-for-your-windows-server-2016-end-of-support",
+          "publishedOn": "2026-12-18T00:31:08.000Z",
+          "wordCount": 2892,
+          "title": "Ready for January 12, 2027: Prepare for your Windows Server 2016 End of Support",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/get-ready-for-per-app-camera-microphone-and-location-controls",
+          "author": "Microsoft Tech Community",
+          "description": "Whether you're an IT admin or a developer, you expect to decide which apps can access their camera, microphone, and location. Per-app consent isn't new on Windows. Packaged Windows apps already offer per-app controls: an app asks the first time,…",
+          "link": "https://365community.online/get-ready-for-per-app-camera-microphone-and-location-controls",
+          "publishedOn": "2026-12-18T00:15:24.000Z",
+          "wordCount": 3420,
+          "title": "Get ready for per-app camera, microphone, and location controls",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/gardening-harness-our-job-is-no-longer-writing-code-it-is-tending-the-garden",
           "author": "jarmesto",
           "description": "If an agent factory writes the code, reviews it and splits the work, what is left for us? My answer is this: tending the garden. A garden with different species (agents, skills, rules, evals, plugins, notes) that you feed, move…",
           "link": "https://365community.online/gardening-harness-our-job-is-no-longer-writing-code-it-is-tending-the-garden",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 2462,
+          "wordCount": 2511,
           "title": "Gardening Harness: our job is no longer writing code, it is tending the garden",
           "imageUrl": null
         },
         {
-          "id": "https://365community.online/standard-harness-vs-microsoft-copilot-harness-in-copilot-studio-how-to-upgrade-an-agent-safely",
-          "author": "Valantis Avramopoulos",
-          "description": "You can now type “upgrade my agent” on the Copilot Studio home page and get a new version of it on the Microsoft Copilot harness. It sounds like a button. It’s not. It’s a copy, and some important parts of…",
-          "link": "https://365community.online/standard-harness-vs-microsoft-copilot-harness-in-copilot-studio-how-to-upgrade-an-agent-safely",
-          "publishedOn": "2026-12-16T20:37:22.000Z",
-          "wordCount": 3504,
-          "title": "Standard Harness vs Microsoft Copilot Harness in Copilot Studio: How to Upgrade an Agent Safely",
+          "id": "https://365community.online/microsoft-global-community-initiative-newsletter-december-special",
+          "author": "Microsoft Tech Community",
+          "description": "Hello community builders and event producers around the world!🌎 Wow! What a year it has been! Our community is getting stronger and stronger every year, creating a lasting impact around the globe.  Every initiative counts, every contribution helps, every community…",
+          "link": "https://365community.online/microsoft-global-community-initiative-newsletter-december-special",
+          "publishedOn": "2026-12-17T00:56:13.000Z",
+          "wordCount": 3184,
+          "title": "Microsoft Global Community Initiative Newsletter – December Special",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/your-workbook-your-call-review-filter-and-undo",
+          "author": "Microsoft Tech Community",
+          "description": "Workbooks change constantly. A teammate updates a forecast. Copilot restructures a sheet. A formula gets fixed, then fixed again. When you come back to work, you need to understand what changed and feel confident deciding what stays.  Excel already helps…",
+          "link": "https://365community.online/your-workbook-your-call-review-filter-and-undo",
+          "publishedOn": "2026-12-17T00:47:28.000Z",
+          "wordCount": 1975,
+          "title": "Your Workbook, Your Call: Review, Filter, and Undo",
           "imageUrl": null
         },
         {
@@ -38506,106 +38586,6 @@
           "wordCount": 1087,
           "title": "How to Acquire the absolute most Out of Your Paint Firm",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/believe-your-domestic-electrician-is-safe-9-ways-you-may-lose-it-today",
-          "author": "Emma D’Arcy",
-          "description": "A domestic electrician is a tradesperson who concentrates on the installment, fixing, and also maintenance of electrical devices. These systems may be discovered in homes, workplaces, and commercial centers. Electrical contractors should have the ability to read specialized and electrical wiring guidelines, in addition to plans and schematics. Those interested in coming to be domestic… […]",
-          "link": "https://365community.online/believe-your-domestic-electrician-is-safe-9-ways-you-may-lose-it-today",
-          "publishedOn": "2024-12-19T15:14:14.000Z",
-          "wordCount": 1097,
-          "title": "Believe Your Domestic Electrician Is Safe? 9 Ways You May Lose It Today",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-enable-dark-mode-in-power-automate-for-desktop",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 13th of the new functionality in the Desktop flows section is enable dark mode in Power Automate for desktop. […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-enable-dark-mode-in-power-automate-for-desktop",
-          "publishedOn": "2024-12-19T15:00:30.000Z",
-          "wordCount": 1136,
-          "title": "New Functionality In Microsoft Power Automate 2024 Wave 2: Enable Dark Mode In Power Automate For Desktop",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-unsung-heroes-of-hollywood-the-function-of-electricians-in-the-movie-market",
-          "author": "Emma D’Arcy",
-          "description": "When our company assume of Hollywood, our team frequently imagine stars strolling the welcome mat, supervisors screaming “activity,” and glamorous scenes on the silver monitor. However, behind the glitz and also allure, there is a crew of unhonored heroes that create it all take place– domestic electricians. Hollywood electrical experts are important to the creation […]",
-          "link": "https://365community.online/the-unsung-heroes-of-hollywood-the-function-of-electricians-in-the-movie-market",
-          "publishedOn": "2024-12-19T11:17:44.000Z",
-          "wordCount": 1099,
-          "title": "The Unsung Heroes of Hollywood: The Function of Electricians in the Movie Market",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-integrate-cloud-connectors-into-desktop-flows-via-the-assets-library",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 12th of the new functionality in the Desktop flows section is integrate cloud connectors into desktop flows via the […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-integrate-cloud-connectors-into-desktop-flows-via-the-assets-library",
-          "publishedOn": "2024-12-19T11:00:57.000Z",
-          "wordCount": 1140,
-          "title": "New Functionality In Microsoft Power Automate 2024 Wave 2: Integrate Cloud Connectors Into Desktop Flows Via The Assets Library",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/simplanovas-cozy-christmas-party-youtube",
-          "author": "Ieva Kukeviciene",
-          "description": "Our cozy company event started with a year presentation to celebrate all we’ve achieved, followed by a fun team game full of laughs and teamwork. Then, our chefs treated us to amazing food, and to top it all off, Santa Claus made an early visit. He came early this year because, let’s be honest, we’ve […]",
-          "link": "https://365community.online/simplanovas-cozy-christmas-party-youtube",
-          "publishedOn": "2024-12-19T09:25:26.000Z",
-          "wordCount": 999,
-          "title": "Simplanova’s cozy Christmas party – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-value-of-licensed-home-appliance-repair-service-companies",
-          "author": "Emma D’Arcy",
-          "description": "Licensed technicians are qualified to fix devices appropriately, decreasing the threat of reoccuring complications as well as complications. This guarantees long lasting services that restore home appliance performance and also functionality. Residents may find regional professionals through searching “home appliance repair work near me”. Some providers deliver active organizing systems and… Continue Reading admin’s Article […]",
-          "link": "https://365community.online/the-value-of-licensed-home-appliance-repair-service-companies",
-          "publishedOn": "2024-12-19T08:50:32.000Z",
-          "wordCount": 1073,
-          "title": "The Value of Licensed Home Appliance Repair Service Companies",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/dynamics-365-ce-solution-import-failed-in-azure-devops-pipelines",
-          "author": "Arun Potti",
-          "description": "Got the below error while importing Dynamics CRM Solution via Azure DevOps Pipeline.",
-          "link": "https://365community.online/dynamics-365-ce-solution-import-failed-in-azure-devops-pipelines",
-          "publishedOn": "2024-12-19T08:01:36.000Z",
-          "wordCount": 972,
-          "title": "Dynamics 365 CE Solution Import Failed in Azure DevOps Pipelines",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/boost-productivity-with-smart-copy-paste-in-dynamics-365-crm-preview",
-          "author": "Inogic",
-          "description": "In Microsoft Dynamics 365 CRM, boosting productivity hinges on efficiency and user-friendliness. A standout feature that can notably save time is the Smart Copy-Paste functionality within Co-pilot form fill assistance for model-driven apps. This tool enables users to save time, minimize mistakes, and simplify data entry tasks. In this blog, we’ll explain how to enable […]",
-          "link": "https://365community.online/boost-productivity-with-smart-copy-paste-in-dynamics-365-crm-preview",
-          "publishedOn": "2024-12-19T06:46:10.000Z",
-          "wordCount": 1345,
-          "title": "Boost Productivity with Smart Copy-Paste in Dynamics 365 CRM (Preview)",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-path-to-becoming-an-electrician-a-rewarding-profession-selection",
-          "author": "Emma D’Arcy",
-          "description": "Becoming an electrical contractor provides a special blend of project surveillance, the chance to deal with sophisticated modern technology, as well as the ability to bring in a tangible influence on day-to-day live. Whether you’re aiding to energy homes and also organizations or even bring about the switch to renewable electricity, domestic electricians play an […]",
-          "link": "https://365community.online/the-path-to-becoming-an-electrician-a-rewarding-profession-selection",
-          "publishedOn": "2024-12-19T00:06:07.000Z",
-          "wordCount": 1073,
-          "title": "The Path to Becoming an Electrician: A Rewarding Profession Selection",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/believing-these-8-fallacies-concerning-property-representative-keeps-you-from-expanding",
-          "author": "Emma D’Arcy",
-          "description": "Property brokers are actually accredited through a condition regulatory board to exemplify customers in residential property purchases, usually working under the oversight of a broker. They need to be proficient regarding local area market trends, have great negotiating capabilities, as well as know property regulation. A good realty representative are going to likewise develop a […]",
-          "link": "https://365community.online/believing-these-8-fallacies-concerning-property-representative-keeps-you-from-expanding",
-          "publishedOn": "2024-12-18T20:47:53.000Z",
-          "wordCount": 1087,
-          "title": "Believing These 8 Fallacies Concerning Property Representative Keeps You From Expanding",
-          "imageUrl": null
         }
       ]
     },
@@ -43409,6 +43389,16 @@
       "feedUrl": "https://dev.goshoom.net/feed/",
       "siteUrl": "https://dev.goshoom.net",
       "articles": [
+        {
+          "id": "https://dev.goshoom.net/?p=10395",
+          "author": "Martin Dráb",
+          "description": "Users got this error when using OData to fetch data from a data entity in F&O: HTTP 400 – System.Web.OData.Formatter.Serialization.ODataPrimitiveSerializer cannot write an object of type ‘Microsoft.Dynamics.DataEntities.NoYes’. It was caused by an enum field that had an Extended Data Type set, but no Enum Type. This setup is incorrect, but it apparently doesn’t cause problems ...\nContinue reading ‘ODataPrimitiveSerializer cannot write an object of type ‘Microsoft.Dynamics.DataEntities.NoYes’’ »",
+          "link": "https://dev.goshoom.net/2026/12/odataprimitiveserializer-cannot-write-an-object-of-type-microsoft-dynamics-dataentities-noyes/",
+          "publishedOn": "2026-12-18T10:00:40.000Z",
+          "wordCount": 1801,
+          "title": "ODataPrimitiveSerializer cannot write an object of type ‘Microsoft.Dynamics.DataEntities.NoYes’",
+          "imageUrl": null
+        },
         {
           "id": "https://dev.goshoom.net/?p=10375",
           "author": "Martin Dráb",
