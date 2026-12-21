@@ -2,10 +2,71 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-20T04:09:22.287Z</updated>
+    <updated>2026-12-21T04:41:09.197Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Can One Plug-in Handle Multiple API Integrations in a Model-Driven App?]]></title>
+        <id>https://365community.online/can-one-plug-in-handle-multiple-api-integrations-in-a-model-driven-app</id>
+        <link href="https://365community.online/can-one-plug-in-handle-multiple-api-integrations-in-a-model-driven-app"/>
+        <updated>2026-12-20T18:35:54.000Z</updated>
+        <summary type="html"><![CDATA[I built ReyConnect Studio to reuse one Dataverse plug-in across simple API integrations. Here’s how I configured a Contact validation rule and tested both save outcomes.]]></summary>
+        <author>
+            <name>Rehan Khan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What will your IT job be tomorrow?]]></title>
+        <id>https://dynamicspedia.com/?p=20777</id>
+        <link href="https://dynamicspedia.com/2026/12/what-will-your-it-job-be-tomorrow/"/>
+        <updated>2026-12-20T13:42:37.000Z</updated>
+        <summary type="html"><![CDATA[With all possibilities today with AI, for sure almost everyone working in IT is working with it daily. Developers notice that AI writes code in seconds. Functional consultants use it to draft designs and test scripts. Besides making us more productive, AI also comes with worries. Will it take my job? I do share the […]
+The post What will your IT job be tomorrow? appeared first on Dynamicspedia.]]></summary>
+        <author>
+            <name>André Arnaud de Calavon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Five AI adoption challenges | EmPOWER Your World]]></title>
+        <id>https://365community.online/five-ai-adoption-challenges-empower-your-world</id>
+        <link href="https://365community.online/five-ai-adoption-challenges-empower-your-world"/>
+        <updated>2026-12-20T12:05:57.000Z</updated>
+        <summary type="html"><![CDATA[CHALLENGESFive places organisations get stuck with AI.Start with the one that sounds most like this week. Each page has the symptoms, how I look at it, a short test to try, and the models and evidence behind it. Get started…]]></summary>
+        <author>
+            <name>Simon Owen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[J01 Make AI Adoption Safe | EmPOWER Your World]]></title>
+        <id>https://365community.online/j01-make-ai-adoption-safe-empower-your-world</id>
+        <link href="https://365community.online/j01-make-ai-adoption-safe-empower-your-world"/>
+        <updated>2026-12-20T12:05:53.000Z</updated>
+        <summary type="html"><![CDATA[EmPOWER Your World · Journey J01Free · no registration needed to download 1 · The Risk Spine Look inside each question, and rate your own organisation. Follow one invented use case, Wyreld Co.'s CatalogueAgent, through all six. Under each question,…]]></summary>
+        <author>
+            <name>Simon Owen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Customer Email to Dispute Decision: Building an AI-Assisted Triage Workflow with Dataverse…]]></title>
+        <id>https://365community.online/from-customer-email-to-dispute-decision-building-an-ai-assisted-triage-workflow-with-dataverse</id>
+        <link href="https://365community.online/from-customer-email-to-dispute-decision-building-an-ai-assisted-triage-workflow-with-dataverse"/>
+        <updated>2026-12-20T00:46:57.000Z</updated>
+        <summary type="html"><![CDATA[From Customer Email to Dispute Decision: Building an AI-Assisted Triage Workflow with Dataverse Prompt ColumnsLondon, UK | October, 2025Customer disputes arrive through different channels. Some customers send an email explaining an incorrect charge or asking for a refund. Others submit a complaint…]]></summary>
+        <author>
+            <name>Richa Pandit</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask your Azure SRE Agent where the money goes: The new FinOps plugin]]></title>
+        <id>https://365community.online/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops-plugin</id>
+        <link href="https://365community.online/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops-plugin"/>
+        <updated>2026-12-19T00:03:16.000Z</updated>
+        <summary type="html"><![CDATA[Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Lose an Agent in 10 Ways | Ep 01: Don’t Overspend to Impress]]></title>
         <id>https://365community.online/how-to-lose-an-agent-in-10-ways-ep-01-dont-overspend-to-impress</id>
@@ -14,6 +75,46 @@
         <summary type="html"><![CDATA[Right-Sizing Models and Architecture in Microsoft FoundryVersailles, France | December, 2026Most agent projects usually start the same way: pick the most capable (or available/visible) model in the catalog, add some tools, and see what happens. This works at the demo…]]></summary>
         <author>
             <name>Richa Pandit</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice]]></title>
+        <id>https://365community.online/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real-time-voice</id>
+        <link href="https://365community.online/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real-time-voice"/>
+        <updated>2026-12-18T21:17:21.000Z</updated>
+        <summary type="html"><![CDATA[Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Announcing availability of Muse models from Meta in Microsoft Foundry]]></title>
+        <id>https://365community.online/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry</id>
+        <link href="https://365community.online/announcing-availability-of-muse-models-from-meta-in-microsoft-foundry"/>
+        <updated>2026-12-18T20:03:44.000Z</updated>
+        <summary type="html"><![CDATA[Today we're announcing the public preview  availability of three models from Meta Superintelligence Labs in Microsoft Foundry: Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1. Each one is built for a different kind of agent work. Muse Wonder is…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mssql-python 1.19 and 1.20: native vectors, table-valued parameters, retries, and cancellation]]></title>
+        <id>https://365community.online/mssql-python-1-19-and-1-20-native-vectors-table-valued-parameters-retries-and-cancellation</id>
+        <link href="https://365community.online/mssql-python-1-19-and-1-20-native-vectors-table-valued-parameters-retries-and-cancellation"/>
+        <updated>2026-12-18T20:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This post covers two releases. mssql-python 1.19.0 shipped at the end of November, the week of the US Thanksgiving holiday, and we didn't write it up at the time. 1.20.0 is out now. Together they add native vector support, table-valued…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure SQL Data Sync Alternatives and How to Choose]]></title>
+        <id>https://365community.online/azure-sql-data-sync-alternatives-and-how-to-choose</id>
+        <link href="https://365community.online/azure-sql-data-sync-alternatives-and-how-to-choose"/>
+        <updated>2026-12-18T19:37:20.000Z</updated>
+        <summary type="html"><![CDATA[Azure SQL Data Sync retires on 30 September 2027. If you still use it today, it is time to plan for an alternative. This post first explains what Data Sync was doing for you, then walks through five options. For…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -50187,76 +50288,6 @@ static void findAllTablesWithRelations(TableId _tableId, FieldId _fieldId)
         <summary type="html"><![CDATA[Electricians collaborate with a variety of devices and equipment. They should translate blueprints as well as meticulously follow power codes and also security methods. They additionally work together with various other professionals on building and construction internet sites. Many electricians acquire instruction coming from a profession school or apprenticeship system. A lot of instruction… Continue […]]]></summary>
         <author>
             <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Just How 8 Points Will Definitely Change The Method You Approach Home Goods Present Cards]]></title>
-        <id>https://365community.online/just-how-8-points-will-definitely-change-the-method-you-approach-home-goods-present-cards</id>
-        <link href="https://365community.online/just-how-8-points-will-definitely-change-the-method-you-approach-home-goods-present-cards"/>
-        <updated>2024-12-21T12:56:22.000Z</updated>
-        <summary type="html"><![CDATA[Locate the excellent gift for any kind of event. Discover unpredicted finds– coming from decoration as well as furniture to cookware as well as bedding. Redeem online, in-store or load to Apple Purse. Terms administer. Offer the gift that renders along with a HomeGoods eGift card. It is actually the quickest, best way to reveal […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Performs a Supporter Carry out?]]></title>
-        <id>https://365community.online/what-performs-a-supporter-carry-out</id>
-        <link href="https://365community.online/what-performs-a-supporter-carry-out"/>
-        <updated>2024-12-21T08:33:23.000Z</updated>
-        <summary type="html"><![CDATA[Supporter are actually little French nuts birthday cakes created with browned butter (beurre noisette) and also egg whites. They are really basic to produce as well as the outcome is actually a tasty fragile, damp and also nutty pie. The bankroller got its title coming from the condition– it is traditionally cooked in oblong mold […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reflecting on 2024: A Memorable Year for Maplytics]]></title>
-        <id>https://365community.online/reflecting-on-2024-a-memorable-year-for-maplytics</id>
-        <link href="https://365community.online/reflecting-on-2024-a-memorable-year-for-maplytics"/>
-        <updated>2024-12-21T06:24:38.000Z</updated>
-        <summary type="html"><![CDATA[As 2024 comes to a close, it’s time to look back at the remarkable achievements and milestones that shaped this year for Maplytics, the certified geolocation solution for Dynamics 365. From exciting feature releases to enriching webinars and international conferences, Maplytics has consistently advanced innovation and community engagement. Let’s revisit the standout moments of 2024. […]]]></summary>
-        <author>
-            <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Moment Is Actually Ending! Think About These 7 Ways To Adjustment Your Painting Solutions]]></title>
-        <id>https://365community.online/the-moment-is-actually-ending-think-about-these-7-ways-to-adjustment-your-painting-solutions</id>
-        <link href="https://365community.online/the-moment-is-actually-ending-think-about-these-7-ways-to-adjustment-your-painting-solutions"/>
-        <updated>2024-12-21T05:43:38.000Z</updated>
-        <summary type="html"><![CDATA[Painting is a kind of visual art that involves using pigments on canvas, paper, lumber, wall surfaces, as well as other areas. It may be representational or abstract. Painters prepare areas by cleaning, fining sand, and priming prior to painting. They likewise mix paints to achieve desired shades as well as surfaces. They observe venture […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Future of Real Property: Exactly How Modern Technology is actually Defining the Part of Realty Agents]]></title>
-        <id>https://365community.online/the-future-of-real-property-exactly-how-modern-technology-is-actually-defining-the-part-of-realty-agents</id>
-        <link href="https://365community.online/the-future-of-real-property-exactly-how-modern-technology-is-actually-defining-the-part-of-realty-agents"/>
-        <updated>2024-12-20T23:36:23.000Z</updated>
-        <summary type="html"><![CDATA[The realty business has experienced considerable modifications over recent many years, and also modern technology continues to revolutionize exactly how brokers work and also exactly how clients engage along with the market place. Advances in innovation are actually changing every little thing from residential or commercial property searches to virtual scenic tours, bring in the […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wagering Awards: 10 Reasons That They Don’t Work & What You Can possibly do Regarding It]]></title>
-        <id>https://365community.online/wagering-awards-10-reasons-that-they-dont-work-what-you-can-possibly-do-regarding-it</id>
-        <link href="https://365community.online/wagering-awards-10-reasons-that-they-dont-work-what-you-can-possibly-do-regarding-it"/>
-        <updated>2024-12-20T18:59:56.000Z</updated>
-        <summary type="html"><![CDATA[Wagering is actually a form of enjoyment, however it can easily end up being troublesome when a person invests more loan than they can pay for to shed. If you understand somebody who possesses a problem, look for indications that feature being located regarding betting to loved ones, selling possessions, or even skipping costs. It […]]]></summary>
-        <author>
-            <name>Emma D’Arcy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Learn to create three types of low-code Power BI & Microsoft Fabric Extensions with Power Apps – YouTube]]></title>
-        <id>https://365community.online/learn-to-create-three-types-of-low-code-power-bi-microsoft-fabric-extensions-with-power-apps-youtube</id>
-        <link href="https://365community.online/learn-to-create-three-types-of-low-code-power-bi-microsoft-fabric-extensions-with-power-apps-youtube"/>
-        <updated>2024-12-20T17:35:27.000Z</updated>
-        <summary type="html"><![CDATA[Jon Voge presents With Power Apps we can build custom low-code extensions in Power BI and Microsoft Fabric, making the report experience more interactive for the user. This session will show you the entire journey from A to Z, of creating three different Power Apps extensions to be embedded in Power BI reports, as well […]]]></summary>
-        <author>
-            <name>Scottish Summit</name>
         </author>
     </entry>
     <entry>
