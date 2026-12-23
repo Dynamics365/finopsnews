@@ -241,16 +241,6 @@
           "wordCount": 3732,
           "title": "How to assign the generated token to a global variable and use it in Postman",
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAVOirj3iIYQepJtnAHyQ7iu8b92fX9rFBdxZO0mSyxPpZUPxD6vJULn9aHwy84bkCuHvCHcQieua4BCjy0cE1fM265y_slQYy5KnGD5c9XnWC2cnpso0MpZy0y3WnEh6O2E8zy9UHBQimloUtR6UBcjQcCo3Z8MRqHOWjCDLVeiH2eymWIx0GCJZAZgU/w1200-h630-p-k-no-nu/Screenshot_1.jpg"
-        },
-        {
-          "id": "https://kishoredynamics11.blogspot.com/2024/12/batch-api-for-d365fo.html",
-          "author": null,
-          "description": "Using Batch API for D365FO \n        \n\n\n\n\n\nYou can send requests for multiple operations in a single HTTP request.\nBatch requests can include up to 1000 individual requests but cannot contain other batch requests.\n\n\nWithout Change Sets :\n\n\nIf you send 10 requests in a batch and 2 fail, the remaining requests will not be stopped and will continue to be processed.\n\nUsing Change Sets :\n\n\n\n\n\nIn addition to individual requests, a batch request can include change sets:\nWhen multiple operations are included in a change set, if any one operation fails, all completed operations are rolled back.\n\n\n\n1. Batch URL for request.\n{{resource}}/data/$batch\n2. Include the following keys and values in the header:\n\n\n    Content-Type : multipart/mixed; boundary=\"batch_22975cad-7f57-410d-be15-6363209367ea\"\n\n3. Ba…",
-          "link": "https://kishoredynamics11.blogspot.com/2024/12/batch-api-for-d365fo.html",
-          "publishedOn": "2024-12-23T09:11:00.000Z",
-          "wordCount": 3237,
-          "title": "Batch API for D365FO",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9eJzuSrkn2hxHJNekF7r8koXy4wouYBORQIfUo8L1J3E1npcQZCtYGVv1z0W29a28F0Zf0U746Wk80aQ9zMtMagopZQBJgdURBrqKaPkyWlQViF2qFTALczW89hoD-77t9pWunZxCPLIrNBz5KjSobf5_vih663G2gzD6hXUAhCqadhGdFSZib4br5OE/w1200-h630-p-k-no-nu/Screenshot_6.jpg"
         }
       ]
     },
@@ -538,6 +528,66 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/a-complete-guide-to-workforce-engagement-management-capacity-plans",
+          "author": "Dian Taylor",
+          "description": "In last week’s article, I showed how to create forecast scenarios using historical data imported from an external contact center. I showed how to create forecasts, reviewing the results, and comparing snapshots to see how workload predictions change over time.…",
+          "link": "https://365community.online/a-complete-guide-to-workforce-engagement-management-capacity-plans",
+          "publishedOn": "2026-12-22T09:08:00.000Z",
+          "wordCount": 1543,
+          "title": "A Complete Guide to Workforce Engagement Management: Capacity Plans",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/bcquality-in-action-four-hands-on-labs-for-business-central-developers",
+          "author": "jarmesto",
+          "description": "Review an AL implementation plan before anyone writes code. Then check a FlowField, assess an API key storage proposal and design a shift handover in four free labs in English and Spanish.",
+          "link": "https://365community.online/bcquality-in-action-four-hands-on-labs-for-business-central-developers",
+          "publishedOn": "2026-12-22T09:00:00.000Z",
+          "wordCount": 2212,
+          "title": "BCQuality in Action – Four hands-on labs for Business Central developers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/copilots-agents-for-bc-8-whos-in-charge-here",
+          "author": "Stefano Demiliani",
+          "description": "Handing off customer requests between AI agents with Azure Logic Apps Agent Loop and Business Central. 🎪 The CronusConf Chronicles, … More",
+          "link": "https://365community.online/copilots-agents-for-bc-8-whos-in-charge-here",
+          "publishedOn": "2026-12-22T07:42:17.000Z",
+          "wordCount": 2304,
+          "title": "Copilots & Agents for BC #8: who’s in charge here?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/fine-tuning-in-microsoft-foundry-what-lora-sft-dpo-and-rft-actually-do-to-your-models-weights",
+          "author": "Microsoft Tech Community",
+          "description": "Your prompt is 2,400 tokens long. It has a system message with eleven bullet-pointed rules, four few-shot examples, and a disclaimer about edge cases you added after the third production incident. It works — most of the time. But it’s…",
+          "link": "https://365community.online/fine-tuning-in-microsoft-foundry-what-lora-sft-dpo-and-rft-actually-do-to-your-models-weights",
+          "publishedOn": "2026-12-21T15:00:00.000Z",
+          "wordCount": 6154,
+          "title": "Fine-Tuning in Microsoft Foundry: What LoRA, SFT, DPO, and RFT Actually Do to Your Model’s Weights",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/from-csv-to-table-faster-bulk-loads-in-postgresql-19",
+          "author": "Microsoft Tech Community",
+          "description": "What COPY FROM must parse  Before loading each row, COPY FROM must find line boundaries and identify characters that can change how a row is parsed. For text and CSV input, this includes:  line endings: newline and carriage return;  a…",
+          "link": "https://365community.online/from-csv-to-table-faster-bulk-loads-in-postgresql-19",
+          "publishedOn": "2026-12-21T15:00:00.000Z",
+          "wordCount": 2357,
+          "title": "From CSV to Table: Faster Bulk Loads in PostgreSQL 19",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/customer-review-nksui-it-visitors-registration-on-microsoft-marketplace-secures-guest-registration",
+          "author": "Microsoft Tech Community",
+          "description": "NKUSI-IT Specialized Services' Visitors Registration, an app published to Microsoft Marketplace, streamlines the check-in process to ensure seamless, efficient experiences for visitors and hosts. Visitors Registration simplifies registration through an easy-to-use interface built on Microsoft Power Apps. Data is securely…",
+          "link": "https://365community.online/customer-review-nksui-it-visitors-registration-on-microsoft-marketplace-secures-guest-registration",
+          "publishedOn": "2026-12-21T14:00:00.000Z",
+          "wordCount": 1750,
+          "title": "Customer Review: NKSUI-IT Visitors Registration on Microsoft Marketplace secures guest registration",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/skills-over-mcp-shipping-agent-know-how-with-your-tools",
           "author": "Stefano Demiliani",
           "description": "Model Context Protocol (MCP) is good at telling an agent what it can do. Tools have names, schemas and descriptions. … More",
@@ -565,6 +615,16 @@
           "publishedOn": "2026-12-21T08:08:35.000Z",
           "wordCount": 2818,
           "title": "Copilots & Agents for BC #7: Where’s My Next Session?",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/creating-an-app-id-scoped-purview-dlp-policy-and-rule-with-powershell",
+          "author": "Microsoft Tech Community",
+          "description": "Prerequisites Requirement Guidance Purview licensing and billing Confirm the licensing and, where applicable for the Entra-registered app scenario, pay-as-you-go billing requirements for your tenant and integration. Permissions Use an account with permissions to create and manage Microsoft Purview DLP policies…",
+          "link": "https://365community.online/creating-an-app-id-scoped-purview-dlp-policy-and-rule-with-powershell",
+          "publishedOn": "2026-12-21T06:15:06.000Z",
+          "wordCount": 2787,
+          "title": "Creating an App ID-Scoped Purview DLP Policy and Rule with PowerShell",
           "imageUrl": null
         },
         {
@@ -38376,96 +38436,6 @@
           "wordCount": 1099,
           "title": "Exactly How 5 Points Will Change The Means You Approach Wedding Site",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/awesome-tips-regarding-dot-checkup-from-unlikely-sources",
-          "author": "Emma D’Arcy",
-          "description": "If you are an office driver, you require to pass a Team of Transportation health examination. This is a clinical assessment that inspects your eyes, ears, heart, bronchis, abdomen, spine and extremities. The examiner is going to also use a stethoscope to pay attention to your heart as well as lungs. The supervisor will certainly […]",
-          "link": "https://365community.online/awesome-tips-regarding-dot-checkup-from-unlikely-sources",
-          "publishedOn": "2024-12-23T16:09:53.000Z",
-          "wordCount": 1091,
-          "title": "Awesome Tips Regarding Dot Checkup From Unlikely Sources",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-next-5-points-you-ought-to-do-for-wedding-site-effectiveness",
-          "author": "Emma D’Arcy",
-          "description": "If you’re searching for inexpensive wedding ceremony places, you may locate all of them in Singapore! These magnificent places supply elegant spaces, popular dishes as well as dedicated groups of wedding ceremony pros. Say ‘I Carry out’ encompassed through growing florals at the Bloom Dome at Gardens By The Gulf. Additionally, invite approximately 124 visitors […]",
-          "link": "https://365community.online/the-next-5-points-you-ought-to-do-for-wedding-site-effectiveness",
-          "publishedOn": "2024-12-23T15:03:55.000Z",
-          "wordCount": 1101,
-          "title": "The Next 5 Points You Ought To Do For Wedding Site Effectiveness",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-secure-credential-retrieval-in-power-automate-for-desktop",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 17th of the new functionality in the section is secure credential retrieval in Power Automate for Desktop. This feature […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-secure-credential-retrieval-in-power-automate-for-desktop",
-          "publishedOn": "2024-12-23T15:00:52.000Z",
-          "wordCount": 1130,
-          "title": "New Functionality In Microsoft Power Automate 2024 Wave 2: Secure Credential Retrieval In Power Automate For Desktop",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-edit-records-in-excel-online-in-ms-dynamics-365-ce-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, you’ll learn how to edit records directly in Excel Online when working with Microsoft Dynamics 365 Customer Engagement (CE). We will guide you through the process step-by-step, showing how to open, update, and save your data in Excel without leaving Dynamics 365 00:00-00:23- Introduction 24:60- Explore excel online 1:01-1:49- Add records in […]",
-          "link": "https://365community.online/how-to-edit-records-in-excel-online-in-ms-dynamics-365-ce-youtube",
-          "publishedOn": "2024-12-23T12:01:18.000Z",
-          "wordCount": 1050,
-          "title": "How to edit Records in Excel Online in MS Dynamics 365 CE – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/ci-d-measure-dependency-on-dataverse",
-          "author": "Gustaf Westerlund",
-          "description": "When measures are created in CI-D to be used in CI-J there are dependencies created which will stop you from removing the measure. CI-D is not very helpful in telling you how to remove it. I will try to be a bit more helpful. When trying to remove the Measure this is the error I […]",
-          "link": "https://365community.online/ci-d-measure-dependency-on-dataverse",
-          "publishedOn": "2024-12-23T11:49:13.000Z",
-          "wordCount": 1054,
-          "title": "CI-D Measure dependency on Dataverse",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-use-certificate-based-authentication-in-desktop-flow-connections",
-          "author": "Ian Grieve",
-          "description": "This post is part of the New Functionality In Microsoft Power Automate 2024 Wave 2 series in which I am taking a look at the new functionality introduced in Microsoft Power Automate 2024 Wave 2. The 16th of the new functionality in the Desktop flows section is use certificate-based authentication in desktop flow connections. This […]",
-          "link": "https://365community.online/new-functionality-in-microsoft-power-automate-2024-wave-2-use-certificate-based-authentication-in-desktop-flow-connections",
-          "publishedOn": "2024-12-23T11:00:14.000Z",
-          "wordCount": 1123,
-          "title": "New Functionality In Microsoft Power Automate 2024 Wave 2: Use Certificate-Based Authentication in Desktop Flow Connections",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/dynamics-365-business-central-what-i-want-for-santa-is",
-          "author": "Stefano Demiliani",
-          "description": "Often when approaching the end of the year we love to contact our Dynamics 365 Business Central customers and asking them to provide responses to a quick survey. On my blog you can find some of these results for the past years if you’re interested. This year we’ve done only a single and very simple […]",
-          "link": "https://365community.online/dynamics-365-business-central-what-i-want-for-santa-is",
-          "publishedOn": "2024-12-23T10:40:51.000Z",
-          "wordCount": 1109,
-          "title": "Dynamics 365 Business Central: what I want for Santa is…",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/creating-custom-data-views-in-canvas-apps-with-power-fx-functions",
-          "author": "Inogic",
-          "description": "While working on a Canvas App within Power Apps, we encountered a scenario where we needed an automated calculation to handle tax computations. Typically, this would require creating a new calculated field within the Dataverse to perform the calculation. However, adding a calculated field to the Dataverse seemed unnecessary in this case, as the calculation was […]",
-          "link": "https://365community.online/creating-custom-data-views-in-canvas-apps-with-power-fx-functions",
-          "publishedOn": "2024-12-23T09:46:08.000Z",
-          "wordCount": 1348,
-          "title": "Creating Custom Data Views in Canvas Apps with Power Fx Functions",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/strongly-believing-these-6-fallacies-concerning-audio-visual-installation-maintains-you-from-increasing",
-          "author": "Emma D’Arcy",
-          "description": "AV systems permit small businesses to present themselves professionally at trade shows and increase their label’s integrity. They additionally aid strengthen cooperation between staff member and help with learning/understanding. AV setup companies entail managing cable televisions and wiring, hooking up devices, and setting up a control unit. They might likewise require specific equipment for… Continue […]",
-          "link": "https://365community.online/strongly-believing-these-6-fallacies-concerning-audio-visual-installation-maintains-you-from-increasing",
-          "publishedOn": "2024-12-23T08:33:34.000Z",
-          "wordCount": 1094,
-          "title": "Strongly believing These 6 Fallacies Concerning Audio Visual Installation Maintains You From Increasing",
-          "imageUrl": null
         }
       ]
     },
@@ -45718,16 +45688,6 @@
           "wordCount": 3573,
           "title": "Comparison of Human Resources in Microsoft Dynamics 365 Business Central vs Finance and Operations",
           "imageUrl": "https://paragchapre.com/wp-content/uploads/2025/02/D365-FO-HR-vs-D365-BC-HR.webp"
-        },
-        {
-          "id": "https://paragchapre.com/?p=16121",
-          "author": "Parag Chapre",
-          "description": "Integrating Microsoft Dynamics 365 Business Central with the Microsoft Power Platform creates a seamless and powerful ecosystem that enhances business productivity and operational efficiency. The Power Platform tools—Power Apps, Power Automate, Power BI, and Power Pages—enable businesses to analyze data, build custom solutions, automate workflows, and create virtual agents tailored to specific needs. This article…",
-          "link": "https://paragchapre.com/business-central-power-platform-integration/",
-          "publishedOn": "2024-12-22T20:04:59.000Z",
-          "wordCount": 3857,
-          "title": "Integrate Business Central with Microsoft Power Platform",
-          "imageUrl": "https://paragchapre.com/wp-content/uploads/2024/12/Integrate-Business-Central-with-Microsoft-Power-Platform.png"
         }
       ]
     },
