@@ -538,6 +538,26 @@
           "imageUrl": null
         },
         {
+          "id": "https://365community.online/azure-sql-building-an-evidence-based-outage-timeline",
+          "author": "Microsoft Tech Community",
+          "description": "An application reported an Azure SQL outage. But did the database actually become unavailable? \"The database was down\" is one of the most common statements in an incident review, and one of the least precise. It might mean the database…",
+          "link": "https://365community.online/azure-sql-building-an-evidence-based-outage-timeline",
+          "publishedOn": "2026-12-25T16:02:42.000Z",
+          "wordCount": 3348,
+          "title": "Azure SQL: Building an Evidence-Based Outage Timeline",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/azure-sql-connectivity-diagnosing-proxy-redirect-and-private-endpoint-failures",
+          "author": "Microsoft Tech Community",
+          "description": "Your Azure SQL Database is online, but your application can't connect. A TCP test to port 1433 succeeds. So where is the problem? When an application loses its connection to Azure SQL Database, the database engine usually takes the blame…",
+          "link": "https://365community.online/azure-sql-connectivity-diagnosing-proxy-redirect-and-private-endpoint-failures",
+          "publishedOn": "2026-12-25T14:58:31.000Z",
+          "wordCount": 3515,
+          "title": "Azure SQL Connectivity: Diagnosing Proxy, Redirect and Private Endpoint Failures",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/azure-sre-agent-expands-inference-options-with-anthropic-eu-data-zone-and-openai-direct",
           "author": "Microsoft Tech Community",
           "description": "As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough:…",
@@ -38276,56 +38296,6 @@
           "wordCount": 1065,
           "title": "Depending DevOps pipelines on Customer’s current version",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/data-engineering-roadmap-2025-watch-this-before-you-start-youtube",
-          "author": null,
-          "description": "This data engineering roadmap 2025 video breaks down everything you need to know to become a successful data engineer. We’ll cover the essential skills, prerequisites, career path, and expected salaries for data engineers. 🔥 Join MindMajix’s Azure Data Engineer training: https://mindmajix.com/azure-data-engineer-training?utm_source=youtube&utm_medium=video&utm_campaign=promotion Timestamps: 0:03:01 Why become a data engineer 0:03:43 What is data engineer 0:04:33 How […]",
-          "link": "https://365community.online/data-engineering-roadmap-2025-watch-this-before-you-start-youtube",
-          "publishedOn": "2024-12-27T12:01:05.000Z",
-          "wordCount": 1265,
-          "title": "Data Engineering Roadmap 2025: Watch This Before You Start – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-new-subscription-billing-module-is-installed-by-default-upgrading-to-business-central-2024-wave-2",
-          "author": "Ian Grieve",
-          "description": "In Business Central 2024 Wave 2, Microsoft has introduced a new Subscription Billing module which allows for the management of subscription contracts in Business Central for recurring revenue streams. All good so far. However, the module is installed by default and introduces a number of new pieces of data, including number series, source codes, job […]",
-          "link": "https://365community.online/the-new-subscription-billing-module-is-installed-by-default-upgrading-to-business-central-2024-wave-2",
-          "publishedOn": "2024-12-27T11:00:33.000Z",
-          "wordCount": 1112,
-          "title": "The New Subscription Billing Module is Installed by Default Upgrading to Business Central 2024 Wave 2",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-delete-personal-views-in-microsoft-dynamics-365-ce-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, we’ll show you how to delete personal views in Microsoft Dynamics 365 Customer Engagement (CE). If you’ve created custom views you no longer need, this simple guide will walk you through the steps to remove them.  This video consists of: 00:00-00:22 Introduction 00:23-00:47 Differentiate between Personal view and system view 00:48-1:25 Delete […]",
-          "link": "https://365community.online/how-to-delete-personal-views-in-microsoft-dynamics-365-ce-youtube",
-          "publishedOn": "2024-12-27T08:00:02.000Z",
-          "wordCount": 1056,
-          "title": "How to Delete Personal Views in Microsoft Dynamics 365 CE – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/maplytics-prepping-for-2025-with-vision-and-purpose",
-          "author": "Inogic",
-          "description": "As 2024 draws to a close, Team Maplytics is buzzing with excitement and anticipation for what lies ahead in 2025. Building on the successes of previous years, we are setting ambitious goals and broadening our horizons to ensure that we remain at the forefront of geolocation solutions. This year, we aim to take Maplytics, our […]",
-          "link": "https://365community.online/maplytics-prepping-for-2025-with-vision-and-purpose",
-          "publishedOn": "2024-12-27T06:47:11.000Z",
-          "wordCount": 1287,
-          "title": "Maplytics: Prepping for 2025 with Vision and Purpose",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-time-is-ending-consider-these-5-ways-to-improvement-your-wedding-ceremony-place",
-          "author": "Emma D’Arcy",
-          "description": "If you are actually seeking an unique location to organize your big day, look no further than Singapore’s best wedding celebration locations. Whether you intend to wow your visitors along with an extravagant banquet or even yearn for a solemnisation service encompassed by plant, here are actually some locations to look at. Claim “I Carry […]",
-          "link": "https://365community.online/the-time-is-ending-consider-these-5-ways-to-improvement-your-wedding-ceremony-place",
-          "publishedOn": "2024-12-26T20:58:59.000Z",
-          "wordCount": 1124,
-          "title": "The Time Is Ending! Consider These 5 Ways To Improvement Your Wedding Ceremony Place",
-          "imageUrl": null
         }
       ]
     },
@@ -45825,16 +45795,6 @@
           "wordCount": 4940,
           "title": "How to Set Up Unified Development Environments in Power Platform Admin center",
           "imageUrl": "https://elearnd365.com/wp-content/uploads/2025/06/ude.png"
-        },
-        {
-          "id": "http://elearnd365.com/?p=1484",
-          "author": "Sukrut Parab",
-          "description": "Copilot studio is a low code tool with power of AI which can be utilized for building automation for your enterprise data and scenario. You can utilize it to make your business more efficient.Now you might have a question about how can I access copilot studio. Well, Irrespective of having license or not you can […]",
-          "link": "https://elearnd365.com/2024/12/26/getting-started-with-copilot-studio-and-extending-side-car-experience-for-dynamics-365-fo-using-copilot-studio/",
-          "publishedOn": "2024-12-27T00:08:00.000Z",
-          "wordCount": 4661,
-          "title": "Getting started with Copilot studio and extending side car experience for Dynamics 365 F&O using Copilot studio",
-          "imageUrl": "https://elearnd365.com/wp-content/uploads/2025/03/copilot-1.png?w=1200"
         }
       ]
     },
