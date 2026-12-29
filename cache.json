@@ -528,6 +528,36 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/when-a-blank-choice-field-isnt-really-blank-dataverse-dynamics-365",
+          "author": "Nishant Rana",
+          "description": "While working with a Dynamics 365 / Dataverse environment recently, we came across an interesting behaviour involving a Choice column. We had a view that was supposed to return records based on whether a Choice column contained data or not.…",
+          "link": "https://365community.online/when-a-blank-choice-field-isnt-really-blank-dataverse-dynamics-365",
+          "publishedOn": "2026-12-28T18:35:00.000Z",
+          "wordCount": 1995,
+          "title": "When a Blank Choice Field Isn’t Really Blank: Dataverse / Dynamics 365",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/model-routing-for-llms-with-azure-openai",
+          "author": "Stefano Demiliani",
+          "description": "When creating real-world AI solutions, not every question needs your most powerful AI model. Model routing is a small decision … More",
+          "link": "https://365community.online/model-routing-for-llms-with-azure-openai",
+          "publishedOn": "2026-12-28T14:10:53.000Z",
+          "wordCount": 4185,
+          "title": "Model routing for LLMs with Azure OpenAI.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/d365-sql-queries-using-ssms-to-troubleshoot-and-write-x",
+          "author": "Peter Ramer",
+          "description": "In the last article, I covered how to translate X++ to SQL: the syntax mapping, the hidden filters X++ adds, and the other things to watch for. In this article, we put that into practice with D365 SQL queries you…",
+          "link": "https://365community.online/d365-sql-queries-using-ssms-to-troubleshoot-and-write-x",
+          "publishedOn": "2026-12-28T14:00:00.000Z",
+          "wordCount": 3383,
+          "title": "D365 SQL Queries: Using SSMS to Troubleshoot and Write X++",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/dozer-one-window-for-all-your-claude-code-sessions",
           "author": "Waldo",
           "description": "I have a Claude account for work, and one of my own. I run sessions in a lot of project folders, on more than one Mac. And at some point, I noticed that I was spending my time on the…",
@@ -38256,26 +38286,6 @@
           "wordCount": 1338,
           "title": "Enhancing Power Fx Formulas with Copilot in Canvas Apps",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/the-journey-begins-new-year-new-blog",
-          "author": "Roberto Stefanetti",
-          "description": "Thanks for joining me!  …my new blog is “blogbcrs.wordpress.com” , welcome to 2025! https://blogbcrs.wordpress.com The post The Journey Begins, new year, new blog. first appeared on Roberto Stefanetti Business Central Blog. Continue Reading rs’s Article on their blog The Journey Begins, new year, new blog. | Roberto Stefanetti Business Central Blog Thanks for joining me! […]",
-          "link": "https://365community.online/the-journey-begins-new-year-new-blog",
-          "publishedOn": "2024-12-29T15:14:24.000Z",
-          "wordCount": 1013,
-          "title": "The Journey Begins, new year, new blog.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/ready-to-master-alm-the-new-dynamics-365-alm-guide-is-here",
-          "author": "Adrià Ariste Santacreu",
-          "description": "Today I’m announcing the first part of the new Dynamics 365 ALM guide for Finance and Operations (F&O) is now available! This guide focuses on the unified development and administration experiences and the significant changes coming in the next few months. I’ve completely rewritten it from scratch, ensuring that all screenshots are up-to-date to make… […]",
-          "link": "https://365community.online/ready-to-master-alm-the-new-dynamics-365-alm-guide-is-here",
-          "publishedOn": "2024-12-29T12:13:14.000Z",
-          "wordCount": 1104,
-          "title": "Ready to master ALM? The New Dynamics 365 ALM Guide is Here!",
-          "imageUrl": null
         }
       ]
     },
@@ -39329,16 +39339,6 @@
           "wordCount": 4903,
           "title": "Copilot Studio 101: Extend Dynamics 365 F&O Copilots",
           "imageUrl": "https://static.ariste.info/wp-content/uploads/2025/08/IMG_2688-1024x1024.jpeg"
-        },
-        {
-          "id": "https://ariste.info/?p=9857",
-          "author": "Adrià Ariste Santacreu",
-          "description": "Today I’m announcing the first part of the new Dynamics 365 ALM guide for Finance and Operations (F&O) is now available! This guide focuses on the unified development and administration experiences and the significant changes coming in the next few months. I’ve completely rewritten it from scratch, ensuring that all screenshots are up-to-date to make… Click here to continue reading Ready to master ALM? The New Dynamics 365 ALM Guide is Here!",
-          "link": "https://ariste.info/2024/12/ready-master-alm-new-dynamics-365-alm-guide/",
-          "publishedOn": "2024-12-29T12:13:14.000Z",
-          "wordCount": 3812,
-          "title": "Ready to master ALM? The New Dynamics 365 ALM Guide is Here!",
-          "imageUrl": "https://ariste.info/wp-content/uploads/2024/12/IMG_2620.jpeg"
         }
       ]
     },
@@ -39804,6 +39804,16 @@
       "feedUrl": "https://dynamics365musings.com/feed/",
       "siteUrl": "https://dynamics365musings.com/",
       "articles": [
+        {
+          "id": "https://dynamics365musings.com/?p=5153",
+          "author": "Peter Ramer",
+          "description": "In the last article, I covered how to translate X++ to SQL: the syntax mapping, the hidden filters X++ adds, and the other things to watch for. In this article, we put that into practice with D365 SQL queries you can run in SQL Server Management Studio (SSMS). First, I show you how to make... Continue Reading →\nThe post D365 SQL Queries: Using SSMS to Troubleshoot and Write X++ appeared first on Dynamics 365 Musings.",
+          "link": "https://dynamics365musings.com/d365-sql-queries/?utm_source=rss&utm_medium=rss&utm_campaign=d365-sql-queries",
+          "publishedOn": "2026-12-28T14:00:00.000Z",
+          "wordCount": 5320,
+          "title": "D365 SQL Queries: Using SSMS to Troubleshoot and Write X++",
+          "imageUrl": "https://dynamics365musings.com/wp-content/uploads/2026/11/D365-SQL-Queries-3.png"
+        },
         {
           "id": "https://dynamics365musings.com/?p=4948",
           "author": "Peter Ramer",
@@ -43643,6 +43653,16 @@
       "feedUrl": "https://exploredynamics365.home.blog/feed/",
       "siteUrl": "https://exploredynamics365.home.blog",
       "articles": [
+        {
+          "id": "http://exploredynamics365.home.blog/?p=3249",
+          "author": "Saurabh Bharti",
+          "description": "Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]",
+          "link": "https://exploredynamics365.home.blog/2026/12/29/won-before-the-workshop-discovery-and-requirements-with-ai-for-dynamics-365-erp-consultants-part-2/",
+          "publishedOn": "2026-12-29T06:19:06.000Z",
+          "wordCount": 5734,
+          "title": "Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)",
+          "imageUrl": "https://exploredynamics365.home.blog/wp-content/uploads/2026/12/part-2-week-two-ways-1.png"
+        },
         {
           "id": "http://exploredynamics365.home.blog/?p=3232",
           "author": "Saurabh Bharti",

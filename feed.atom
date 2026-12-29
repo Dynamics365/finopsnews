@@ -2,10 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-28T05:20:58.517Z</updated>
+    <updated>2026-12-29T06:25:29.568Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)]]></title>
+        <id>http://exploredynamics365.home.blog/?p=3249</id>
+        <link href="https://exploredynamics365.home.blog/2026/12/29/won-before-the-workshop-discovery-and-requirements-with-ai-for-dynamics-365-erp-consultants-part-2/"/>
+        <updated>2026-12-29T06:19:06.000Z</updated>
+        <summary type="html"><![CDATA[Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]]]></summary>
+        <author>
+            <name>Saurabh Bharti</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When a Blank Choice Field Isn’t Really Blank: Dataverse / Dynamics 365]]></title>
+        <id>https://365community.online/when-a-blank-choice-field-isnt-really-blank-dataverse-dynamics-365</id>
+        <link href="https://365community.online/when-a-blank-choice-field-isnt-really-blank-dataverse-dynamics-365"/>
+        <updated>2026-12-28T18:35:00.000Z</updated>
+        <summary type="html"><![CDATA[While working with a Dynamics 365 / Dataverse environment recently, we came across an interesting behaviour involving a Choice column. We had a view that was supposed to return records based on whether a Choice column contained data or not.…]]></summary>
+        <author>
+            <name>Nishant Rana</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Model routing for LLMs with Azure OpenAI.]]></title>
+        <id>https://365community.online/model-routing-for-llms-with-azure-openai</id>
+        <link href="https://365community.online/model-routing-for-llms-with-azure-openai"/>
+        <updated>2026-12-28T14:10:53.000Z</updated>
+        <summary type="html"><![CDATA[When creating real-world AI solutions, not every question needs your most powerful AI model. Model routing is a small decision … More]]></summary>
+        <author>
+            <name>Stefano Demiliani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[D365 SQL Queries: Using SSMS to Troubleshoot and Write X++]]></title>
+        <id>https://365community.online/d365-sql-queries-using-ssms-to-troubleshoot-and-write-x</id>
+        <link href="https://365community.online/d365-sql-queries-using-ssms-to-troubleshoot-and-write-x"/>
+        <updated>2026-12-28T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In the last article, I covered how to translate X++ to SQL: the syntax mapping, the hidden filters X++ adds, and the other things to watch for. In this article, we put that into practice with D365 SQL queries you…]]></summary>
+        <author>
+            <name>Peter Ramer</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[D365 SQL Queries: Using SSMS to Troubleshoot and Write X++]]></title>
+        <id>https://dynamics365musings.com/?p=5153</id>
+        <link href="https://dynamics365musings.com/d365-sql-queries/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=d365-sql-queries"/>
+        <updated>2026-12-28T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In the last article, I covered how to translate X++ to SQL: the syntax mapping, the hidden filters X++ adds, and the other things to watch for. In this article, we put that into practice with D365 SQL queries you can run in SQL Server Management Studio (SSMS). First, I show you how to make... Continue Reading →
+The post D365 SQL Queries: Using SSMS to Troubleshoot and Write X++ appeared first on Dynamics 365 Musings.]]></summary>
+        <author>
+            <name>Peter Ramer</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dozer: one window for all your Claude Code sessions]]></title>
         <id>https://365community.online/dozer-one-window-for-all-your-claude-code-sessions</id>
@@ -49893,36 +49944,6 @@ The post Copy Text to Clipboard in D365FO appeared first on Docentric AX.]]></su
         <summary type="html"><![CDATA[Copilot is an AI-powered feature in Power Apps Studio that streamlines the process of creating and modifying Power Fx formulas in Canvas Apps. This innovative tool allows you to leverage natural language to interact with the formula bar, making it easier to build and understand formulas. With Copilot, you can: Generate Power Fx Formulas: Simply […]]]></summary>
         <author>
             <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Journey Begins, new year, new blog.]]></title>
-        <id>https://365community.online/the-journey-begins-new-year-new-blog</id>
-        <link href="https://365community.online/the-journey-begins-new-year-new-blog"/>
-        <updated>2024-12-29T15:14:24.000Z</updated>
-        <summary type="html"><![CDATA[Thanks for joining me!  …my new blog is “blogbcrs.wordpress.com” , welcome to 2025! https://blogbcrs.wordpress.com The post The Journey Begins, new year, new blog. first appeared on Roberto Stefanetti Business Central Blog. Continue Reading rs’s Article on their blog The Journey Begins, new year, new blog. | Roberto Stefanetti Business Central Blog Thanks for joining me! […]]]></summary>
-        <author>
-            <name>Roberto Stefanetti</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ready to master ALM? The New Dynamics 365 ALM Guide is Here!]]></title>
-        <id>https://365community.online/ready-to-master-alm-the-new-dynamics-365-alm-guide-is-here</id>
-        <link href="https://365community.online/ready-to-master-alm-the-new-dynamics-365-alm-guide-is-here"/>
-        <updated>2024-12-29T12:13:14.000Z</updated>
-        <summary type="html"><![CDATA[Today I’m announcing the first part of the new Dynamics 365 ALM guide for Finance and Operations (F&O) is now available! This guide focuses on the unified development and administration experiences and the significant changes coming in the next few months. I’ve completely rewritten it from scratch, ensuring that all screenshots are up-to-date to make… […]]]></summary>
-        <author>
-            <name>Adrià Ariste Santacreu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ready to master ALM? The New Dynamics 365 ALM Guide is Here!]]></title>
-        <id>https://ariste.info/?p=9857</id>
-        <link href="https://ariste.info/2024/12/ready-master-alm-new-dynamics-365-alm-guide/"/>
-        <updated>2024-12-29T12:13:14.000Z</updated>
-        <summary type="html"><![CDATA[Today I’m announcing the first part of the new Dynamics 365 ALM guide for Finance and Operations (F&O) is now available! This guide focuses on the unified development and administration experiences and the significant changes coming in the next few months. I’ve completely rewritten it from scratch, ensuring that all screenshots are up-to-date to make… Click here to continue reading Ready to master ALM? The New Dynamics 365 ALM Guide is Here!]]></summary>
-        <author>
-            <name>Adrià Ariste Santacreu</name>
         </author>
     </entry>
     <entry>
