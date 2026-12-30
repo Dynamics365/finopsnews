@@ -2,10 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-29T06:25:29.568Z</updated>
+    <updated>2026-12-30T05:31:10.541Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Send ZUGFeRD Invoices by Email from D365FO]]></title>
+        <id>https://ax.docentric.com/?p=36218</id>
+        <link href="https://ax.docentric.com/send-zugferd-invoices-by-email-from-d365fo/"/>
+        <updated>2026-12-29T23:01:47.000Z</updated>
+        <summary type="html"><![CDATA[From January 1, 2027, most German companies must send e-invoices to their business customers. If you use Docentric in D365FO, you can continue sending invoices by email as you do today. The only difference is that the PDF now embeds the ZUGFeRD XML file. Your […]
+The post Send ZUGFeRD Invoices by Email from D365FO appeared first on Docentric AX.]]></summary>
+        <author>
+            <name>Albin Lotric</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sharing to learn. A test that passes even when Cancel saves the note]]></title>
+        <id>https://365community.online/sharing-to-learn-a-test-that-passes-even-when-cancel-saves-the-note</id>
+        <link href="https://365community.online/sharing-to-learn-a-test-that-passes-even-when-cancel-saves-the-note"/>
+        <updated>2026-12-29T11:35:00.000Z</updated>
+        <summary type="html"><![CDATA[On 3 May I wrote about how AI agents can use BCQuality, Microsoft’s collection of development practices for Business Central. It became the most viewed article on TechSphere Dynamics this year, with 1,458 views by 28 December. In December I…]]></summary>
+        <author>
+            <name>jarmesto</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[D365: Giving Copilot access to ALL the X++ source code]]></title>
+        <id>https://365community.online/d365-giving-copilot-access-to-all-the-x-source-code</id>
+        <link href="https://365community.online/d365-giving-copilot-access-to-all-the-x-source-code"/>
+        <updated>2026-12-29T08:07:39.000Z</updated>
+        <summary type="html"><![CDATA[I guess most of you working with Dynamics 365 have spent quite some time reading Microsoft Learn, searching the internet, asking colleagues and lately also asking your favorite AI about how D365 actually works. But as many of you know,…]]></summary>
+        <author>
+            <name>Kurt Hatlevik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[D365: Giving Copilot access to ALL the X++ source code]]></title>
+        <id>https://kurthatlevik.com/?p=5731</id>
+        <link href="https://kurthatlevik.com/2026/12/29/d365-giving-copilot-access-to-all-the-x-source-code/"/>
+        <updated>2026-12-29T08:07:39.000Z</updated>
+        <summary type="html"><![CDATA[I guess most of you working with Dynamics 365 have spent quite some time reading Microsoft Learn, searching the internet, asking colleagues and lately also asking your favorite AI about how D365 actually works. But as many of you know, I have always preferred to look into the X++ source code to understand what is … Continue reading D365: Giving Copilot access to ALL the X++ source code]]></summary>
+        <author>
+            <name>Kurt Hatlevik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)]]></title>
+        <id>http://exploredynamics365.home.blog/?p=3249</id>
+        <link href="https://exploredynamics365.home.blog/2026/12/29/won-before-the-workshop-discovery-and-requirements-with-ai-for-dynamics-365-erp-consultants-part-2/"/>
+        <updated>2026-12-29T06:19:06.000Z</updated>
+        <summary type="html"><![CDATA[Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]]]></summary>
+        <author>
+            <name>Saurabh Bharti</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)]]></title>
         <id>http://exploredynamics365.home.blog/?p=3249</id>
@@ -24,6 +75,36 @@
         <summary type="html"><![CDATA[While working with a Dynamics 365 / Dataverse environment recently, we came across an interesting behaviour involving a Choice column. We had a view that was supposed to return records based on whether a Choice column contained data or not.…]]></summary>
         <author>
             <name>Nishant Rana</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Look Back at Your Year with OneDrive’s 2026 Rewind]]></title>
+        <id>https://365community.online/look-back-at-your-year-with-onedrives-2026-rewind</id>
+        <link href="https://365community.online/look-back-at-your-year-with-onedrives-2026-rewind"/>
+        <updated>2026-12-28T17:59:43.000Z</updated>
+        <summary type="html"><![CDATA[As 2026 comes to a close, here's a chance to look back on the moments that made your year special. We take a lot of photos over the year, capturing the big moments and the small ones: a birthday, a…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Holiday how-to, Part 3: Secure access to AI apps and agents in 2027 with Microsoft Entra Suite]]></title>
+        <id>https://365community.online/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in-2027-with-microsoft-entra-suite</id>
+        <link href="https://365community.online/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in-2027-with-microsoft-entra-suite"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This is the final post in the Microsoft Entra Suite Holiday How-To Series. If you missed them, start with Part 1 on least-privilege access and Part 2 on VPN replacement. Every prompt is a chance for data to leave. Employees…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Full and Differential Backups on Secondary Replicas in SQL Server 2025]]></title>
+        <id>https://365community.online/full-and-differential-backups-on-secondary-replicas-in-sql-server-2025</id>
+        <link href="https://365community.online/full-and-differential-backups-on-secondary-replicas-in-sql-server-2025"/>
+        <updated>2026-12-28T14:33:10.000Z</updated>
+        <summary type="html"><![CDATA[What changes in SQL Server 2025 What changes in SQL Server 2025 In SQL Server 2022 and earlier, a secondary could take regular log backups and copy-only full backups but not differential database backups. A copy-only full is useful for…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -49860,90 +49941,6 @@ Second is error handling. Managing e…]]></summary>
 The post Docentric Query Browser for D365FO appeared first on Docentric AX.]]></summary>
         <author>
             <name>Ana Gligorijevic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Getting OnDelete value for Table metadata browser]]></title>
-        <id>https://alexvoy.blogspot.com/2024/12/getting-ondelete-value-for-table.html</id>
-        <link href="https://alexvoy.blogspot.com/2024/12/getting-ondelete-value-for-table.html"/>
-        <updated>2024-12-30T16:08:00.004Z</updated>
-        <summary type="html"><![CDATA[Thanks to Martin Drab's article New metadata API – Goshoom.NET Dev Blog, I refactored one method of my Table Metadata browser by using Microsoft.Dynamics.AX.Metadata.MetaModel API to loop through the list of table relations.
-
-public static wzhRelatedTablesTmp populateRelatedTables(TableId _tableId, FieldId _fieldId)
-    {
-        wzhRelatedTablesTmp                     wzhRelatedTablesTmp;
-
-        System.Collections.IEnumerable          relations;
-        System.Collections.IEnumerator          enumRelations;
-        System.Collections.IEnumerable          constraints;
-        System.Collections.IEnumerator          enumConstraints;
-        mtdModel.AxTableRelation                relation;
-        mtdModel.AxTableRelationConstraint      constraint;
-        mtdModel.AxTableRelationConstrai…]]></summary>
-        <author>
-            <name>Adventures in Axapta world</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It’s the end of the year and I’m thinking about AI…]]></title>
-        <id>https://365community.online/its-the-end-of-the-year-and-im-thinking-about-ai</id>
-        <link href="https://365community.online/its-the-end-of-the-year-and-im-thinking-about-ai"/>
-        <updated>2024-12-30T15:38:44.000Z</updated>
-        <summary type="html"><![CDATA[I usually use the short holiday working period between Christmas and the new year for fully recharging my batteries and to relax my mind. This is the period where I usually slow down the usage of my computers and where I increase my favourite sport activities (running and cycling, more cycling now). But when the […]]]></summary>
-        <author>
-            <name>Stefano Demiliani</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stop Autoplay of Gifs in Microsoft Teams]]></title>
-        <id>https://365community.online/stop-autoplay-of-gifs-in-microsoft-teams</id>
-        <link href="https://365community.online/stop-autoplay-of-gifs-in-microsoft-teams"/>
-        <updated>2024-12-30T11:00:30.000Z</updated>
-        <summary type="html"><![CDATA[Most companies using Microsoft products in anything other than a minor way will also be using Microsoft Teams, which allows for communication and collaboration. The last few companies I’ve worked at have all used it, so I’m fairly used to it now. Usually the chat feature is good, allowing you to communicate with others, but […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to send an interactive Adaptive Card in an email using Power Automate flow in D365 CRM – YouTube]]></title>
-        <id>https://365community.online/how-to-send-an-interactive-adaptive-card-in-an-email-using-power-automate-flow-in-d365-crm-youtube</id>
-        <link href="https://365community.online/how-to-send-an-interactive-adaptive-card-in-an-email-using-power-automate-flow-in-d365-crm-youtube"/>
-        <updated>2024-12-30T09:30:02.000Z</updated>
-        <summary type="html"><![CDATA[Send Adaptive Card in Email via Power Automate Flow & Create Record in Feedback Entity In this video, learn how to create a dynamic, interactive solution using Power Automate! 🚀   We’ll explore step-by-step how to send an Adaptive Card in an email via Power Automate and use the feedback collected to create a record […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Docentric Label Browser for D365FO]]></title>
-        <id>https://ax.docentric.com/?p=29578</id>
-        <link href="https://ax.docentric.com/docentric-label-browser/"/>
-        <updated>2024-12-30T09:21:36.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever been stuck trying to find a label in Dynamics 365 Finance and Operations (D365FO) but didn’t have access to a development environment? Maybe you’ve been deep into report creation or doing other improvements, needing the perfect label, but had to bother a […]
-The post Docentric Label Browser for D365FO appeared first on Docentric AX.]]></summary>
-        <author>
-            <name>Adria Ariste Santacreu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Copy Text to Clipboard in D365FO]]></title>
-        <id>https://ax.docentric.com/?p=29708</id>
-        <link href="https://ax.docentric.com/copy-text-to-clipboard-in-d365fo/"/>
-        <updated>2024-12-30T09:21:24.000Z</updated>
-        <summary type="html"><![CDATA[Wouldn’t it be fantastic if Dynamics 365 Finance and Operations (D365FO) included a feature to copy text to the clipboard with just a button click? We could do this in previous versions, but since the D365FO client is a web application, we can't do that […]
-The post Copy Text to Clipboard in D365FO appeared first on Docentric AX.]]></summary>
-        <author>
-            <name>Adria Ariste Santacreu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Enhancing Power Fx Formulas with Copilot in Canvas Apps]]></title>
-        <id>https://365community.online/enhancing-power-fx-formulas-with-copilot-in-canvas-apps</id>
-        <link href="https://365community.online/enhancing-power-fx-formulas-with-copilot-in-canvas-apps"/>
-        <updated>2024-12-30T06:26:45.000Z</updated>
-        <summary type="html"><![CDATA[Copilot is an AI-powered feature in Power Apps Studio that streamlines the process of creating and modifying Power Fx formulas in Canvas Apps. This innovative tool allows you to leverage natural language to interact with the formula bar, making it easier to build and understand formulas. With Copilot, you can: Generate Power Fx Formulas: Simply […]]]></summary>
-        <author>
-            <name>Inogic</name>
         </author>
     </entry>
     <entry>
