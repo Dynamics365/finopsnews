@@ -2,10 +2,51 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2026-12-30T05:31:10.541Z</updated>
+    <updated>2026-12-31T05:33:25.072Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Four Fronts to Watch in Microsoft’s AI Story Heading Into 2027]]></title>
+        <id>https://365community.online/four-fronts-to-watch-in-microsofts-ai-story-heading-into-2027</id>
+        <link href="https://365community.online/four-fronts-to-watch-in-microsofts-ai-story-heading-into-2027"/>
+        <updated>2026-12-30T20:05:41.000Z</updated>
+        <summary type="html"><![CDATA[Most vendor reports I read this year follow the same recipe. A list of announcements, a list of partners, and a verdict that everything is going great. Cloud Wars and DC AI Training published an executive report this week called…]]></summary>
+        <author>
+            <name>Dag Calafell</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZUGFeRD e-Invoicing in D365FO with Docentric: Your Hub]]></title>
+        <id>https://ax.docentric.com/?p=36168</id>
+        <link href="https://ax.docentric.com/zugferd-e-invoicing-in-d365fo-with-docentric-your-hub/"/>
+        <updated>2026-12-30T09:39:54.000Z</updated>
+        <summary type="html"><![CDATA[Do you know what’s the invoice that your customer can read, and their system can process at the same time? That's ZUGFeRD. You can generate it and send straight from Dynamics 365 Finance and Operations. Starting with Docentric AX v3.5.1, you can turn your existing […]
+The post ZUGFeRD e-Invoicing in D365FO with Docentric: Your Hub appeared first on Docentric AX.]]></summary>
+        <author>
+            <name>Marek Rolecki</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What a year of AI projects taught me.]]></title>
+        <id>https://365community.online/what-a-year-of-ai-projects-taught-me</id>
+        <link href="https://365community.online/what-a-year-of-ai-projects-taught-me"/>
+        <updated>2026-12-30T09:10:18.000Z</updated>
+        <summary type="html"><![CDATA[The end of the year is a good moment to stop and look back. In 2026 I analyzed and worked … More]]></summary>
+        <author>
+            <name>Stefano Demiliani</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My 2026 in 70 seconds]]></title>
+        <id>https://365community.online/my-2026-in-70-seconds</id>
+        <link href="https://365community.online/my-2026-in-70-seconds"/>
+        <updated>2026-12-30T07:35:00.000Z</updated>
+        <summary type="html"><![CDATA[In January we opened the first BC Winter Fest in Valencia. In October I was in Paris for Directions EMEA. This video covers what happened in between, and a little more: 25 milestones, with a short stop at the ones…]]></summary>
+        <author>
+            <name>jarmesto</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Send ZUGFeRD Invoices by Email from D365FO]]></title>
         <id>https://ax.docentric.com/?p=36218</id>
@@ -15,6 +56,46 @@
 The post Send ZUGFeRD Invoices by Email from D365FO appeared first on Docentric AX.]]></summary>
         <author>
             <name>Albin Lotric</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure SQL Managed Instance: What to expect as General Purpose moves to Next-gen]]></title>
+        <id>https://365community.online/azure-sql-managed-instance-what-to-expect-as-general-purpose-moves-to-next-gen</id>
+        <link href="https://365community.online/azure-sql-managed-instance-what-to-expect-as-general-purpose-moves-to-next-gen"/>
+        <updated>2026-12-29T22:57:59.000Z</updated>
+        <summary type="html"><![CDATA[With transition to Next-gen General Purpose, you’ll still use General Purpose, but with a new storage platform, better I/O performance, higher limits, and more control over how you size your instance. If you already run Classic General Purpose, you can…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ARTEX: AI Is Changing Cyberattacks, and Small Businesses Need to Pay Attention]]></title>
+        <id>https://365community.online/artex-ai-is-changing-cyberattacks-and-small-businesses-need-to-pay-attention</id>
+        <link href="https://365community.online/artex-ai-is-changing-cyberattacks-and-small-businesses-need-to-pay-attention"/>
+        <updated>2026-12-29T20:38:44.000Z</updated>
+        <summary type="html"><![CDATA[A new AI-powered penetration testing framework called ARTEX is getting significant attention from cybersecurity researchers,… The post ARTEX: AI Is Changing Cyberattacks, and Small Businesses Need to Pay Attention first appeared on Securing 365.]]></summary>
+        <author>
+            <name>Cody McLees</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build Copilot Studio Agents from VS Code and GitHub Copilot CLI with Copilot Studio MCP]]></title>
+        <id>https://365community.online/build-copilot-studio-agents-from-vs-code-and-github-copilot-cli-with-copilot-studio-mcp</id>
+        <link href="https://365community.online/build-copilot-studio-agents-from-vs-code-and-github-copilot-cli-with-copilot-studio-mcp"/>
+        <updated>2026-12-29T19:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Building a Copilot Studio agent has always meant the browser: open the portal, click through it, switch back to your code. With Copilot Studio MCP, the agent work comes to the editor instead: you ask GitHub Copilot in VS Code,…]]></summary>
+        <author>
+            <name>Valantis Avramopoulos</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 Year in Review]]></title>
+        <id>https://365community.online/2026-year-in-review</id>
+        <link href="https://365community.online/2026-year-in-review"/>
+        <updated>2026-12-29T16:19:22.000Z</updated>
+        <summary type="html"><![CDATA[Excel in 2026: A Year of Community, Capability, and Copilot As 2026 comes to a close, one thing is clear: Excel is no longer just where you analyze work. It's where work gets done. And more importantly, it's where a…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -65,6 +146,16 @@ The post Send ZUGFeRD Invoices by Email from D365FO appeared first on Docentric 
         <summary type="html"><![CDATA[Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]]]></summary>
         <author>
             <name>Saurabh Bharti</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Consent Management under India’s DPDP Act: Introduction, Requirements and Reference Architecture]]></title>
+        <id>https://365community.online/consent-management-under-indias-dpdp-act-introduction-requirements-and-reference-architecture</id>
+        <link href="https://365community.online/consent-management-under-indias-dpdp-act-introduction-requirements-and-reference-architecture"/>
+        <updated>2026-12-29T04:56:28.000Z</updated>
+        <summary type="html"><![CDATA[Why this matters now For most Indian organizations, consent has so far meant a checkbox on a sign-up page and a link to a privacy policy. The Digital Personal Data Protection Act, 2023 (DPDP Act) changes that. Under the Act,…]]></summary>
+        <author>
+            <name>Microsoft Tech Community</name>
         </author>
     </entry>
     <entry>
@@ -49860,87 +49951,6 @@ Second is error handling. Managing e…]]></summary>
         <summary type="html"><![CDATA[Learn about dual write functionality in Dynamics 365 Finance and Operations for bidirectional data integration between Dataverse and F&O apps. Covers synchronous/asynchronous modes and volume considerations.]]></summary>
         <author>
             <name>luan52@outlook.com (Hi there, this is Max Nguyen)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What is Scrum – and why should Power Platform teams care? – YouTube]]></title>
-        <id>https://365community.online/what-is-scrum-and-why-should-power-platform-teams-care-youtube</id>
-        <link href="https://365community.online/what-is-scrum-and-why-should-power-platform-teams-care-youtube"/>
-        <updated>2024-12-31T14:00:15.000Z</updated>
-        <summary type="html"><![CDATA[It’s 2025, and I still meet Power Platform and Dynamics 365 professionals that don’t know what Scrum is or have an incomplete understanding of what Scrum is. Especially in job interviews! In this short episode, you’ll learn: 🏉 What Scrum really is 🏗️ Why it’s a framework and not a methodology 🧠 A simple hack […]]]></summary>
-        <author>
-            <name>Neil Benson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to set up the Calendar Control in the Main Form using Power Apps in Microsoft Dynamics 365 CE – YouTube]]></title>
-        <id>https://365community.online/how-to-set-up-the-calendar-control-in-the-main-form-using-power-apps-in-microsoft-dynamics-365-ce-youtube</id>
-        <link href="https://365community.online/how-to-set-up-the-calendar-control-in-the-main-form-using-power-apps-in-microsoft-dynamics-365-ce-youtube"/>
-        <updated>2024-12-31T12:30:37.000Z</updated>
-        <summary type="html"><![CDATA[In this video, we’ll guide you step-by-step on how to set up the Calendar Control in the main form section of Microsoft Dynamics 365 Customer Engagement (CE) using Power Apps. Watch this video to learn how to configure and customize it for a more efficient user experience in Dynamics 365 CE   This video consists […]]]></summary>
-        <author>
-            <name>Manish chauhan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2024, A Year in Numbers]]></title>
-        <id>https://365community.online/2024-a-year-in-numbers</id>
-        <link href="https://365community.online/2024-a-year-in-numbers"/>
-        <updated>2024-12-31T11:00:48.000Z</updated>
-        <summary type="html"><![CDATA[I’m always interested in the breakdown of areas I write about and regard some areas as my main ones; I am a Microsoft Dynamics 365 Business Central functional consultant, so that is naturally my main area of writing; I have started working with Power Automate, mainly in relation to Business Central, and am regarding it […]]]></summary>
-        <author>
-            <name>Ian Grieve</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WhatsApp, Text SMS, and Live Chat Integration – Dynamics 365 Omnichannel suite by Inogic!]]></title>
-        <id>https://365community.online/whatsapp-text-sms-and-live-chat-integration-dynamics-365-omnichannel-suite-by-inogic</id>
-        <link href="https://365community.online/whatsapp-text-sms-and-live-chat-integration-dynamics-365-omnichannel-suite-by-inogic"/>
-        <updated>2024-12-31T09:16:34.000Z</updated>
-        <summary type="html"><![CDATA[As we step into the festive season of Christmas and New Year 2025, it’s time to rethink how you connect with your customers. In today’s customer-centric world, communication isn’t just about staying in touch—it’s about building relationships that drive growth and success. And let’s face it, no one wants delays or endless email threads anymore. […]]]></summary>
-        <author>
-            <name>Inogic</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Create unique D365 views with Fetch XML Builder!]]></title>
-        <id>https://365community.online/create-unique-d365-views-with-fetch-xml-builder</id>
-        <link href="https://365community.online/create-unique-d365-views-with-fetch-xml-builder"/>
-        <updated>2024-12-31T09:08:00.000Z</updated>
-        <summary type="html"><![CDATA[This article is the last article for 2024 and in todays article will discuss how to use an amazing tool in the XrmToolbox that was created quite some time ago by Jonas Rapp. For the folks that don’t know Jonas, he’s been a business application MVP since early 2017 and he’s done a lot of […]]]></summary>
-        <author>
-            <name>Dian Taylor</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Create unique D365 views with Fetch XML Builder – YouTube]]></title>
-        <id>https://365community.online/create-unique-d365-views-with-fetch-xml-builder-youtube</id>
-        <link href="https://365community.online/create-unique-d365-views-with-fetch-xml-builder-youtube"/>
-        <updated>2024-12-31T09:05:00.000Z</updated>
-        <summary type="html"><![CDATA[Create unique D365 views with Fetch XML Builder Have you ever had the need to create more comprehensive views? Views that can’t be created using the out of the box tools? For example, maybe you need to create a view that shows accounts that have not had any activities logged against them in the past […]]]></summary>
-        <author>
-            <name>Dian Taylor</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Power Platform Plan Designer (Preview)]]></title>
-        <id>https://365community.online/power-platform-plan-designer-preview</id>
-        <link href="https://365community.online/power-platform-plan-designer-preview"/>
-        <updated>2024-12-30T21:35:02.000Z</updated>
-        <summary type="html"><![CDATA[Currently rolling out to preview environments is the new Power Platform Plan Designer, a tool that will allow you to use generative AI to describe, plan, and build your business solution using Power Platform technologies. Read the announcement from Microsoft: Build user-focused intelligent solutions in Power Apps, start with a plan. Here is the video […]]]></summary>
-        <author>
-            <name>Nick Doelman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Docentric Query Browser for D365FO]]></title>
-        <id>https://ax.docentric.com/?p=29836</id>
-        <link href="https://ax.docentric.com/docentric-query-browser/"/>
-        <updated>2024-12-30T20:58:41.000Z</updated>
-        <summary type="html"><![CDATA[Coming soon...
-The post Docentric Query Browser for D365FO appeared first on Docentric AX.]]></summary>
-        <author>
-            <name>Ana Gligorijevic</name>
         </author>
     </entry>
     <entry>

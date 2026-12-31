@@ -528,6 +528,76 @@
       "siteUrl": "https://365community.online",
       "articles": [
         {
+          "id": "https://365community.online/four-fronts-to-watch-in-microsofts-ai-story-heading-into-2027",
+          "author": "Dag Calafell",
+          "description": "Most vendor reports I read this year follow the same recipe. A list of announcements, a list of partners, and a verdict that everything is going great. Cloud Wars and DC AI Training published an executive report this week called…",
+          "link": "https://365community.online/four-fronts-to-watch-in-microsofts-ai-story-heading-into-2027",
+          "publishedOn": "2026-12-30T20:05:41.000Z",
+          "wordCount": 2565,
+          "title": "Four Fronts to Watch in Microsoft’s AI Story Heading Into 2027",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/what-a-year-of-ai-projects-taught-me",
+          "author": "Stefano Demiliani",
+          "description": "The end of the year is a good moment to stop and look back. In 2026 I analyzed and worked … More",
+          "link": "https://365community.online/what-a-year-of-ai-projects-taught-me",
+          "publishedOn": "2026-12-30T09:10:18.000Z",
+          "wordCount": 2277,
+          "title": "What a year of AI projects taught me.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/my-2026-in-70-seconds",
+          "author": "jarmesto",
+          "description": "In January we opened the first BC Winter Fest in Valencia. In October I was in Paris for Directions EMEA. This video covers what happened in between, and a little more: 25 milestones, with a short stop at the ones…",
+          "link": "https://365community.online/my-2026-in-70-seconds",
+          "publishedOn": "2026-12-30T07:35:00.000Z",
+          "wordCount": 1828,
+          "title": "My 2026 in 70 seconds",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/azure-sql-managed-instance-what-to-expect-as-general-purpose-moves-to-next-gen",
+          "author": "Microsoft Tech Community",
+          "description": "With transition to Next-gen General Purpose, you’ll still use General Purpose, but with a new storage platform, better I/O performance, higher limits, and more control over how you size your instance. If you already run Classic General Purpose, you can…",
+          "link": "https://365community.online/azure-sql-managed-instance-what-to-expect-as-general-purpose-moves-to-next-gen",
+          "publishedOn": "2026-12-29T22:57:59.000Z",
+          "wordCount": 3183,
+          "title": "Azure SQL Managed Instance: What to expect as General Purpose moves to Next-gen",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/artex-ai-is-changing-cyberattacks-and-small-businesses-need-to-pay-attention",
+          "author": "Cody McLees",
+          "description": "A new AI-powered penetration testing framework called ARTEX is getting significant attention from cybersecurity researchers,… The post ARTEX: AI Is Changing Cyberattacks, and Small Businesses Need to Pay Attention first appeared on Securing 365.",
+          "link": "https://365community.online/artex-ai-is-changing-cyberattacks-and-small-businesses-need-to-pay-attention",
+          "publishedOn": "2026-12-29T20:38:44.000Z",
+          "wordCount": 2753,
+          "title": "ARTEX: AI Is Changing Cyberattacks, and Small Businesses Need to Pay Attention",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/build-copilot-studio-agents-from-vs-code-and-github-copilot-cli-with-copilot-studio-mcp",
+          "author": "Valantis Avramopoulos",
+          "description": "Building a Copilot Studio agent has always meant the browser: open the portal, click through it, switch back to your code. With Copilot Studio MCP, the agent work comes to the editor instead: you ask GitHub Copilot in VS Code,…",
+          "link": "https://365community.online/build-copilot-studio-agents-from-vs-code-and-github-copilot-cli-with-copilot-studio-mcp",
+          "publishedOn": "2026-12-29T19:00:00.000Z",
+          "wordCount": 3235,
+          "title": "Build Copilot Studio Agents from VS Code and GitHub Copilot CLI with Copilot Studio MCP",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/2026-year-in-review",
+          "author": "Microsoft Tech Community",
+          "description": "Excel in 2026: A Year of Community, Capability, and Copilot As 2026 comes to a close, one thing is clear: Excel is no longer just where you analyze work. It's where work gets done. And more importantly, it's where a…",
+          "link": "https://365community.online/2026-year-in-review",
+          "publishedOn": "2026-12-29T16:19:22.000Z",
+          "wordCount": 2440,
+          "title": "2026 Year in Review",
+          "imageUrl": null
+        },
+        {
           "id": "https://365community.online/sharing-to-learn-a-test-that-passes-even-when-cancel-saves-the-note",
           "author": "jarmesto",
           "description": "On 3 May I wrote about how AI agents can use BCQuality, Microsoft’s collection of development practices for Business Central. It became the most viewed article on TechSphere Dynamics this year, with 1,458 views by 28 December. In December I…",
@@ -545,6 +615,16 @@
           "publishedOn": "2026-12-29T08:07:39.000Z",
           "wordCount": 3024,
           "title": "D365: Giving Copilot access to ALL the X++ source code",
+          "imageUrl": null
+        },
+        {
+          "id": "https://365community.online/consent-management-under-indias-dpdp-act-introduction-requirements-and-reference-architecture",
+          "author": "Microsoft Tech Community",
+          "description": "Why this matters now For most Indian organizations, consent has so far meant a checkbox on a sign-up page and a link to a privacy policy. The Digital Personal Data Protection Act, 2023 (DPDP Act) changes that. Under the Act,…",
+          "link": "https://365community.online/consent-management-under-indias-dpdp-act-introduction-requirements-and-reference-architecture",
+          "publishedOn": "2026-12-29T04:56:28.000Z",
+          "wordCount": 3794,
+          "title": "Consent Management under India’s DPDP Act: Introduction, Requirements and Reference Architecture",
           "imageUrl": null
         },
         {
@@ -38226,76 +38306,6 @@
           "wordCount": 979,
           "title": "Top 10 Considerations for Successful AI Adoption",
           "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/what-is-scrum-and-why-should-power-platform-teams-care-youtube",
-          "author": "Neil Benson",
-          "description": "It’s 2025, and I still meet Power Platform and Dynamics 365 professionals that don’t know what Scrum is or have an incomplete understanding of what Scrum is. Especially in job interviews! In this short episode, you’ll learn: 🏉 What Scrum really is 🏗️ Why it’s a framework and not a methodology 🧠 A simple hack […]",
-          "link": "https://365community.online/what-is-scrum-and-why-should-power-platform-teams-care-youtube",
-          "publishedOn": "2024-12-31T14:00:15.000Z",
-          "wordCount": 1099,
-          "title": "What is Scrum – and why should Power Platform teams care? – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/how-to-set-up-the-calendar-control-in-the-main-form-using-power-apps-in-microsoft-dynamics-365-ce-youtube",
-          "author": "Manish chauhan",
-          "description": "In this video, we’ll guide you step-by-step on how to set up the Calendar Control in the main form section of Microsoft Dynamics 365 Customer Engagement (CE) using Power Apps. Watch this video to learn how to configure and customize it for a more efficient user experience in Dynamics 365 CE   This video consists […]",
-          "link": "https://365community.online/how-to-set-up-the-calendar-control-in-the-main-form-using-power-apps-in-microsoft-dynamics-365-ce-youtube",
-          "publishedOn": "2024-12-31T12:30:37.000Z",
-          "wordCount": 1102,
-          "title": "How to set up the Calendar Control in the Main Form using Power Apps in Microsoft Dynamics 365 CE – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/2024-a-year-in-numbers",
-          "author": "Ian Grieve",
-          "description": "I’m always interested in the breakdown of areas I write about and regard some areas as my main ones; I am a Microsoft Dynamics 365 Business Central functional consultant, so that is naturally my main area of writing; I have started working with Power Automate, mainly in relation to Business Central, and am regarding it […]",
-          "link": "https://365community.online/2024-a-year-in-numbers",
-          "publishedOn": "2024-12-31T11:00:48.000Z",
-          "wordCount": 1068,
-          "title": "2024, A Year in Numbers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/whatsapp-text-sms-and-live-chat-integration-dynamics-365-omnichannel-suite-by-inogic",
-          "author": "Inogic",
-          "description": "As we step into the festive season of Christmas and New Year 2025, it’s time to rethink how you connect with your customers. In today’s customer-centric world, communication isn’t just about staying in touch—it’s about building relationships that drive growth and success. And let’s face it, no one wants delays or endless email threads anymore. […]",
-          "link": "https://365community.online/whatsapp-text-sms-and-live-chat-integration-dynamics-365-omnichannel-suite-by-inogic",
-          "publishedOn": "2024-12-31T09:16:34.000Z",
-          "wordCount": 1366,
-          "title": "WhatsApp, Text SMS, and Live Chat Integration – Dynamics 365 Omnichannel suite by Inogic!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/create-unique-d365-views-with-fetch-xml-builder",
-          "author": "Dian Taylor",
-          "description": "This article is the last article for 2024 and in todays article will discuss how to use an amazing tool in the XrmToolbox that was created quite some time ago by Jonas Rapp. For the folks that don’t know Jonas, he’s been a business application MVP since early 2017 and he’s done a lot of […]",
-          "link": "https://365community.online/create-unique-d365-views-with-fetch-xml-builder",
-          "publishedOn": "2024-12-31T09:08:00.000Z",
-          "wordCount": 1098,
-          "title": "Create unique D365 views with Fetch XML Builder!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/create-unique-d365-views-with-fetch-xml-builder-youtube",
-          "author": "Dian Taylor",
-          "description": "Create unique D365 views with Fetch XML Builder Have you ever had the need to create more comprehensive views? Views that can’t be created using the out of the box tools? For example, maybe you need to create a view that shows accounts that have not had any activities logged against them in the past […]",
-          "link": "https://365community.online/create-unique-d365-views-with-fetch-xml-builder-youtube",
-          "publishedOn": "2024-12-31T09:05:00.000Z",
-          "wordCount": 1115,
-          "title": "Create unique D365 views with Fetch XML Builder – YouTube",
-          "imageUrl": null
-        },
-        {
-          "id": "https://365community.online/power-platform-plan-designer-preview",
-          "author": "Nick Doelman",
-          "description": "Currently rolling out to preview environments is the new Power Platform Plan Designer, a tool that will allow you to use generative AI to describe, plan, and build your business solution using Power Platform technologies. Read the announcement from Microsoft: Build user-focused intelligent solutions in Power Apps, start with a plan. Here is the video […]",
-          "link": "https://365community.online/power-platform-plan-designer-preview",
-          "publishedOn": "2024-12-30T21:35:02.000Z",
-          "wordCount": 989,
-          "title": "Power Platform Plan Designer (Preview)",
-          "imageUrl": null
         }
       ]
     },
@@ -44283,6 +44293,16 @@
       "siteUrl": "https://ax.docentric.com/blog/",
       "articles": [
         {
+          "id": "https://ax.docentric.com/?p=36168",
+          "author": "Marek Rolecki",
+          "description": "Do you know what’s the invoice that your customer can read, and their system can process at the same time? That's ZUGFeRD. You can generate it and send straight from Dynamics 365 Finance and Operations. Starting with Docentric AX v3.5.1, you can turn your existing […]\nThe post ZUGFeRD e-Invoicing in D365FO with Docentric: Your Hub appeared first on Docentric AX.",
+          "link": "https://ax.docentric.com/zugferd-e-invoicing-in-d365fo-with-docentric-your-hub/",
+          "publishedOn": "2026-12-30T09:39:54.000Z",
+          "wordCount": 12188,
+          "title": "ZUGFeRD e-Invoicing in D365FO with Docentric: Your Hub",
+          "imageUrl": "https://ax.docentric.com/wp-content/uploads/2026/12/D365Blog_ZUGFeRDe-InvoicinginD365FOwithDocentricYourHub.png"
+        },
+        {
           "id": "https://ax.docentric.com/?p=36218",
           "author": "Albin Lotric",
           "description": "From January 1, 2027, most German companies must send e-invoices to their business customers. If you use Docentric in D365FO, you can continue sending invoices by email as you do today. The only difference is that the PDF now embeds the ZUGFeRD XML file. Your […]\nThe post Send ZUGFeRD Invoices by Email from D365FO appeared first on Docentric AX.",
@@ -45120,16 +45140,6 @@
           "publishedOn": "2025-01-01T20:48:04.000Z",
           "wordCount": 13974,
           "title": "Docentric Free Edition Manifesto: Features, Vision & Values",
-          "imageUrl": null
-        },
-        {
-          "id": "https://ax.docentric.com/?p=29836",
-          "author": "Ana Gligorijevic",
-          "description": "Coming soon...\nThe post Docentric Query Browser for D365FO appeared first on Docentric AX.",
-          "link": "https://ax.docentric.com/docentric-query-browser/",
-          "publishedOn": "2024-12-30T20:58:41.000Z",
-          "wordCount": 11354,
-          "title": "Docentric Query Browser for D365FO",
           "imageUrl": null
         }
       ]
