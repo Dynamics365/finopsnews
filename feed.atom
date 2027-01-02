@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://dynamics365.github.io/finopsnews/index.html</id>
     <title>Dynamics 365 Finance &amp; Operations Feeds</title>
-    <updated>2027-01-01T05:54:29.641Z</updated>
+    <updated>2027-01-02T05:22:41.129Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://dynamics365.github.io/finopsnews/index.html"/>
     <link rel="self" href="https://dynamics365.github.io/finopsnews/feed.atom"/>
@@ -64,6 +64,17 @@
         <summary type="html"><![CDATA[Somewhere over the Atlantic at the end of April, on my way from Spain to Orlando, I finally did the arithmetic on what I'd signed myself up for this year, and the numbers were not reassuring. Two conferences, two continents,…]]></summary>
         <author>
             <name>Mariano Gomez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UBL XRechnung and Credit note (!) for Germany that really work]]></title>
+        <id>https://erconsult.eu/?p=11682</id>
+        <link href="https://erconsult.eu/blog/ubl-xrechnung-and-credit-note-for-germany-that-really-work/"/>
+        <updated>2026-12-31T10:09:19.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft's standard UBL Electronic Reporting configurations for Dynamics 365 Finance require additional work to support German XRechnung reliably. ER-Consult provides corrected sales invoice and dedicated credit note configurations, addressing tax classification, payment means, bank details, contact information, document references, delivery dates and conditional XML elements for compliant electronic invoicing.
+The post UBL XRechnung and Credit note (!) for Germany that really work appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Anxhela Sulmina</name>
         </author>
     </entry>
     <entry>
@@ -664,6 +675,17 @@ The post Use AI to move selected security objects between environments appeared 
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Fixed Kanbans in Dynamics 365 SCM with Warehouse Management]]></title>
+        <id>https://erconsult.eu/?p=11470</id>
+        <link href="https://erconsult.eu/blog/fixed-kanbans-in-dynamics-365-scm-with-warehouse-management/"/>
+        <updated>2026-10-23T19:20:20.000Z</updated>
+        <summary type="html"><![CDATA[This article explains how to set up fixed Kanbans in Dynamics 365 Supply Chain Management for box replenishment with advanced Warehouse Management. It covers the production flow, Kanban rules, warehouse work templates, location directives, and wave processing required to replenish an empty container.
+The post Fixed Kanbans in Dynamics 365 SCM with Warehouse Management appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Microsoft named a Leader in two evaluations of next-generation app development platforms]]></title>
         <id>https://www.microsoft.com/en-us/power-platform/blog/?p=135248</id>
         <link href="https://www.microsoft.com/en-us/power-platform/blog/2026/10/22/microsoft-named-a-leader-in-two-evaluations-of-next-generation-app-development-platforms/"/>
@@ -809,6 +831,28 @@ Maintaining
 The post Your AI transformation starts with what you’ve already built appeared first on Microsoft Power Platform Blog.]]></summary>
         <author>
             <name>Tiffany Treacy</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Advanced query syntax in Dynamics 365 Finance: an example with joined tables]]></title>
+        <id>https://erconsult.eu/?p=11280</id>
+        <link href="https://erconsult.eu/blog/advanced-query-syntax-in-dynamics-365-finance-an-example-with-joined-tables/"/>
+        <updated>2026-09-28T19:34:20.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft documents the syntax for advanced queries in Dynamics 365 Finance, but the example is not sufficient for more complex queries involving joined tables. This article shows how to build nested n:1 joins, reference the resulting data sources, and combine fields from different tables in one advanced filter.
+The post Advanced query syntax in Dynamics 365 Finance: an example with joined tables appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZUGFeRD export: common modifications]]></title>
+        <id>https://erconsult.eu/?p=11188</id>
+        <link href="https://erconsult.eu/blog/zugferd-export-common-modifications/"/>
+        <updated>2026-09-26T06:42:11.000Z</updated>
+        <summary type="html"><![CDATA[Extending the standard ZUGFeRD export often requires more than Electronic Reporting alone. This article covers common modifications in Dynamics 365 Finance, including header and line charges, customised SalesInvoiceTmp data, legacy SSRS technical debt, and PDF template branding. It also explains practical approaches for adapting the ZUGFeRD configuration without changing D365 logic.
+The post ZUGFeRD export: common modifications appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
         </author>
     </entry>
     <entry>
@@ -1233,6 +1277,17 @@ The post New User log and dormant user report feature appeared first on Dynamics
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Beyond the French e-invoice: E-Reporting]]></title>
+        <id>https://erconsult.eu/?p=10893</id>
+        <link href="https://erconsult.eu/blog/beyond-the-french-e-invoice-e-reporting/"/>
+        <updated>2026-07-10T11:15:55.000Z</updated>
+        <summary type="html"><![CDATA[France's e-invoicing reform goes far beyond exchanging XML invoices. Besides invoice lifecycle tracking, companies must prepare for e-reporting of B2C and international transactions through dedicated Payments and Transactions XML flows. This article explains the requirements, the ERP challenges in Dynamics 365 Finance, and how ER-Consult addresses them.
+The post Beyond the French e-invoice: E-Reporting appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Dynamics 365: View license requirement per object]]></title>
         <id>https://localhost/dynpedold/?p=20351</id>
         <link href="https://dynamicspedia.com/2026/07/dynamics-365-view-license-requirement-per-object/"/>
@@ -1271,6 +1326,17 @@ The post Dynamics 365: View license requirement per object appeared first on Dyn
         <summary type="html"><![CDATA[A new way to streamline approval governance In today’s fast-moving organizations, managing financial approvals and signing authorities is more critical and complex than ever. Many organizations using Dynamics 365 Finance & Operations still rely on fragmented solutions or manual processes to track signing limits. This often leads to inefficiencies, lack of visibility, and governance risks.…]]></summary>
         <author>
             <name>Parag Chapre</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Biens ou Services ou Mixte?]]></title>
+        <id>https://erconsult.eu/?p=10841</id>
+        <link href="https://erconsult.eu/blog/biens-ou-services-ou-mixte/"/>
+        <updated>2026-06-26T15:19:26.000Z</updated>
+        <summary type="html"><![CDATA[The French e-invoicing reform requires classifying invoices as Goods ("G"), Services ("S"), or Mixed ("M"). By analyzing UNECE standard unit codes in the electronic output, we can reliably automate this classification. This method successfully filters out ancillary shipping charges while correctly identifying true mixed-mode transactions directly from the XML payload.
+The post Biens ou Services ou Mixte? appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
         </author>
     </entry>
     <entry>
@@ -1664,6 +1730,39 @@ The post Create A Return Order in D365 appeared first on Dynamics 365 Musings.]]
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Automate ICO purchase invoice in Dynamics 365 Finance]]></title>
+        <id>https://erconsult.eu/?p=10624</id>
+        <link href="https://erconsult.eu/blog/automate-ico-purchase-invoice-dynamics-365-finance/"/>
+        <updated>2026-04-11T10:13:44.000Z</updated>
+        <summary type="html"><![CDATA[A common gap in Dynamics 365 Finance: intercompany sales invoices are posted, but the corresponding vendor invoices are not created automatically. This results in imbalances and manual work. By triggering existing logic at the right moment, the process can be fully automated with minimal effort and no redesign.
+The post Automate ICO purchase invoice in Dynamics 365 Finance appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Time Sheet-only role and access in Business Central]]></title>
+        <id>https://erconsult.eu/?p=10583</id>
+        <link href="https://erconsult.eu/blog/time-sheet-only-role-and-access-in-business-central/"/>
+        <updated>2026-04-08T18:24:05.000Z</updated>
+        <summary type="html"><![CDATA[A dedicated “Timesheet User” role combined with a minimal permission set provides full visibility of the own time sheets, without exposing finance or other sensitive areas.
+The post Time Sheet-only role and access in Business Central appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Deferred revenue in foreign currency: closing the gap in D365]]></title>
+        <id>https://erconsult.eu/?p=10548</id>
+        <link href="https://erconsult.eu/blog/deferred-revenue-in-foreign-currency-closing-the-gap-in-d365/"/>
+        <updated>2026-04-07T12:06:17.000Z</updated>
+        <summary type="html"><![CDATA[Deferred revenue in foreign currency exposes a structural limitation in Microsoft Dynamics 365 Finance: recognition ignores transaction currency and exchange rates. This leads to balances that clear in accounting currency but not in transaction currency. A targeted customisation restores consistency by posting revenue recognition using the original invoice currency and fixed exchange rate.
+The post Deferred revenue in foreign currency: closing the gap in D365 appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[License Usage Summary Reports Overview]]></title>
         <id>https://alexdmeyer.com/?p=3930</id>
         <link href="https://alexdmeyer.com/2026/04/06/license-usage-summary-reports-overview/"/>
@@ -1940,6 +2039,17 @@ w\:* {behavior:url(#default#VML);}
 …]]></summary>
         <author>
             <name>D365 F&amp;O TechExpert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[D365 BC: Mix of input and output VAT in one credit note]]></title>
+        <id>https://erconsult.eu/?p=10445</id>
+        <link href="https://erconsult.eu/blog/d365-bc-mix-of-input-and-output-vat-in-one-credit-note/"/>
+        <updated>2026-03-24T11:29:22.000Z</updated>
+        <summary type="html"><![CDATA[Handling PV feed-in via self-billing in Microsoft Dynamics 365 Business Central can be tricky. A purchase credit memo can post revenue and mixed VAT correctly by combining reverse charge output VAT with standard input VAT. This workaround resolves document type limitations while ensuring accurate VAT reporting and reconciliation.
+The post D365 BC: Mix of input and output VAT in one credit note appeared first on ER-Consult.]]></summary>
+        <author>
+            <name>Eugen Glasow</name>
         </author>
     </entry>
     <entry>
@@ -2257,7 +2367,7 @@ Once complete, you're ready to go.]]></summary>
         <id>http://elearnd365.com/?p=2345</id>
         <link href="https://elearnd365.com/2026/01/22/using-dynamics-365-fo-mcp-server-with-vs-code/"/>
         <updated>2026-01-23T00:50:43.000Z</updated>
-        <summary type="html"><![CDATA[If you are beginner and want to start from basics of using Dynamics F&O MCP server in VS code and in Azure foundry this blog post will walk you though those steps. Prerequisites First step is to make sure you have Model context Protocol server feature enabled in Dynamics 365 For finance and operations.  The […]]]></summary>
+        <summary type="html"><![CDATA[If you are beginner and want to start from basics of using Dynamics F&O MCP server in VS code and in Azure foundry this blog post will walk you though those steps. Prerequisites VS code is installed on you local laptop or server where you can access it. First step is to make sure you […]]]></summary>
         <author>
             <name>Sukrut Parab</name>
         </author>
@@ -2488,7 +2598,7 @@ Continue reading →]]></summary>
         <id>http://elearnd365.com/?p=2284</id>
         <link href="https://elearnd365.com/2025/07/17/developer-experience-in-unified-development-environments/"/>
         <updated>2025-07-17T21:42:00.000Z</updated>
-        <summary type="html"><![CDATA[Connecting Visual studio to UDE: In previous blog post we saw how to deploy UDE environment from power shell and using PPAC. Once you deploy UDE in order to perform development activities you need to connect it to Visual studio. Following pre-requisites are required  before you begin connection. Once all these prerequisites are met you […]]]></summary>
+        <summary type="html"><![CDATA[Connecting Visual studio to UDE: In previous blog post we saw how to deploy UDE environment from power shell and using PPAC. Once you deploy UDE in order to perform development activities you need to connect it to Visual studio. Following pre-requisites are required  before you begin connection. Environment with development tools enabled. Visual studio […]]]></summary>
         <author>
             <name>Sukrut Parab</name>
         </author>
@@ -3624,29 +3734,6 @@ MS ODATA Link
 
 
 Keep Daxing!!]]></summary>
-        <author>
-            <name>Dynamics World</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to assign the generated token to a global variable and use it in Postman]]></title>
-        <id>https://kishoredynamics11.blogspot.com/2025/01/how-to-assign-generated-token-to-global.html</id>
-        <link href="https://kishoredynamics11.blogspot.com/2025/01/how-to-assign-generated-token-to-global.html"/>
-        <updated>2025-01-02T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[How to assign the generated token to a global variable and use of environments in Postman:
-            Copying the token and assigning it to different requests can be difficult. Instead, you can create a variable and assign the token to that variable. In your requests, you can use the variable directly. Simply trigger the token URL, and then proceed to trigger your GET or POST requests.
-
-Generate Token and Assign to Global variable: 
-           1. Click on the main collection, which will populate the right-side window. Select the "Variables" tab and add the variables you need.
-                For the Resource variable, I am assigning my dev machine URL.
-
-
-
-
-
-
-            2. For the AccessToken variable field, I want to capture the generated token after triggering the API.
-            3.Cre…]]></summary>
         <author>
             <name>Dynamics World</name>
         </author>

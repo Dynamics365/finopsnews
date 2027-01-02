@@ -88,9 +88,9 @@
           "description": "Move the database from Dev to UAT or Tier1 to Tier2.\n\n\n\nMostly, databases are moved from Tier 2 to Tier 1 environments. \nBut in our case, most of the functional setup and configurations were completed in the Dev (Tier 1) environment, and the team needs this data to be moved to Sandbox (Tier 2). \nSince transactional data is involved, we cannot use Data Entities.\nTherefore, we followed the process below:\n\nStep-by-Step Process to Move the Database from Dev (Tier 1) to UAT/Sandbox (Tier 2)\n\n1. Export the AXDB from Dev (Tier 1) (.bak)\n\n        Export the AXDB database into a .bak file using one of the following methods:\n\n\n        Way1: Right-click on the AXDB database and Select Tasks > Back Up.\n\n\n\n        Way2: Use the following SQL script to back up the database:\n\n\n\n      BACKUP DATABASE [AXD…",
           "link": "https://kishoredynamics11.blogspot.com/2025/04/move-database-from-dev-to-uat-or-tier1.html",
           "publishedOn": "2025-04-09T09:12:00.000Z",
-          "wordCount": 3265,
+          "wordCount": null,
           "title": "Move the database from Dev to UAT or Tier1 to Tier2",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPUIgdELKOrcmn5YI2eWwynMbLKwjA1dkvt4PlbsWgKfmC1WVODn6r-3KBeDSgnqRN80RpePobhVmreRRGtumv1sx5SGcfCml1TuCdEDAVShp4iRjDDRyWvdYHcM1Jy-QDYtGUhK2bHiee6WB41BceGgj7spvLIUJEfKwYtfQwzGDTMq-RSrNniWTKNDc/w1200-h630-p-k-no-nu/Screenshot_7.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/04/how-to-add-admin-role-to-user-from-sql.html",
@@ -98,9 +98,9 @@
           "description": "How to add Admin role to user from SQL in D365FO\nIn SecurityRole table we will find all roles.\nExecute the below statement to know the system admin role Recid.\n\nSelect Recid,* from SecurityRole where NAME like 'sys%'\n\n\n\nInsert the data into SECURITYUSERROLE  table with username and role recid. Execute the below statement.\ninsert into SECURITYUSERROLE (USER_, SECURITYROLE,ASSIGNMENTSTATUS,ASSIGNMENTMODE)\nvalues('Kishore', 235,1,1)\nIf you want to update you can use the below statement.\nupdate SECURITYUSERROLE\nset SECURITYROLE = 235 where  USER_ = 'Kishore'\nReference : Click here\n\n\nKeep Daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/04/how-to-add-admin-role-to-user-from-sql.html",
           "publishedOn": "2025-04-02T07:10:00.000Z",
-          "wordCount": 2889,
+          "wordCount": null,
           "title": "How to add Admin role to user from SQL in D365FO",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjO2INeNcr1Ovn81t0jK4AvboLGV7e7hHCr1FEEpIX5bamZJnH7ZCX0rC3QfefcKAADU1zFvQKKggte19LOElb9MUzfSOVszHvEzBkk6rCB8qKsODMi9oFavo6GsT8qnBBbTO_3FZYQWthznqLccD6Qb9mQjTbAniID3WWGNDviwR7BMgPzxwEi_lF42rw/w1200-h630-p-k-no-nu/Screenshot_9.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/03/export-package-from-d365-using-rest-api.html",
@@ -108,9 +108,9 @@
           "description": "Export a Package from D365 Using the Rest API (ExportToPackage) and Upload It to Blob Storage Using Logic Apps\n\n\n\n\n\nFollow the below steps:\n\n1. Create an export project in DMF.\n\n\n\n2. Use the ExportToPackage API URL listed below and pass the required parameters.\n    URL:\n\n\n{Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.ExportToPackage\n   Input parameters:\n\n  {\n    \"definitionGroupId\":\"<Data project name>\",\n    \"packageName\":\"<Name to use for downloaded file.>\",\n    \"executionId\":\"<Execution Id if it is a rerun>\",\n    \"reExecute\":<bool>,\n    \"legalEntityId\":\"<Legal entity Id>\"\n}\n\n\n\n\n3. After triggering the ExportToPackage API, a record will be created in the job history, and the system will prepare a ZIP file.\n\n\n\n4. The system will take some time to generate the package based on the data volume.\n5. To handle this delay, use the until function and add a delay. Use the provided URL to check the status of the export job.\n\n\n\n6. Assign the retrieved status to the Compose action.\n\n   body('Get_the_execution_status')?['value']\n\n\n7. The until loop will continue running until the status equals \"Success.\"\n\n\n\n8. After that, add a condition to check the status, and based on the result, proceed with downloading the file.\n\n\n\n9. To download the file, trigger the API URL using the POST method and pass the executionId in the request body.\n\n{Resource}/data/DataManagementDefinitionGroups/Microsoft.Dynamics.DataEntities.GetExportedPackageUrl\n\n\n{\"executionId\":\"<Execution Id>\"}\n\n\n\n\n10. Finally, upload the downloaded file to Blob Storage.\n\n\n\n\nOutPut:\n\n\n\n\n\n\n\n\n\nFile uploaded to Blob:\n\n\n \n\n\n\nWe have passed the required parameters, and it is returning the execution ID.\n\n\n\n\n\n\n\nWe are passing the execution ID, and it is returning the status.\n\n\n\n\n\n\n\n\n\nWe are passing the execution ID, and it is returning the temporary blob URL.\n\n\n\n\n\n\n\n\n\nWe are assigning it to the blob, and it is being saved in the blob.\n\n\n\n\n\n\n\nKeep Daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/03/export-package-from-d365-using-rest-api.html",
           "publishedOn": "2025-03-24T06:38:00.000Z",
-          "wordCount": 3082,
+          "wordCount": null,
           "title": "Export a Package from D365 Using the Rest API (ExportToPackage) and Upload It to Blob Storage Using Logic Apps",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIuiUde2Nr9vyXg6abj4SUJT5vjXTGXb23xSs-mFOZNCu2uDx4ChvK47zl65eUohxxVtZuBgYOt6DAd2dShUY_1SBg2wfWdh393Sb6i8QM0u8Q_m8hhdAVw1bwsnclIvqoW7hnoW_5z2X5MJmffW00sm2ov5facorLo4rRvp3exwQ7ewY85vz9c52eZ7o/w1200-h630-p-k-no-nu/image_2025_01_03T12_36_34_563Z.png"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/03/creating-zip-file-and-push-to-d365.html",
@@ -118,9 +118,9 @@
           "description": "Creating a ZIP File and push to D365 Using REST API in Logic Apps\n           I will receive a CSV file, which I need to convert into a ZIP file. This ZIP file will then be pushed to D365.\n    \n\n\n        To create the ZIP file, I have developed an Azure Function. The input file for the function will be the CSV file, and within the code, I will fetch the manifest files from the blob storage.\n\n\nCreating a ZIP File Using Azure Function\n1. I have a CSV file that needs to be converted into a ZIP file, which will include two manifest XML files.\n\n2. The CSV file is picked from the input.\n\n\n3. The manifest XML files are stored in blob storage. Within the code, I connect to the blob storage and retrieve the XML files.\n4. These three files (the CSV and two XML files) are added to the ZIP file, which …",
           "link": "https://kishoredynamics11.blogspot.com/2025/03/creating-zip-file-and-push-to-d365.html",
           "publishedOn": "2025-03-17T06:52:00.000Z",
-          "wordCount": 3504,
+          "wordCount": null,
           "title": "Creating a ZIP File and push to D365 Using REST API in Logic Apps",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZVSSfXQwYGadWIPnCgBtLD8q5JrcST1Ei3wgme0ME5xq8P1vym5YWq-INVNWnFHYIs1Z_cex-7UbqNQnVXBNSacsJq_cPSXWl6DG_6AxPSOgSla7ZG95_pjJNznIBkQCWbJgVFChq9z4_e0L8AG-8pCgDyI2F5M_UxeEIOOYOF6zyp-RSQ_myhk5IVdQ/w1200-h630-p-k-no-nu/d365FO.png"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/02/exporting-file-from-d365-using-deque.html",
@@ -128,9 +128,9 @@
           "description": "Exporting a File from D365 Using Deque and Uploading It to Blob via Logic Apps\n\n\n\n\nFollow the below steps:\n1. Create an export project in the Data Management(DMF).\n\n\n\n2. Under Manage Recurring Data Jobs, create a new record and add the application ID.\n3. Set the processing recurrence and enable the corresponding boolean.\n4. Copy the value from the ID field.\n\n\n\n5. Create an HTTP request, paste the URL provided below, and use the GET method.\n\n     {{resource}}/api/connector/dequeue/{activity ID}?company=USMF\n\n\n\n6. Instead of generating a token, assign the values in the Authentication tab.\n\n\n\n7. Retrieve the Download Location from the previous step and assign it to a new HTTP trigger to get the file.\n\n       body('Get_the_package_Download_URL')?['DownloadLocation']\n\n\n\n8. Use the Upload to Blob action and provide the container name, blob name, and content.\n\n\n\n\n\n\n\nOutput:\n\n\n\n\n1. The Get Package Download URL step will return the JSON response, from which we need to capture the DownloadLocation.\n\n\n\n2. The Download Package step will return an octet-stream.\n\n\n\n3. Since the response is a ZIP file, it is not possible to read the data directly.\n4. The ZIP file will be stored in Blob Storage.\n\n\n\n\n\n\n5. Below is the CSV file exported from D365.\n\n\n\n\n\nD365:\n\n\n\n\n\n\n\n\n\n\n\nOnce file is fetched from D365 status will change in manage messages.\n\n\n\n\n\n\nKeep Daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/02/exporting-file-from-d365-using-deque.html",
           "publishedOn": "2025-02-20T07:18:00.000Z",
-          "wordCount": 3001,
+          "wordCount": null,
           "title": "Exporting a File from D365 Using Deque and Uploading It to Blob via Logic Apps",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQSC_zHJbnOENf_K2Ns6fe7npL-WIyuk0mVqcsjo0o3qnI6skH9Jfy9WlVjPxEZ_mnRj0hQqkfirv3keDn8e_oYENwK85E2wDmYEJetTT-BQZ3tjYV4L95ZtJpZXIWfSPyNeEYi9vM81SLEciqdmtwgmWw9AGf_EUk3FqHXzIHpvMOsPC7TzDnVlP5eM0/w1200-h630-p-k-no-nu/image_2025_01_03T11_24_08_972Z.png"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/02/push-multiple-records-in-single-http.html",
@@ -148,9 +148,9 @@
           "description": "How to connect UAT data base(Tier 2) in dev in D365FO.\nBy default you can connect up to 8 hours after that you have to follow the same process.\n\n1. Log in to LCS and open the UAT environment. Scroll down to find the database account section.\n2. Select write ax, provide a description, and click on Request access.\n\n\n\n\n\n\n\n3. Perform a hard refresh, and you should see the following details: Server, Database, User, Password. \n\n   ServerName/DatabaseName\n\n\n\n\n \n 4. Click on Maintain and select Enable Access.\n\n\n    \n\n\n5. Search for \"What is my IP\" in your dev environment's browser. \n6. Click on Add, then input your IP address and give it a name.\n\n\n\n\n\n7. Open the K drive and navigate to the AoSService\\WebRoot folder. Copy the web.config file and paste it into your local folder. \nStop the below services before changing the file.\n\n\nIIS\nWorld wide publishing\nMS Dynamics 365 Batch\nMS Dynamics 365 DIXF\nClose the VS\n\n8. Make the below changes to the file, then replace the original file in the AoSService\\WebRoot folder. Remember to back up the original file before making any changes.   \n\nDataAccess.Database\nDataAccess.DBServer\nDataAccess.SqlPwd\nDataAccess.SqlUser\n\n<add key=\"DataAccess.Database\" value=\"<example_axdb_fromAzure>\" />\n<add key=\"DataAccess.DbServer\" value=\"<example_axdb_server.database.windows.net>\" />\n<add key=\"DataAccess.SqlPwd\" value=\"<axdbadmin_password_from_LCS>\" />\n<add key=\"DataAccess.SqlUser\" value=\"axdbadmin\" />\n<add key=\"DataAccess.AxAdminSqlPwd\" value=\"<axdbadmin_password_from_LCS>\" />\n<add key=\"DataAccess.AxAdminSqlUser\" value=\"axdbadmin\" />\n\n8. Run Command Prompt (CMD) as an administrator and execute the command iisreset.\n\n9. Connect to the SQL server using the provided details.\n        1. server name\n        2. User name\n        3. Password\n\n\n\n\n\n10. Click on Advanced and Give the data base name and click on connect.\n\n\n\n\n\nReference : Click here\nKeep Daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/01/how-to-connect-uat-data-base-from-dev.html",
           "publishedOn": "2025-01-28T07:27:00.000Z",
-          "wordCount": 3078,
+          "wordCount": null,
           "title": "How to connect UAT data base from dev in D365FO.",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj30m0AJa-Fx38Vgur7EeWlN0-BIqyk-yZYFLu8-45kOewGieM7XZC3WIUvuSB4TfpAoKqpk2P5-Aaq0kU8Raun70f2SoprWFxW6LGtsyf-aQHATOwPXdilfixO3zBE45o1Xqtt3hg0I1fpCKzmlaicC-MRVWZR4DVdGj92xhmdGajGAyCLxsgD5zZVYaE/w1200-h630-p-k-no-nu/Screenshot_1.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/01/how-to-apply-like-operator-order-by-in.html",
@@ -158,9 +158,9 @@
           "description": "How to apply like operator, orderby in D365 Odata URL.\nlike operator in D365 Odata URL.\n\n\n\n\n\n1. While fetching data from D365, we can apply filters.\n2. In some cases, we may need to use a \"like\" operator.\n3. To achieve this, we need to include a * in the text.\n{{resource}}/data/VendorGroups?Cross-company=true&$filter=Description eq '*Test*'\n4. I have tested this with three scenarios, as listed below:\n\n\n    '*     ' -->   Prefix \n\n\n\n\n\n    '     *' -->   Suffix\n\n\n\n\n    '*   *' --> Prefix and Suffix\n\n\n\n\n\n\n\n\nWith Select:\n\n{{resource}}/data/VendorGroups?Cross-company=true&$select=VendorGroupId,DefaultPaymentTermName,Description\n        &$filter=Description eq '*Test*'\n\n\n\nOrder by operator in D365 Odata URL.\n\n1. We can apply order by for more than one field.\n\n{{resource}}/data/VendorGroups?Cross-company=true&$orderby=dataAreaId,VendorGroupId\n\n\n\n\nWith Select:\n\n{{resource}}/data/VendorGroups?Cross-company=true&$select=dataAreaId,VendorGroupId,DefaultPaymentTermName,Description\n    &$orderby=dataAreaId,VendorGroupId\n\n2. Applied order by for VendGroupId field.\n\n\n\n\n\nMS ODATA URL\n    Keep daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/01/how-to-apply-like-operator-order-by-in.html",
           "publishedOn": "2025-01-23T09:34:00.000Z",
-          "wordCount": 2946,
+          "wordCount": null,
           "title": "How to apply like operator, order by in D365 Odata URL.",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJGRy3CTd8dA-aXSfHplTwFiCix0o3KyNgAGn9suixEuC259u0IeQvOjMbch5mB_L9mzDD3r5LxAQQe-A81YQ8AjO4Jika8aIOeXbhe1ex7qq4Rzzc8O2sntodH66c84EI-0d3r0R58fURJUuzRpklUYHYp3PnG4uDf2ZrmIe_ONMNe9uT9WUhK3zDG4M/w1200-h630-p-k-no-nu/Screenshot_7.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/01/how-to-generate-d365-token-in-logic-app.html",
@@ -168,9 +168,9 @@
           "description": "There are two ways to trigger D365:\nWay 1. Generate the Token \n    In this method, you generate the D365 token first and then use it to trigger D365.\n\n\n\n\n    Steps to Generate the Token:\n        1. Use the following URL:\n        https://login.microsoftonline.com/@{parameters('Tenant Id')}/oauth2/v2.0/token\n        2. Add the required Headers as below:\n\n    {\n          \"Content-Type\": \"application/x-www-form-urlencoded\"\n    }\n        3. Use the following format in the body:\n        client_id=@{parameters('Client id')}\n        &scope=@{parameters('D365URL')}%2F.default\n        &client_secret=@{parameters('Client secret')}\n        &grant_type=client_credentials\n        Once the token is generated, you can use it to trigger D365.\n        Expression:\n\n     {\n         \"Authorization\" : \"Bearer @{body('Generate_D365_Token')?['access_token']}\"\n     }\n\n\n\n            The token remains valid for up to 1 hour, allowing you to reuse it for multiple triggers during this time.\n\n        Output:\n\n\nWay2. Pass the Values Directly\n        In this method, you do not need to generate a token separately. Instead, you pass the Client ID, Client Secret, and Tenant ID directly in the same step.\n\n\nIf you are triggering D365 multiple times within a Logic App, you must pass these values for each step.\n\nKeep Daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/01/how-to-generate-d365-token-in-logic-app.html",
           "publishedOn": "2025-01-20T10:15:00.000Z",
-          "wordCount": 2985,
+          "wordCount": null,
           "title": "How to Generate a D365 Token in Logic App",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicJLiMLs_nDpkzt32yueMy3i8jp6K_ndMTzur3FmUJloVp9hTC1ntyZTgjf2i7L3S8KRG6LzoCOZMElI8M3JhBUt9MTN5tMAIarXfWUqL9GmRK6LFy58wuwZSH8v_bKar_NrjB3XeogPZmrMEXVt-KTJQcqpZS-jxLGlffX20g6tz-8n256pPR6713Z5c/w1200-h630-p-k-no-nu/image_2024_10_14T07_28_38_541Z.png"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/01/how-to-get-total-record-count-and-top.html",
@@ -178,9 +178,9 @@
           "description": "How to get total record count, Top 10 records from D365 Odata URL.\n\nGet Total Record count by Odata URL.\n1. To retrieve the total record count, we need to use the $count=true keyword in the URL.\n\n{{resource}}/data/VendorGroups?Cross-company=true&$count=true\n\n\n\n\n\nGet Top 3 records by Odata URL.\n\n1. To retrieve the top 3 records, We need to use $top=3 keyword in the URL.\n\n{{resource}}/data/VendorGroups?Cross-company=true&$top=3\n\n\n\n\n\n\nMS ODATA URL\nKeep Daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/01/how-to-get-total-record-count-and-top.html",
           "publishedOn": "2025-01-16T09:33:00.000Z",
-          "wordCount": 2920,
+          "wordCount": null,
           "title": "How to get total record count and Top 10 records from D365 Odata GET URL.",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SfirXqUP8xVD55dlaePol8CRnArOM4f0H0tHXIQToxsDAErzgKDcIy6t4Mh9sLaGu32GVnE0ZQcffxdpjh25N0Ji1ueZsHPjFQyOELrZcc64pAMglkIiAsN20jL0k9gbFYSbQ3uDpSuHl4kx6I1ME7BdMmQ4ponjp01dH56t3WbLG2mKXEJozRoTEc0/w1200-h630-p-k-no-nu/Screenshot_8.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://kishoredynamics11.blogspot.com/2025/01/how-to-fetch-header-and-line.html",
@@ -198,19 +198,9 @@
           "description": "How to Select Required Columns in a D365 OData URL.\n\n\n\n1. When using the GET operation, the system retrieves all the fields available in the data entity by default.\n\n\n2. In real-time scenarios, we need only specific fields for our process. To achieve this, we can use the $select keyword in the GET URL.\n\n\n3. Using $select, you can specify the fields that you want to retrieve.\n\n?$select=FieldNames\n\n\n\n4. Below is an example URL I used for testing:\n\n{{resource}}/data/VendorGroups?Cross-company=true\n    &$select=VendorGroupId,DefaultPaymentTermName,Description\n\n\n\n\n5. Below is the output:\n\n\n\n\n\n\n\n\n\n\n\nIn the above URL, no filter was applied. If you want to retrieve a specific record, you can apply a filter by adding the $filter keyword to the URL.\n\n\n\n\n\n\nI applied a filter using the dataAreaId and vendGroupId fields.\n\n{{resource}}/data/VendorGroups?Cross-company=true&$filter=dataAreaId eq 'USMF' \nand VendorGroupId eq '10'\n&$select=dataAreaId,VendorGroupId,DefaultPaymentTermName,Description\n\n\nMS ODATA Link\n\n\nKeep Daxing!!",
           "link": "https://kishoredynamics11.blogspot.com/2025/01/how-to-select-required-fields-in-d365.html",
           "publishedOn": "2025-01-06T08:47:00.000Z",
-          "wordCount": null,
+          "wordCount": 2955,
           "title": "How to Select Required Fields in D365 OData URL",
-          "imageUrl": null
-        },
-        {
-          "id": "https://kishoredynamics11.blogspot.com/2025/01/how-to-assign-generated-token-to-global.html",
-          "author": null,
-          "description": "How to assign the generated token to a global variable and use of environments in Postman:\n            Copying the token and assigning it to different requests can be difficult. Instead, you can create a variable and assign the token to that variable. In your requests, you can use the variable directly. Simply trigger the token URL, and then proceed to trigger your GET or POST requests.\n\nGenerate Token and Assign to Global variable: \n           1. Click on the main collection, which will populate the right-side window. Select the \"Variables\" tab and add the variables you need.\n                For the Resource variable, I am assigning my dev machine URL.\n\n\n\n\n\n\n            2. For the AccessToken variable field, I want to capture the generated token after triggering the API.\n            3.Cre…",
-          "link": "https://kishoredynamics11.blogspot.com/2025/01/how-to-assign-generated-token-to-global.html",
-          "publishedOn": "2025-01-02T07:00:00.000Z",
-          "wordCount": 3763,
-          "title": "How to assign the generated token to a global variable and use it in Postman",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAVOirj3iIYQepJtnAHyQ7iu8b92fX9rFBdxZO0mSyxPpZUPxD6vJULn9aHwy84bkCuHvCHcQieua4BCjy0cE1fM265y_slQYy5KnGD5c9XnWC2cnpso0MpZy0y3WnEh6O2E8zy9UHBQimloUtR6UBcjQcCo3Z8MRqHOWjCDLVeiH2eymWIx0GCJZAZgU/w1200-h630-p-k-no-nu/Screenshot_1.jpg"
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNSKhmMH5ptugXPmpeyLqdISz_jv22OLBhLPZ5TYJCr6ckvjMXDyLD74gSW42idJE1_WO3D5wYS87MNFvChCbytzWBYpRtNII-q6PgbdxMqMJlYW-thFfwdAt_8mKXIZKY-iCsN4QI6eZHFwZ5ccE7rZPb2S0Z_wawEq4eUqZqrSbCOEpBA5xJqbM0WeU/w1200-h630-p-k-no-nu/Screenshot_5.jpg"
         }
       ]
     },
@@ -312,9 +302,9 @@
           "description": "Purpose\nThe purpose of this document is to explain the approach implemented to address the file naming issue for e-Invoice documents generated through Electronic Reporting (ER) in Microsoft Dynamics 365 Finance and Operations (D365FO).\nCurrently, when invoice documents are generated using Electronic Reporting, the system stores the generated files in the Electronic Reporting Jobs history using automatically generated or system-defined file names. Since these file names do not contain meaningful business information such as the invoice number, users face difficulties in identifying the appropriate invoice document.\nThis enhancement is intended to:\nEnable users to easily identify invoice documents from ER job history.\nImprove usability when reviewing, downloading, and sharing invoice files.\n…",
           "link": "https://d365fotechexpert.blogspot.com/2026/12/electronic-reporting-generated-file.html",
           "publishedOn": "2026-12-09T05:17:32.604Z",
-          "wordCount": 6286,
+          "wordCount": null,
           "title": "Electronic Reporting Generated File Naming Issue – Analysis and Solution D365 F&O",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCXZggtgMsPf8Tt5kHiX2bGEuu_dcm3uUOGsE84EeNlKvLkPyXOUoGEdQ_Yj8O9llSSa6V238aYDwlxt_6NKyWg-SfjV-ClJwOxVWOecRXKX7sUToEZZO0fU4H8mj0VL2IXYrjcxn5v0C4hbk-XLlQF4LjONS9W0t6jBvTDlkmLUZZ-7iRPMp_uJ90K6Q/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         },
         {
           "id": "https://d365fotechexpert.blogspot.com/2026/11/generate-multi-sheet-excel-file-from.html",
@@ -332,9 +322,9 @@
           "description": "Batch Job Dependency is a mechanism in Dynamics 365\nFinance & Operations that controls the execution order of batch tasks. It\nensures that a task starts only after another task reaches a specified status,\nenabling sequential and controlled processing of business operations.\nPurpose\nMaintain\n     the correct processing sequence.\nPrevent\n     data integrity issues.\nAutomate\n     multi-step business processes.\nReduce\n     manual intervention.\n \n\n\nBusiness Requirement\nThe business uploads transactions into a staging table.\nA batch process should:\n\nRead staging records.\nCreate journals.\nValidate journals.\nPost journals (optional).\nCapture failures in a custom error log table.\n\nAfter processing completes, another batch job should:\n\nCheck whether any errors occurred.\nPrepare an error summary.\nSen…",
           "link": "https://d365fotechexpert.blogspot.com/2026/11/configure-batch-task-dependency-in.html",
           "publishedOn": "2026-11-14T03:42:51.353Z",
-          "wordCount": 5693,
+          "wordCount": null,
           "title": "Configure Batch Task Dependency in D365FO",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic6L4j-0LAQsNd1MT5cMplPSYhlLluvOWAktAvzO0ZzOGKdRrvvnNv86cewQsGUEHi392-7j0bfRCp-acZu3ABjgW-CuIesMqHrJ_y4ZHsQVqGxy4cImviMPJD_TKExd8uQTAkqNHPsmd-eo6leQhze8q1EB4MLfbFqS7Nm6eU3ArXJ1CkDp-23j9CWW8/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         },
         {
           "id": "https://d365fotechexpert.blogspot.com/2026/10/er-sales-invoice-xml-enhancement-for.html",
@@ -342,9 +332,9 @@
           "description": "Purpose\nThe purpose of this document is to explain the customization implemented in the Electronic Reporting (ER) Sales Invoice XML generation process in Microsoft Dynamics 365 Finance and Operations (D365FO). This enhancement enables the system to automatically retrieve and populate bank details based on the invoice currency while generating the XML file.\nThis functionality can be useful for the following scenarios:\n\nAutomatically selecting the appropriate bank account and IBAN based on the sales invoice currency.\nSupporting customers who maintain multiple bank accounts for different currencies.\nEliminating manual updates to bank details in ER-generated XML files.\nEnsuring accurate payment information is included in electronic invoice documents.\nSimplifying maintenance through a configura…",
           "link": "https://d365fotechexpert.blogspot.com/2026/10/er-sales-invoice-xml-enhancement-for.html",
           "publishedOn": "2026-10-20T08:03:26.848Z",
-          "wordCount": 5704,
+          "wordCount": null,
           "title": "ER Sales Invoice XML Enhancement for Currency-Specific Bank Account Retrieval",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvCmNbySK6sV3J4AK32rct5iUADUL2YVQ3kEo2CXmVy31S8-K8oqhgShSz_PJVtbDtubD6pJabAKizcNsSsgZOFaEag3H_2jOxlLLoGGsvFJidmA50hviJFMefgQQveZu-NydGvzqAe7TmbSaZsWa2z25IwNsypmUl4O2eWFNyPexzRbq13h1R91BTN0Q/w1200-h630-p-k-no-nu/add%20data%20scource%20model%20mapping.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://d365fotechexpert.blogspot.com/2026/10/automated-irn-error-monitoring-and.html",
@@ -352,9 +342,9 @@
           "description": "Purpose\nThe purpose of this document is to explain the functionality\nof the MyAutoMailForIRNErrorLog batch class in Microsoft Dynamics 365\nFinance and Operations (D365FO). This class is designed to automatically\nidentify invoices for which IRN (Invoice Reference Number) generation has\nfailed, generate an Excel report containing the error details, and send the\nreport to configured business users via email.\nThis functionality can be useful for the following\nscenarios:\nAutomatically\n     monitoring failed IRN generation transactions.\nProviding\n     daily visibility of e-Invoice processing errors to Finance and GST teams.\nReducing\n     manual effort required to review IRN error logs.\nEnabling\n     faster resolution of e-Invoice validation and integration issues.\nMaintaining\n     compliance by …",
           "link": "https://d365fotechexpert.blogspot.com/2026/10/automated-irn-error-monitoring-and.html",
           "publishedOn": "2026-10-11T03:55:45.925Z",
-          "wordCount": 6018,
+          "wordCount": null,
           "title": "Automated IRN Error Monitoring and Email Notification in D365FO",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwJmTUnBSTgeB4_hFJM2PBigFjZysq6A0PvZqUBu8SLHuEQCYFFxuxgprUFr9CQcwPGVDDc3Qj1GIBMHoV_3qW-u3_yUawYqOCfjfQ8Aqf1Ieg-fwRFamzIRMa_-RUBsY1VFTMIwNH5A_FeJigI2wWuLq54Md9fhPRNZFsdR5kC91gjQ3h_q3mBoU_Cxc/w1200-h630-p-k-no-nu/image.png"
+          "imageUrl": null
         },
         {
           "id": "https://d365fotechexpert.blogspot.com/2026/07/performance-timer-in-d365-f.html",
@@ -362,9 +352,9 @@
           "description": "The Microsoft article gives only a high-level overview. Below is a more practical explanation that you can use for learning, troubleshooting, or knowledge-sharing sessions in D365 Finance & Operations.\nReference: Microsoft Learn - Performance Timer Performance timer - Finance & Operations | Dynamics 365 | Microsoft Learn\n\nWhat is Performance Timer in D365 FO?\nPerformance Timer is a built-in diagnostic tool used to identify whether a performance issue is occurring on:\n\nClient side (browser rendering)\nServer side (X++ execution)\nDatabase side (SQL queries)\nNetwork communication\n\nIt helps developers and consultants quickly understand where time is being spent when opening forms, posting journals, running reports, or executing customizations\n\n\nHow to Open Performance Timer\nAdd the following pa…",
           "link": "https://d365fotechexpert.blogspot.com/2026/07/performance-timer-in-d365-f.html",
           "publishedOn": "2026-07-24T10:02:48.502Z",
-          "wordCount": null,
+          "wordCount": 5671,
           "title": "Performance Timer: Complete Guide for Troubleshooting Slow Performance - D365 F&O",
-          "imageUrl": null
+          "imageUrl": "https://blogger.googleusercontent.com/img/a/AVvXsEgnFB6mYKWyrP3gGf2egdAIaSEwqmPOn4OFwXZliWSu7KHFVWQmKHrviDE1_scf9ZFwmKuOIR0TH5ZBLfNf1gIyoMp_Qxo5DKEcQB62CdmLCNJ4xtsMjelggL5j0bjuqnVcSxvOVRSNwMHL4bQVKTfndjKmr9tALPjbeTkosLwS8uO28SlQQtLwwFAosGU=w1200-h630-p-k-no-nu"
         },
         {
           "id": "https://d365fotechexpert.blogspot.com/2026/07/understanding-direct-sql-query.html",
@@ -372,7 +362,7 @@
           "description": "Introduction\n\nX++ is very powerful and has SQL like statements that can be used to interact with data.\n\nSelect data: Select the data to view or modify.\n\nselect statement – Fetch records.\n\nInsert data: Add one or more new records to a table.\n\ninsert and doInsert methods – Insert one record at a time.\n\ninsert_recordset, RecordInsertList.insertDatabase, and RecordSortedList.insertDatabase methods – Insert multiple records at the same time.\n\nUpdate data: Modify the data in existing table records.\n\nupdate and doUpdate methods – Update one record at a time.\n\nupdate_recordset statement – Update multiple records at the same time.\n1)\n\n\n\nclass RunDirectSqlSelect\n{\n    public static void main(Args _args)\n    {\n        UserConnection                  connection = new UserConnection();\n        Statemen…",
           "link": "https://d365fotechexpert.blogspot.com/2026/07/understanding-direct-sql-query.html",
           "publishedOn": "2026-07-20T17:31:38.151Z",
-          "wordCount": 5633,
+          "wordCount": 5046,
           "title": "Understanding Direct SQL Query Execution in D365 FO X++",
           "imageUrl": null
         },
@@ -382,9 +372,9 @@
           "description": "Purpose\nThe purpose of this document is to describe the design and implementation of the Automatic Blocking of Inactive Vendors functionality in Microsoft Dynamics 365 Finance and Operations (D365FO).\nThis enhancement automates the identification and blocking of inactive vendors based on configurable business rules, eliminating the need for manual vendor maintenance. The solution introduces a configurable batch process that evaluates vendor inactivity using the latest vendor transaction date and automatically updates the vendor blocking status.\nThis functionality can be used for:\nVendor Blocking status to \"All\" for eligible inactive vendors.\n\nProviding parameter-based filtering using Vendor Groups and specific Vendors.\nProduct\nMicrosoft Dynamics 365 Finance and Operations (D365FO)\nDevelopm…",
           "link": "https://d365fotechexpert.blogspot.com/2026/06/inactive-vendor-blocking-enhancement.html",
           "publishedOn": "2026-06-25T10:54:35.287Z",
-          "wordCount": 6566,
+          "wordCount": null,
           "title": "Inactive Vendor Blocking Enhancement with Automated Email Notification",
-          "imageUrl": "https://blogger.googleusercontent.com/img/a/AVvXsEiSUST3bXR1W250-9HPejALkK73EREvB1rVxo4bu5NJy24zDEJrY1aX44DoqyxZZhfIhZDS6iz6CKnK3G-F6OvEGJlpo65c1p22rxNG_VfENJFF3v4_RJNCytN0QTj6Q0AKrCTPWIYVlHhEl7r_72C3hZJxrEUP1tjdM3ZwmSOk1hMC7IIOCEnBmIR2LvE=w1200-h630-p-k-no-nu"
+          "imageUrl": null
         },
         {
           "id": "https://d365fotechexpert.blogspot.com/2026/06/check-whether-original-transaction-has.html",
@@ -392,7 +382,7 @@
           "description": "Purpose\nThe purpose of this document is to demonstrate how to identify whether an original transaction associated with a voucher contains any document attachments in Microsoft Dynamics 365 Finance and Operations.\nThis functionality can be useful when:\n\nDisplaying an attachment indicator in Voucher Transactions form.\n\nEnabling users to quickly identify transactions that have supporting documents attached.\n\n\nExtending voucher inquiry forms with attachment status.\n\nProduct\nMicrosoft Dynamics 365 Finance and Operations (D365FO)\nDevelopment Approach\nThe solution leverages the standard D365FO framework classes:\nGeneralJournalEntry\n\nGeneralJournalAccountEntry\n\nOriginalDocuments\n\nTmpLedgerBase\n\nDocuRef\n\nThe logic follows the same approach used by the standard Voucher Transactions > Original Docume…",
           "link": "https://d365fotechexpert.blogspot.com/2026/06/check-whether-original-transaction-has.html",
           "publishedOn": "2026-06-10T07:31:01.559Z",
-          "wordCount": 5560,
+          "wordCount": null,
           "title": "Check Whether Original Transaction Has Attachments from Voucher Transactions in D365FO",
           "imageUrl": null
         },
@@ -414,7 +404,7 @@
           "publishedOn": "2025-01-17T13:47:00.000Z",
           "wordCount": 5882,
           "title": "How to create an encrypted password field in D365F&O | X++",
-          "imageUrl": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_teitOBHU3jN41cj8XVQmzbEqQ7S8P70bUQsbRIfMGzq4Znb1ps8BLqsdY7qPO3slRb0aE1SW4jtuYIOlNcHZef7qJYBelfAECFZ0kolHIlK5tQ0_I2U_NlRvtrmpP91egiYeLTQEs1rA=w1200-h630-p-k-no-nu"
+          "imageUrl": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sY_27jc6UQaignbdLl3qo8Me9x5JBXAJlEBA0qt-zF8Fc-EyRCNf9796NFi5ETzXNZNyztzqKXyTOzEStrYR7gRA9y3ddOngi0jWZ51e3fY5-Wubdub4vJd2f5qD_5YwEF3Pa5SrhiJA=w1200-h630-p-k-no-nu"
         },
         {
           "id": "https://d365fotechexpert.blogspot.com/2025/01/estimate-costs-with-azure-pricing.html",
@@ -424,7 +414,7 @@
           "publishedOn": "2025-01-16T15:42:00.000Z",
           "wordCount": 6081,
           "title": "Estimate costs with the Azure pricing calculator & How to save your D365 F&O customer some money",
-          "imageUrl": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tEiEg9MO01wGa6CsQ7rFu_wfCY9AhqzHBs_9xeHCTkW4WIVRhYDyupZFWIOgByzknOd5mT2IApsAS7_oGrhN8jxjeY2ZtKjDJwhHYw3FGC_Oq1wGH2ty_VJ9xX0jx8UrS7TjA=w1200-h630-p-k-no-nu"
+          "imageUrl": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_spEb3NpGc1fnSyxGUCeV7Hn6hHoaSMAlwOWbh5ejT5y4qFL4JICTxQVC8B4zrChPbNbUrDTkjfpzHuZnRA5AlbbuJC269pAxZUrN7jefobw8jc2dzWrE-qZ-1iIN_4oc8d8i8=w1200-h630-p-k-no-nu"
         }
       ]
     },
@@ -626,7 +616,7 @@
           "description": "A few days ago, Microsoft announced new possibilities for Dynamics 365 AI ERP with Work IQ and business skills. This changes how users will interact with the ERP application. Instead of always going into Finance and Operations to find information and execute transactions, instead, users can work through Microsoft Copilot and AI agents. Dynamics 365 […]\nThe post Teaching AI how your Business works with Dynamics 365 Business Skills appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/11/teaching-ai-how-your-business-works-with-dynamics-365-business-skills/",
           "publishedOn": "2026-11-22T14:12:11.000Z",
-          "wordCount": 8810,
+          "wordCount": 8804,
           "title": "Teaching AI how your Business works with Dynamics 365 Business Skills",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/11/TeachingAI-1200.jpg"
         },
@@ -636,7 +626,7 @@
           "description": "When configuring security in Dynamics 365 F&O, you can export and import the changes to move them between different environments and publish them eventually into the production environment. For moving the objects, the supported options out of the box is about moving all changes in one go. However, there are scenarios where you would like […]\nThe post Use AI to move selected security objects between environments appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/10/use-ai-to-move-selected-security-objects-between-environments/",
           "publishedOn": "2026-10-26T07:20:31.000Z",
-          "wordCount": 5986,
+          "wordCount": 5971,
           "title": "Use AI to move selected security objects between environments",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/10/SecurityMoveSelectedObjects1200.png"
         },
@@ -646,7 +636,7 @@
           "description": "Usually, when people asked if it is possible to hide menus as they don’t need specific menus or if it only contains duplicate menu items already present in another menu, then I had to say that the option is not available in the standard application. Already a long time ago, I found a place where […]\nThe post Introducing Menu Configuration for Microsoft Dynamics 365 F&O appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/09/introducing-menu-configuration-for-microsoft-dynamics-365-fo/",
           "publishedOn": "2026-09-23T06:41:29.000Z",
-          "wordCount": 6037,
+          "wordCount": 6033,
           "title": "Introducing Menu Configuration for Microsoft Dynamics 365 F&O",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/09/Dynamicspedia-Menu-configuration-1200x600-1.jpg"
         },
@@ -656,7 +646,7 @@
           "description": "Microsoft keeps bringing experiences across different Dynamics 365 applications and the Power Platform together. A new preview feature is available where you can manage system administrator users for Dynamics 365 and the Power Platform in a single place. This blog describes the details and impact of enabling the preview via Feature management. Unified admin user […]\nThe post Unified Dynamics 365 system administrator management in PPAC appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/09/unified-dynamics-365-system-administrator-management-in-ppac/",
           "publishedOn": "2026-09-06T17:39:52.000Z",
-          "wordCount": 5489,
+          "wordCount": 5469,
           "title": "Unified Dynamics 365 system administrator management in PPAC",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/09/UnifiedAdminUserManagement1200.png"
         },
@@ -666,7 +656,7 @@
           "description": "Microsoft just released its new Dynamics 365 Supplier Engagement app and portal in public preview. Until now, vendor collaboration was fully managed within Dynamics 365 Supply Chain Management (SCM). Vendor contacts could have access as an external user to a limited set of features using the Dynamics 365 SCM user interface. In this post, you […]\nThe post Reinventing Vendor Collaboration with Dynamics 365 Supplier Engagement appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/08/reinventing-vendor-collaboration-with-dynamics-365-supplier-engagement/",
           "publishedOn": "2026-08-09T07:09:57.000Z",
-          "wordCount": 6241,
+          "wordCount": 6225,
           "title": "Reinventing Vendor Collaboration with Dynamics 365 Supplier Engagement",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/08/ReinventingSupplierEngagement1200.png"
         },
@@ -676,7 +666,7 @@
           "description": "Just recently, Microsoft released a new version for user logs, and based on this, a new dormant user report was created. Two weeks ago, I was checking for a new feature related to viewing the license requirement per object. I then also noticed another feature called (Preview) User log and dormant user report V2 feature. […]\nThe post New User log and dormant user report feature appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/07/new-user-log-and-dormant-user-report-feature/",
           "publishedOn": "2026-07-17T08:03:30.000Z",
-          "wordCount": 6446,
+          "wordCount": 6451,
           "title": "New User log and dormant user report feature",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/07/UserLogV2-1200.png"
         },
@@ -686,7 +676,7 @@
           "description": "The actual license enforcement for Microsoft Dynamics 365 F&O is activated for a lot of organizations worldwide. Although Microsoft provided reports and tooling, a lot of organizations still need help from experts with experience. Based on feedback, Microsoft has now added the ability to view license requirements per object. In this blog post, you will […]\nThe post Dynamics 365: View license requirement per object appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/07/dynamics-365-view-license-requirement-per-object/",
           "publishedOn": "2026-07-03T12:07:34.000Z",
-          "wordCount": 5067,
+          "wordCount": 5037,
           "title": "Dynamics 365: View license requirement per object",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/07/ViewLicensePerObject1200.png"
         },
@@ -696,7 +686,7 @@
           "description": "From May 25-27, the fourth edition of DynamicsMinds took place in Portorož, Slovenia. The conference center is located in next to the Adriatic Sea. Like earlier years, I was privileged to visit the event and share my knowledge in presentations, learn from others, and meet amazing people. Early start DynamicsMinds started early for me and […]\nThe post DynamicsMinds 2026 – My Community Conference Experience appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/06/dynamicsminds-2026-my-community-conference-experience/",
           "publishedOn": "2026-06-10T07:32:06.000Z",
-          "wordCount": 6215,
+          "wordCount": 6225,
           "title": "DynamicsMinds 2026 – My Community Conference Experience",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/06/DynamicsMinds2026.jpg"
         },
@@ -706,7 +696,7 @@
           "description": "The title of this blog is an error that you may encounter when maintaining users in Microsoft Dynamics 365 Finance and Operations. In this blog, I will explain when this error will be triggered, how it might impact your licensing reports, and how to solve this error. The error explained Each user who will be […]\nThe post The user with this email does not exist in Microsoft Entra ID appeared first on Dynamicspedia.",
           "link": "https://dynamicspedia.com/2026/05/the-user-with-this-email-does-not-exist-in-microsoft-entra-id/",
           "publishedOn": "2026-05-31T12:40:53.000Z",
-          "wordCount": 5181,
+          "wordCount": 5177,
           "title": "The user with this email does not exist in Microsoft Entra ID",
           "imageUrl": "https://dynamicspedia.com/wp-content/uploads/2026/05/Security-email-does-not-exist-1200x600-1.jpg"
         }
@@ -1192,7 +1182,7 @@
           "description": "Part 5: Configure Variable Groups\nIn Azure DevOps, a variable group is a reusable collection of configuration values and secrets (like API keys, URLs, or environment settings) that can be shared across multiple pipelines and releases. Variable groups store the credentials and configuration that pipelines need at runtime. You'll create three groups — one for authentication, one for Teams notifications, and one for environment options. Teams is optional but I thought it would be helpful if my pipelines were sending me teams messages in a channel dedicated to it's activity rather than emailing me. Variable groups can optionally be backed by an Azure Key Vault to store variable values if you'd prefer they not be stored in DevOps.Using a Key Vault is considered best practice but if setting in a…",
           "link": "https://www.atomicax.com/content/5-devops-variable-groups",
           "publishedOn": "2026-05-23T19:45:15.000Z",
-          "wordCount": 1280,
+          "wordCount": 1299,
           "title": "5 - DevOps Variable Groups",
           "imageUrl": null
         },
@@ -1202,7 +1192,7 @@
           "description": "Before creating any pipelines, you need two marketplace extensions and a NuGet feed containing the X++ compiler packages. This article gets those in place.\nStep 1: Install Required Extensions\nYour Azure DevOps organization needs two extensions from the Visual Studio Marketplace.\nPower Platform Build Tools\nProvides: PowerPlatformToolInstaller@2, PowerPlatformDeployPackage@2, pac CLI\nGo to: Power Platform Build Tools\nClick Get it free\nSelect your Azure DevOps organization\nClick Install\nDynamics 365 Finance and Operations Tools\nProvides: XppUpdateModelVersion@0, XppCreatePackage@2\nGo to: Dynamics 365 Finance and Operations Tools\nClick Get it free\nSelect your Azure DevOps organization\nClick Install\nYou can verify both are installed at:\nOrganization settings > Extensions\nStep 2: Create an Azure…",
           "link": "https://www.atomicax.com/content/4-extension-and-nuget-feeds",
           "publishedOn": "2026-05-23T19:36:58.000Z",
-          "wordCount": 1200,
+          "wordCount": 1199,
           "title": "4 - Extension and NuGet feeds",
           "imageUrl": null
         },
@@ -1212,7 +1202,7 @@
           "description": "Part 3: Prerequisites and Entra ID App Registration\nThis article walks you through setting up the service principal that powers automated CI/CD for Dynamics 365 Finance and Operations using PPAC APIs and Azure DevOps.\nBy the end of this article, you'll have a service principal that can manage Power Platform environments and deploy packages - the foundation everything else builds on. For this article, we can think of the SPN as a robot account—this process builds its ID card (app registration), password (secret), and workspace permissions (F&O access). Also, when working with secret, never commit them to source control of any sort. This is a mistake you will make, if you haven't already, but once its stored in plane text somewhere, you'll have to rotate the secret to a new value. Additional…",
           "link": "https://www.atomicax.com/content/3-pre-requisites-and-app-registrations",
           "publishedOn": "2026-05-23T19:35:28.000Z",
-          "wordCount": 1385,
+          "wordCount": 1392,
           "title": "3 - Pre-requisites and App Registrations",
           "imageUrl": null
         },
@@ -1222,7 +1212,7 @@
           "description": "What is a Service Principal?\nBefore we register anything or create credentials, let's review what a service principal actually is and why automation needs one.\nThe Analogy: A Robot User\nThink of a service principal (SPN) as a robot user. It has its own identity, its own credentials, and its own permissions - but there's no human behind it. It logs in, does its job, and never forgets a step. This user, called an S2S User in Dataverse, allows a non-person account to log in and have access to APIs and various other resources. S2S means server-to-server so this is created for non-human actors to perform various tasks ( meaning automations ) with no UI component.\nIn the LCS world, you log into the portal with your personal or service account to deploy packages. That works when one person deploy…",
           "link": "https://www.atomicax.com/content/2-what-service-principal",
           "publishedOn": "2026-05-23T19:32:01.000Z",
-          "wordCount": 1584,
+          "wordCount": 1596,
           "title": "2 - What is a service principal",
           "imageUrl": null
         },
@@ -1232,7 +1222,7 @@
           "description": "The twilight of LCS\nHow This Is Different from LCS\nIf you've been building and deploying D365 Finance and Operations using Lifecycle Services, you already know the rhythm: write X++ in Visual Studio, build on a dedicated build VM, upload the deployable package to LCS, click through the portal to apply it to an environment. It works, but every step requires a human clicking buttons in a browser or something similar. It worked but its clunky.\nThis series replaces that workflow with something fundamentally different. Before we get into the how, let's understand the why.\nThe LCS Paradigm\nWith LCS, the infrastructure looks like this:\nBuild VM - A dedicated virtual machine (often a Tier 1 cloud-hosted environment) that compiles your X++ code. You pay for it whether it's building or sitting idle.…",
           "link": "https://www.atomicax.com/content/1-how-ppac-different-lcs",
           "publishedOn": "2026-05-23T19:23:20.000Z",
-          "wordCount": 1772,
+          "wordCount": 1803,
           "title": "1 - How is PPAC different from LCS",
           "imageUrl": null
         },
@@ -1242,7 +1232,7 @@
           "description": "The title “All Quiet on the LCS Front” draws inspiration from All Quiet on the Western Front, where silence is less a sign of peace and more an indication that an era is quietly fading away. That same feeling exists in the ongoing evolution of Finance & Operations ALM. Lifecycle Services (LCS) still powers critical workloads and remains familiar territory for many teams, but the strategic center of gravity is steadily shifting toward the Power Platform Admin Center (PPAC). Governance, environment administration, security, and platform management are increasingly converging into the broader Power Platform ecosystem, signaling not a sudden replacement of LCS, but a gradual transition into a new operational model for F&O. LCS is now in twilight. It's end has arrived.\nIn this series of articles, we'll look to the future with PPAC and what new capabilities we have and what scenarios those new capabilities unlock.",
           "link": "https://www.atomicax.com/content/all-quiet-lcs-front",
           "publishedOn": "2026-05-23T19:03:10.000Z",
-          "wordCount": 884,
+          "wordCount": 882,
           "title": "All quiet on the LCS front",
           "imageUrl": null
         },
@@ -1252,7 +1242,7 @@
           "description": "Submitted by Nathan Clouse on 03/05/26.\n\n\nLast modified: \n\n03/07/26\n\n\n\n\n\n\n\n\n\n\n\n\nLCS is going away.\nIf you haven't heard that yet, now you have - not that Microsoft has been trying to hide it. Microsoft is moving all of F&O environment management into the Power Platform Admin Center, or PPAC. Starting January 2026, all new F&O implementations have to go through PPAC. That's the direction and it's not changing. Let's review what that actually means for two things that matter a lot in day-to-day operations: the new capacity model and the ability to run more than one production environment per tenant.\nLCS to PPAC: What's Actually Happening\nFor a long time, F&O lived in LCS. That was where you deployed environments, applied updates, handled support tickets. It was its own world. PPAC is where e…",
           "link": "https://www.atomicax.com/article/ppacs-new-capacity-model-multiple-production-environments-fo-0",
           "publishedOn": "2026-03-05T22:49:51.000Z",
-          "wordCount": 2372,
+          "wordCount": 2344,
           "title": "PPAC's New Capacity Model & Multiple Production Environments for F&O",
           "imageUrl": null
         },
@@ -1262,7 +1252,7 @@
           "description": "Form performance killers - Display Methods and per row or per control logic\n\nForms get slow when you compute data per row using X++ methods that hit the DB and that can be done in multiple, different ways.\nDisplay Methods\nDisplay methods are handy to have to get some arbitrary data points into a grid or onto a form. Also, display methods aren't inherently bad - but using them in less than ideal situations can cause problems. For instance, a display method on a summary or confirmation form/dialog of some sort if perfectly fine. The performance penalty for using a display method is very small and it is likely the summary or confirmation form will have only 1 record so we're doing something that can be slow but we're only doing it once. That's not ideal but it's fine 98% of the time. However, if you throw something like below into a grid, that's where problems can emerge.\ndisplay Qty availQty()\n{\n    InventSum inventSum;\n    select firstOnly inventSum\n        where inventSum.ItemId == this.ItemId;\n \n    return inventSum.AvailPhysical();\n}\n\nOn a grid with 500 rows, you just did 500 extra selects. That is likely to be noticed.\nPotential fixes for this are to bring the data via a joined data source. With a joined data source, the data we're looking for will be available when filling the grid so we don't have to go get it as a separate operation. You could also use computed columns / view patterns for derived values if working with a view or data entity. Additionally, you can cache reference lookups depending on the form so even if you have to do something like get a record for each record in a grid, we can (sometimes) cache the results and those will be reused. Lastly, avoid calling heavy logic in active(), modified(), linkActive(), or similar. You may use active() for form state management (enable/disable buttons) but if you're getting data, use executeQuery() whenever you can.\nMy yule of thumb is no DB calls inside display methods for grid-backed forms unless there is no other option.",
           "link": "https://www.atomicax.com/content/form-performance-killers-display-methods-and-row-logic",
           "publishedOn": "2026-02-23T03:42:29.000Z",
-          "wordCount": 1079,
+          "wordCount": 1058,
           "title": "Form performance killers (display methods and per-row logic)",
           "imageUrl": null
         },
@@ -1272,7 +1262,7 @@
           "description": "Submitted by Nathan Clouse on 02/07/26.\n\n\nLast modified: \n\n03/28/26\n\n\n\n\n\n\n\n\n\n\n\n\n \nFirst, go to https://copilotstudio.microsoft.com/ and select an environment for where you will create this new agent.\nNext, change the agent model to GPT-5 Chat.\nNext, giving it the following instructions:\nyou are a bot to help create, manage, update, and delete power platform environments. only create sandbox or development environments. to create a production environment, a user must promote a sandbox to a production. When not sure on your instructions based on what the API for the operation expects, ask clarifying questions to confirm you will deliver what the user wants. default to unitedstates for location if a location is required. environment creation for F&O should use a template. user must specify te…",
           "link": "https://www.atomicax.com/article/first-attempt-agent",
           "publishedOn": "2026-02-07T20:15:09.000Z",
-          "wordCount": 1051,
+          "wordCount": 1035,
           "title": "First Attempt at an Agent -",
           "imageUrl": null
         },
@@ -1282,7 +1272,7 @@
           "description": "Submitted by Nathan Clouse on 02/02/26.\n\n\nLast modified: \n\n02/02/26\n\n\n\n\n\n\n\n\n\n\n\n\n      \nTags: \nVisual Studio      \n\nConfigure X++ dev for VS 2026\n\nConfiguring X++ dev in Visual Studio 2026 is fairly easy. We'll be using this guide but leaving a few steps out.\nInstall VS 2026\nGo to https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?... to download the latest.\nRun the installer selecting the defaults, or whatever you'd like, but make sure the LocalDB option is checked.\n\nFinish the installer then start up Visual Studio. Side note, Visual Studio 2026 is displayed as simply \"Visual Studio\" while all others have a year listed with the product name like Visual Studio 2022. Go to Extensions > Manage Extensions.\n\nLet the installer finish after a VS restart. Next, go to tools > Download Dynamics 365 assets. Connect to an environment then you should see this in the output window.\n\nOnce complete, you're ready to go.",
           "link": "https://www.atomicax.com/article/configure-x-dev-vs-2026",
           "publishedOn": "2026-02-03T00:22:44.000Z",
-          "wordCount": 836,
+          "wordCount": 837,
           "title": "Configure X++ Dev in VS 2026",
           "imageUrl": null
         }
@@ -1600,7 +1590,7 @@
           "description": "Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]",
           "link": "https://exploredynamics365.home.blog/2026/12/29/won-before-the-workshop-discovery-and-requirements-with-ai-for-dynamics-365-erp-consultants-part-2/",
           "publishedOn": "2026-12-29T06:19:06.000Z",
-          "wordCount": 5734,
+          "wordCount": 5768,
           "title": "Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)",
           "imageUrl": "https://exploredynamics365.home.blog/wp-content/uploads/2026/12/part-2-week-two-ways-1.png"
         },
@@ -1707,7 +1697,7 @@
           "description": "Discover isn’t won in the workshop. It’s won in the days before it and the hours after it. This week you’re the procure-to-pay consultant on Fabrikam, a UK and India manufacturer moving from Dynamics AX 2012 to Dynamics 365. On Thursday you run your first workshop with their finance team. You’ll walk in prepared like […]",
           "link": "https://exploredynamics365.home.blog/2026/12/29/won-before-the-workshop-discovery-and-requirements-with-ai-for-dynamics-365-erp-consultants-part-2/",
           "publishedOn": "2026-12-29T06:19:06.000Z",
-          "wordCount": 5734,
+          "wordCount": 6242,
           "title": "Won Before the Workshop: Discovery and Requirements with AI for Dynamics 365 ERP Consultants (Part 2)",
           "imageUrl": "https://exploredynamics365.home.blog/wp-content/uploads/2026/12/part-2-week-two-ways-1.png"
         },
@@ -1717,7 +1707,7 @@
           "description": "The AI-Era Consultant Playbook · Part 1 of 6 AI is taking over the clicks. What’s left is consulting, and it was always most of the job. This series is a practical playbook for working that way on Dynamics 365 projects: stage by stage, with the prompts, agent skills and tools to do it. Two […]",
           "link": "https://exploredynamics365.home.blog/2026/12/13/consulting-not-clicking-what-ai-changes-for-dynamics-365-functional-consultants-part-1/",
           "publishedOn": "2026-12-13T12:30:35.000Z",
-          "wordCount": 5156,
+          "wordCount": 5630,
           "title": "Consulting, Not Clicking: What AI Changes for Dynamics 365 Functional Consultants (Part 1)",
           "imageUrl": "https://i0.wp.com/exploredynamics365.home.blog/wp-content/uploads/2026/12/part-1-cover.png?fit=1200%2C628&ssl=1"
         },
@@ -1727,7 +1717,7 @@
           "description": "Invoice Capture Decoded – Part 2: Configuring Dynamics 365 Finance for Invoice Automation   Overview In Part 1, Contoso’s admin team switched Invoice Capture on the virtual entity was confirmed, the app was installed, and the tile showed up on the F&O home page. But an installed app isn’t a working process. In today’s blog […]",
           "link": "https://exploredynamics365.home.blog/2026/10/05/invoice-capture-decoded-part-2-configuring-dynamics-365-finance-for-invoice-automation/",
           "publishedOn": "2026-10-05T04:00:00.000Z",
-          "wordCount": 4737,
+          "wordCount": 5211,
           "title": "Invoice Capture Decoded – Part 2: Configuring Dynamics 365 Finance for Invoice Automation",
           "imageUrl": "https://i0.wp.com/exploredynamics365.home.blog/wp-content/uploads/2026/10/colorful-modern-designer-linkedin-banner-presentation-2.png?fit=1200%2C675&ssl=1"
         },
@@ -1737,7 +1727,7 @@
           "description": "Overview Every AP team’s job comes down to one thing: making sure a vendor gets paid the right amount, at the right time, for something the business actually received. That single responsibility is why invoices get checked so carefully a mistake caught after posting means rework during period close, and a mistake missed altogether means […]",
           "link": "https://exploredynamics365.home.blog/2026/10/03/invoice-capture-decoded-part-1-introduction-architecture-setup/",
           "publishedOn": "2026-10-03T11:40:15.000Z",
-          "wordCount": 4056,
+          "wordCount": 4530,
           "title": "Invoice Capture Decoded – Part 1: Introduction, Architecture & Setup",
           "imageUrl": "https://i0.wp.com/exploredynamics365.home.blog/wp-content/uploads/2026/10/colorful-modern-designer-linkedin-banner-presentation-8.jpg?fit=1200%2C675&ssl=1"
         },
@@ -1757,7 +1747,7 @@
           "description": "Overview In the previous part, we explored Quality Associations and understood how they determine when, where, and under what conditions a Quality Order should be created automatically. Now it’s time to see all of our configurations in action. In this article, we’ll create a Purchase Order, post the Product Receipt, and watch Microsoft Dynamics 365 […]",
           "link": "https://exploredynamics365.home.blog/2026/08/16/automatically-creating-quality-order-part-4/",
           "publishedOn": "2026-08-16T18:12:02.000Z",
-          "wordCount": 3553,
+          "wordCount": 4027,
           "title": "Automatically Creating Quality Order – Part 4",
           "imageUrl": "https://i0.wp.com/exploredynamics365.home.blog/wp-content/uploads/2026/08/colorful-modern-designer-linkedin-banner-presentation-6.jpg?fit=1200%2C675&ssl=1"
         },
@@ -1767,7 +1757,7 @@
           "description": "Ready to build your first AI Agent for Dynamics 365? In this hands-on ERP Mentorship & AMA session, we move beyond theory and build a Dynamics 365 AI Agent live using Microsoft Copilot Studio, ERP MCP (Model Context Protocol), and the CoWork plugin. Whether you’re a Functional Consultant, Technical Consultant, Solution Architect, or simply curious […]",
           "link": "https://exploredynamics365.home.blog/2026/08/05/build-your-first-ai-agent-for-dynamics-365-copilot-studio-erp-mcp-erp-mentorship-ama-session-14/",
           "publishedOn": "2026-08-04T19:56:49.000Z",
-          "wordCount": 3360,
+          "wordCount": 3834,
           "title": "Build Your First AI Agent for Dynamics 365 | Copilot Studio & ERP MCP | ERP Mentorship & AMA-Session-14",
           "imageUrl": "http://img.youtube.com/vi/LnWIuAMkDNI/0.jpg"
         },
@@ -1830,9 +1820,9 @@
           "description": "While working on what seemed like a routine task in Dynamics 365 Finance and Operations, I encountered an unexpected issue Specified cast is not valid when passing a Set as a parameter to a method. \n\n\nHere's what happened.\nI had a simple and logical flow:\n1. Pack a set or a list into a container with standard pack method.\n\n\n\n\n2. Convert this container into a string with con2str global function.\n\n\n3. Pass it to my function as an argument. (not depicted)\n4. Convert this string back to a container via str2con.\n\n\n\n\n5. Create a new set from the restored container via set create method.\nEverything worked fine—until step 5.\n\n\nInstead of a smooth reconstruction of the Set, I ran into an error. The root cause? The str2con() function. By default, str2con() interprets numeric values as Int64 (long integers). This silent type coercion corrupted the data structure expected by Set.create(), which led to the failure.\n\n\nTo avoid this issue altogether, do not use str2con() to restore containers that will be used for object reconstruction (like sets, maps, etc.). Instead, use:\n\n\ncon2base64str() to serialize the container\nbase64str2con() to safely deserialize it\n\n\n\nThese Global functions preserve the data types and internal structure of the container without any implicit type conversions.",
           "link": "https://alexvoy.blogspot.com/2025/07/packing-sets-maps-lists-etc-in-d365fo.html",
           "publishedOn": "2025-07-07T22:08:00.005Z",
-          "wordCount": 2242,
+          "wordCount": null,
           "title": "Packing Sets, Maps, Lists, etc. in D365FO: Why con2str can break your code",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhX6ohj60B_9ESn7Jd2b-cXpTznUQ9PPhIDnhGNmvWkLe9l_dSH8TA3h-D6Fmbtm9M2d2eVhtyPWBLRMgF4jiLH00Aoc9DYJfONFzXV0fM0txZQtiMi3nNv_lkL3SwyxQsyVkAEla18faTrAxW-jvWmELiWvKprjMtwgCth6z4GAFFOd35gVxfSUaKWVL4/w1200-h630-p-k-no-nu/error%20at%20creating%20list.jpg"
+          "imageUrl": null
         },
         {
           "id": "https://alexvoy.blogspot.com/2025/05/consuming-external-web-services-in.html",
@@ -1840,9 +1830,9 @@
           "description": "Enhancing Dynamics 365 Finance and Operations with Real-Time External Data\n\nIntegrating external web services into Dynamics 365 Finance and Operations (D365FO) can greatly enhance functionality, allowing for the use of real-time data from various sources. In this article, we will demonstrate how to consume an external web service in X++ using a practical example: retrieving currency exchange rates from a publicly available API.\n\n💡 Use Case: Currency Conversion in the Sales Order Form\nWe aim to build a class that fetches the exchange rate between two currencies. The chosen API for this example is ExchangeRate-API, which provides conversion rates between multiple currencies as well as many other services.\nOur specific implementation will:\n\nIntegrate into the Sales order form\nAdd a new butto…",
           "link": "https://alexvoy.blogspot.com/2025/05/consuming-external-web-services-in.html",
           "publishedOn": "2025-05-13T01:47:00.008Z",
-          "wordCount": 3153,
+          "wordCount": null,
           "title": "Consuming External Web Services in D365FO",
-          "imageUrl": "https://blogger.googleusercontent.com/img/a/AVvXsEji4zAmQhPHiMYstkSQFevWolnajGJ2OU70T9vYoJ7My03Dr-GClQY8VwWZOuhUk_tSsBIZcK9v8apGsPP_-F2c5MOSOq-wJoDoHe0q1sz4JVFSEJnjYmpqg5oIIHaVFFQEZI0vSGN5fGbP9dHyDa4JX9RNLlqlTkxWeMSkkfmEA3OrEfaQqKgxzohwQhI=w1200-h630-p-k-no-nu"
+          "imageUrl": null
         }
       ]
     },
@@ -2113,7 +2103,7 @@
           "description": "Microsoft Dynamics 365 Finance and Operations development continues to evolve, bringing improvements that make X++ development easier, faster, and more efficient. One useful addition for developers is the new X++ References tab in Visual Studio, which provides additional options for exploring and organizing references in X++ code. When working with complex X++ customizations, understanding where…",
           "link": "https://www.paragchapre.com/new-xpp-references-tab-visual-studio-d365fo/",
           "publishedOn": "2026-12-08T11:08:52.000Z",
-          "wordCount": 5150,
+          "wordCount": 5152,
           "title": "What’s New in X++ Development: X++ References Tab in Visual Studio",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/12/Whats-New-in-X-Development-X-References-Tab-in-Visual-Studio.webp"
         },
@@ -2123,7 +2113,7 @@
           "description": "Discover how Microsoft Dynamics 365 Human Resources 2026 is transforming workforce management with AI-powered HR automation, Microsoft Copilot, intelligent recruitment, autonomous onboarding, talent development, compensation management, and workforce insights. Introduction Human Resources is entering a new era of intelligent transformation, where artificial intelligence, automation, and connected employee experiences are reshaping how organizations attract, develop, engage,…",
           "link": "https://www.paragchapre.com/whats-new-in-microsoft-dynamics-365-human-resources/",
           "publishedOn": "2026-12-07T10:10:41.000Z",
-          "wordCount": 4963,
+          "wordCount": 4953,
           "title": "What’s New in Microsoft Dynamics 365 Human Resources 2026",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/12/Whats-new-in-Dynamics-365-Human-Resources.webp"
         },
@@ -2133,7 +2123,7 @@
           "description": "Dynamics 365 ERP Is Entering a New Phase Microsoft is bringing Dynamics 365 ERP data, business logic, and reusable business skills into Work IQ, the intelligence layer used by Microsoft Copilot and supported AI agents. This is more than another Copilot feature. It represents a change in how people interact with enterprise resource planning. Instead…",
           "link": "https://www.paragchapre.com/dynamics-365-erp-work-iq-business-skills/",
           "publishedOn": "2026-11-20T14:38:35.000Z",
-          "wordCount": 4896,
+          "wordCount": 4903,
           "title": "Dynamics 365 ERP with Work IQ and Business Skills",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/11/Dynamics-365-ERP-with-Work-IQ-and-Business-Skills.webp"
         },
@@ -2143,7 +2133,7 @@
           "description": "As Microsoft continues to enhance the Power Platform Admin Center (PPAC) experience, you may have noticed a new Environment View toggle available in the Environments section. While the refreshed interface looks modern and provides a different navigation experience, we recently discovered an important limitation that administrators should be aware of. This week’s Friday Tip is…",
           "link": "https://www.paragchapre.com/ppac-new-environment-view-transactionless-copy-missing/",
           "publishedOn": "2026-09-25T09:34:54.000Z",
-          "wordCount": 4158,
+          "wordCount": 4162,
           "title": "PPAC Friday Tip: New Environment View Toggle Hides Transaction less Copy Option",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/09/PPAC-New-Environment-View.webp"
         },
@@ -2153,7 +2143,7 @@
           "description": "Microsoft has announced an important X++ compiler change that Dynamics 365 Finance & Operations developers should be aware of. Starting with version 10.0.50, the X++ compiler will no longer tolerate the legacy client and server method modifiers and will generate compilation errors whenever these keywords are present in your code. If your organization maintains customizations,…",
           "link": "https://www.paragchapre.com/xpp-client-server-keywords-removal/",
           "publishedOn": "2026-09-16T07:41:07.000Z",
-          "wordCount": 4350,
+          "wordCount": 4358,
           "title": "Upcoming X++ Compiler Change in Dynamics 365 Finance & Operations",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/09/D365FO_Xpp_Compiler_Change.webp"
         },
@@ -2163,7 +2153,7 @@
           "description": "If you’re working with Dynamics 365 Finance & Operations Unified Developer Experience (UDE) and frequently encounter the following error when launching Visual Studio: “Failed to add assembly redirects to test platform configuration files. Please open the output window pane ‘Dynamics 365 for Finance and Operations’ to see more details. You’re not alone. This is a…",
           "link": "https://www.paragchapre.com/fix-failed-to-add-assembly-redirects-d365fo-ude/",
           "publishedOn": "2026-08-29T09:59:11.000Z",
-          "wordCount": 4086,
+          "wordCount": 4087,
           "title": "Fix the “Failed to Add Assembly Redirects” Error in Dynamics 365 F&O UDE",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/09/D365FO-UDE-Assembly-Redirect-Friday-Tip.webp"
         },
@@ -2173,7 +2163,7 @@
           "description": "Introduction Organizations today require fast, secure, and mobile-friendly approval processes to keep business operations running efficiently. Traditional workflow approvals often require users to access multiple systems, resulting in delays, missed approvals, and reduced productivity. The Workflow Approval App was developed as a customized business solution to simplify and centralize workflow approvals across the organization. The…",
           "link": "https://www.paragchapre.com/leave-request-approval-dynamics-365/",
           "publishedOn": "2026-07-10T13:02:31.000Z",
-          "wordCount": 4178,
+          "wordCount": 4177,
           "title": "Dynamics 365 Workflow Approval App with Leave Request Approval",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/07/Leave-request-approval-app.png"
         },
@@ -2183,7 +2173,7 @@
           "description": "A new way to streamline approval governance In today’s fast-moving organizations, managing financial approvals and signing authorities is more critical and complex than ever. Many organizations using Dynamics 365 Finance & Operations still rely on fragmented solutions or manual processes to track signing limits. This often leads to inefficiencies, lack of visibility, and governance risks.…",
           "link": "https://www.paragchapre.com/signing-limit-app-dynamics-365-finance-operations/",
           "publishedOn": "2026-06-29T06:30:10.000Z",
-          "wordCount": 4576,
+          "wordCount": 4586,
           "title": "Introducing Signing Limit App: A smarter way to manage signing authority in Dynamics 365 Finance and Operations",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/06/Signing-Limit-App.webp"
         },
@@ -2193,7 +2183,7 @@
           "description": "Introduction While working with Unified Developer Experience (UDE) environments in Microsoft Dynamics 365 Finance & Operations, developers may occasionally encounter database synchronization issues during package deployment. Recently, after deploying a new UDE environment with Version 47, I experienced a package failure when attempting to deploy custom models. The package deployment process failed with a database…",
           "link": "https://www.paragchapre.com/dssidecaroperationexception-dbsync-error-ude/",
           "publishedOn": "2026-06-17T15:15:32.000Z",
-          "wordCount": 4010,
+          "wordCount": 3997,
           "title": "Resolving Microsoft.Dynamics.CAP.Iris.Connectors.Exceptions.DSSidecarOperationException UDE",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/06/Microsoft.Dynamics.CAP_.Iris_.Connectors.Exceptions.DSSidecarOperationException.webp"
         },
@@ -2203,7 +2193,7 @@
           "description": "What Is Copilot Cowork? Copilot Cowork is an intelligent agentic orchestrator designed to help organizations accomplish complex business tasks by connecting and coordinating data across multiple systems. Built within the Microsoft ecosystem, Copilot Cowork enables users to work seamlessly with ERP data, emails, documents, meetings, and other Microsoft 365 services through a single conversational experience.…",
           "link": "https://www.paragchapre.com/copilot-cowork-for-dynamics-365-erp/",
           "publishedOn": "2026-05-29T09:23:01.000Z",
-          "wordCount": 4403,
+          "wordCount": 4408,
           "title": "Copilot Cowork for Dynamics 365 ERP",
           "imageUrl": "https://www.paragchapre.com/wp-content/uploads/2026/05/Copilot-cowork-for-Dynamics-365-ERP.webp"
         }
@@ -2220,9 +2210,9 @@
           "description": "The era of Agentic ERP is here - and you can help shape what comes nextIf you've been following Dynamics 365 ERP in the past month, you've likely seen the wave of agentic AI scenarios enabled by the new Model Context Protocol (MCP) servers - including the Finance &amp; Operations (F&amp;O) MCP server and the Analytics MCP server.And things are moving fast.With the 10.0.47 release, the F&amp;O MCP",
           "link": "http://kashperuk.blogspot.com/2026/02/help-shape-agentic-future-of-dynamics.html",
           "publishedOn": "2026-02-22T06:23:00.003Z",
-          "wordCount": 3421,
+          "wordCount": null,
           "title": "Help Shape the Agentic Future of Dynamics 365 ERP - Submit and Upvote ideas for F&O and BPA MCP",
-          "imageUrl": "https://blogger.googleusercontent.com/img/a/AVvXsEihpPF3ctKRFVoVTJGLOHs4NiQVvrCvBJ7WXxhMekyvB2rKxi-9oLJ1VtSc1ZhTU8vrG7jLArEs5I8bMmdvkuDU1p-ulp1965gmDSJCfC4QTMP0bJXJSfJ0426dU2Uc8_nyGriqwtE_uyd0oGwd_kWGUI1eInC55i-7pV5HRJuwv6LU1dZDKn70=w1200-h630-p-k-no-nu"
+          "imageUrl": null
         },
         {
           "id": "http://kashperuk.blogspot.com/2026/02/cross-references-in-dynamics-365-erp.html",
@@ -2230,9 +2220,9 @@
           "description": "Ever since the migration to Visual Studio as the primary IDE for AX, one of the complaints from developers has been how cumbersome it has become using the cross references, as it was using the default cross references viewer from Visual Studio.&nbsp;Engineers looked for ways to make life at least a bit easier by building all sorts of weird extensions and tools. One such tool I have shared in 2016",
           "link": "http://kashperuk.blogspot.com/2026/02/cross-references-in-dynamics-365-erp.html",
           "publishedOn": "2026-02-10T00:02:00.005Z",
-          "wordCount": 2650,
+          "wordCount": null,
           "title": "Cross references in Dynamics 365 ERP (Finance and Operations) that are somewhat easier to work with",
-          "imageUrl": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_syhuDWfKYTZaNY-Ixsg0GFHeSE-KfIxTcsgZ_usaKj9Y-lzBqpvnz_ZdAonAQQ4B_U09fyhW6fL9eKxJTUw-jPvFWsCD7mbxA9sA1VcZZvgzyAmbV0ALuuq5YGQo_QW3j-mXc8JlT2Ssp-dmynYJpeUcJHUjs_tmXmANGFTn8cBdU=w1200-h630-p-k-no-nu"
+          "imageUrl": null
         }
       ]
     },
@@ -2253,7 +2243,7 @@
           "description": "Business skills in D365 ERP: what they are and how to build your first one",
           "link": "https://d365cliffsnotes.com/post-1-business-skills-in-d365-erp-what-they-are-and-how-to-build-your-first-one",
           "publishedOn": "2026-12-09T18:42:51.000Z",
-          "wordCount": 15955,
+          "wordCount": 15942,
           "title": "Post 1: Business skills in D365 ERP: what they are and how to build your first one",
           "enclosure": {
             "url": "https://cdn.hashnode.com/uploads/covers/6154a77b414f78089df3d420/6c05f1a5-29dd-464d-b02d-870696b436b8.jpg",
@@ -2407,7 +2397,7 @@
         {
           "id": "http://elearnd365.com/?p=2345",
           "author": "Sukrut Parab",
-          "description": "If you are beginner and want to start from basics of using Dynamics F&O MCP server in VS code and in Azure foundry this blog post will walk you though those steps. Prerequisites First step is to make sure you have Model context Protocol server feature enabled in Dynamics 365 For finance and operations.  The […]",
+          "description": "If you are beginner and want to start from basics of using Dynamics F&O MCP server in VS code and in Azure foundry this blog post will walk you though those steps. Prerequisites VS code is installed on you local laptop or server where you can access it. First step is to make sure you […]",
           "link": "https://elearnd365.com/2026/01/22/using-dynamics-365-fo-mcp-server-with-vs-code/",
           "publishedOn": "2026-01-23T00:50:43.000Z",
           "wordCount": 3924,
@@ -2447,7 +2437,7 @@
         {
           "id": "http://elearnd365.com/?p=2284",
           "author": "Sukrut Parab",
-          "description": "Connecting Visual studio to UDE: In previous blog post we saw how to deploy UDE environment from power shell and using PPAC. Once you deploy UDE in order to perform development activities you need to connect it to Visual studio. Following pre-requisites are required  before you begin connection. Once all these prerequisites are met you […]",
+          "description": "Connecting Visual studio to UDE: In previous blog post we saw how to deploy UDE environment from power shell and using PPAC. Once you deploy UDE in order to perform development activities you need to connect it to Visual studio. Following pre-requisites are required  before you begin connection. Environment with development tools enabled. Visual studio […]",
           "link": "https://elearnd365.com/2025/07/17/developer-experience-in-unified-development-environments/",
           "publishedOn": "2025-07-17T21:42:00.000Z",
           "wordCount": 4509,
@@ -2463,6 +2453,113 @@
           "wordCount": 4491,
           "title": "How to Set Up Unified Development Environments in Power Platform Admin center",
           "imageUrl": "https://elearnd365.com/wp-content/uploads/2025/06/ude.png"
+        }
+      ]
+    },
+    {
+      "title": "ER-Consult",
+      "feedUrl": "https://erconsult.eu/feed/",
+      "siteUrl": "https://erconsult.eu/",
+      "articles": [
+        {
+          "id": "https://erconsult.eu/?p=11682",
+          "author": "Anxhela Sulmina",
+          "description": "Microsoft's standard UBL Electronic Reporting configurations for Dynamics 365 Finance require additional work to support German XRechnung reliably. ER-Consult provides corrected sales invoice and dedicated credit note configurations, addressing tax classification, payment means, bank details, contact information, document references, delivery dates and conditional XML elements for compliant electronic invoicing.\nThe post UBL XRechnung and Credit note (!) for Germany that really work appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/ubl-xrechnung-and-credit-note-for-germany-that-really-work/",
+          "publishedOn": "2026-12-31T10:09:19.000Z",
+          "wordCount": 4083,
+          "title": "UBL XRechnung and Credit note (!) for Germany that really work",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/12/UBL-Xrechnung-for-Dynamics-365-for-Finance.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=11470",
+          "author": "Eugen Glasow",
+          "description": "This article explains how to set up fixed Kanbans in Dynamics 365 Supply Chain Management for box replenishment with advanced Warehouse Management. It covers the production flow, Kanban rules, warehouse work templates, location directives, and wave processing required to replenish an empty container.\nThe post Fixed Kanbans in Dynamics 365 SCM with Warehouse Management appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/fixed-kanbans-in-dynamics-365-scm-with-warehouse-management/",
+          "publishedOn": "2026-10-23T19:20:20.000Z",
+          "wordCount": 2639,
+          "title": "Fixed Kanbans in Dynamics 365 SCM with Warehouse Management",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2023/06/Small_consumable_items.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=11280",
+          "author": "Eugen Glasow",
+          "description": "Microsoft documents the syntax for advanced queries in Dynamics 365 Finance, but the example is not sufficient for more complex queries involving joined tables. This article shows how to build nested n:1 joins, reference the resulting data sources, and combine fields from different tables in one advanced filter.\nThe post Advanced query syntax in Dynamics 365 Finance: an example with joined tables appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/advanced-query-syntax-in-dynamics-365-finance-an-example-with-joined-tables/",
+          "publishedOn": "2026-09-28T19:34:20.000Z",
+          "wordCount": 2068,
+          "title": "Advanced query syntax in Dynamics 365 Finance: an example with joined tables",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/09/Join-conditions-across-tables-in-D365.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=11188",
+          "author": "Eugen Glasow",
+          "description": "Extending the standard ZUGFeRD export often requires more than Electronic Reporting alone. This article covers common modifications in Dynamics 365 Finance, including header and line charges, customised SalesInvoiceTmp data, legacy SSRS technical debt, and PDF template branding. It also explains practical approaches for adapting the ZUGFeRD configuration without changing D365 logic.\nThe post ZUGFeRD export: common modifications appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/zugferd-export-common-modifications/",
+          "publishedOn": "2026-09-26T06:42:11.000Z",
+          "wordCount": 4313,
+          "title": "ZUGFeRD export: common modifications",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/09/ZUGFeRD-common-modifications.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=10893",
+          "author": "Eugen Glasow",
+          "description": "France's e-invoicing reform goes far beyond exchanging XML invoices. Besides invoice lifecycle tracking, companies must prepare for e-reporting of B2C and international transactions through dedicated Payments and Transactions XML flows. This article explains the requirements, the ERP challenges in Dynamics 365 Finance, and how ER-Consult addresses them.\nThe post Beyond the French e-invoice: E-Reporting appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/beyond-the-french-e-invoice-e-reporting/",
+          "publishedOn": "2026-07-10T11:15:55.000Z",
+          "wordCount": 2205,
+          "title": "Beyond the French e-invoice: E-Reporting",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/07/French_E-Reporting_Diagram.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=10841",
+          "author": "Eugen Glasow",
+          "description": "The French e-invoicing reform requires classifying invoices as Goods (\"G\"), Services (\"S\"), or Mixed (\"M\"). By analyzing UNECE standard unit codes in the electronic output, we can reliably automate this classification. This method successfully filters out ancillary shipping charges while correctly identifying true mixed-mode transactions directly from the XML payload.\nThe post Biens ou Services ou Mixte? appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/biens-ou-services-ou-mixte/",
+          "publishedOn": "2026-06-26T15:19:26.000Z",
+          "wordCount": 1991,
+          "title": "Biens ou Services ou Mixte?",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2024/09/Austrian_EInvoice.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=10624",
+          "author": "Eugen Glasow",
+          "description": "A common gap in Dynamics 365 Finance: intercompany sales invoices are posted, but the corresponding vendor invoices are not created automatically. This results in imbalances and manual work. By triggering existing logic at the right moment, the process can be fully automated with minimal effort and no redesign.\nThe post Automate ICO purchase invoice in Dynamics 365 Finance appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/automate-ico-purchase-invoice-dynamics-365-finance/",
+          "publishedOn": "2026-04-11T10:13:44.000Z",
+          "wordCount": 1851,
+          "title": "Automate ICO purchase invoice in Dynamics 365 Finance",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/04/Replicate-ICO-invoice.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=10583",
+          "author": "Eugen Glasow",
+          "description": "A dedicated “Timesheet User” role combined with a minimal permission set provides full visibility of the own time sheets, without exposing finance or other sensitive areas.\nThe post Time Sheet-only role and access in Business Central appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/time-sheet-only-role-and-access-in-business-central/",
+          "publishedOn": "2026-04-08T18:24:05.000Z",
+          "wordCount": 1877,
+          "title": "Time Sheet-only role and access in Business Central",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/04/Timesheet-User-Role-in-BC.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=10548",
+          "author": "Eugen Glasow",
+          "description": "Deferred revenue in foreign currency exposes a structural limitation in Microsoft Dynamics 365 Finance: recognition ignores transaction currency and exchange rates. This leads to balances that clear in accounting currency but not in transaction currency. A targeted customisation restores consistency by posting revenue recognition using the original invoice currency and fixed exchange rate.\nThe post Deferred revenue in foreign currency: closing the gap in D365 appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/deferred-revenue-in-foreign-currency-closing-the-gap-in-d365/",
+          "publishedOn": "2026-04-07T12:06:17.000Z",
+          "wordCount": 2298,
+          "title": "Deferred revenue in foreign currency: closing the gap in D365",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/04/Chinese-voucher-for-Deferred-revenue-recognition.png"
+        },
+        {
+          "id": "https://erconsult.eu/?p=10445",
+          "author": "Eugen Glasow",
+          "description": "Handling PV feed-in via self-billing in Microsoft Dynamics 365 Business Central can be tricky. A purchase credit memo can post revenue and mixed VAT correctly by combining reverse charge output VAT with standard input VAT. This workaround resolves document type limitations while ensuring accurate VAT reporting and reconciliation.\nThe post D365 BC: Mix of input and output VAT in one credit note appeared first on ER-Consult.",
+          "link": "https://erconsult.eu/blog/d365-bc-mix-of-input-and-output-vat-in-one-credit-note/",
+          "publishedOn": "2026-03-24T11:29:22.000Z",
+          "wordCount": 2155,
+          "title": "D365 BC: Mix of input and output VAT in one credit note",
+          "imageUrl": "https://erconsult.eu/wp-content/uploads/2026/03/PV-Gutschrift.png"
         }
       ]
     },
@@ -2489,7 +2586,7 @@
           "description": "502 Bad Gateway: when the target application is not\nready to handle the incoming request \n401 Unauthorized / 403 Forbidden: This error occurs when there is a\npermission issue\n503 Service Unavailable: This error occurs when the application is down \n400 Bad Request: This error occurs when Dynamics 365 FO is restarting \n429 Too Many Requests: This error occurs when there is throttling \nApplication Error: when there is a Data validation\nerror happening in the background \nAny other HTTP Error: Any other errors related to the HTTP tagged to this\ntype of error category",
           "link": "https://axraja.blogspot.com/2026/03/8-common-errors-in-dual-write.html",
           "publishedOn": "2026-03-11T10:39:00.000Z",
-          "wordCount": 1961,
+          "wordCount": null,
           "title": "8 Common Errors in Dual-write",
           "imageUrl": null
         }
@@ -2635,7 +2732,7 @@
           "description": "When a record is created in Dataverse and pushed to FnO, some fields could be populated in FnO through X++ code. However, these updated fields are not synchronized back to Dataverse. Apparently, it is by design An easy solution is…  \nContinue reading →",
           "link": "https://ievgensaxblog.wordpress.com/2025/11/05/dual-write-sync-updated-fields-back-to-dataverse/",
           "publishedOn": "2025-11-05T21:26:50.000Z",
-          "wordCount": 3047,
+          "wordCount": 3042,
           "title": "Dual-write. Sync updated fields back to Dataverse.",
           "imageUrl": "https://ievgensaxblog.wordpress.com/wp-content/uploads/2025/11/image.png"
         }
